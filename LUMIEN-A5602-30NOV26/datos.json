@@ -1,0 +1,132 @@
+{
+ "nombre": "LUMIEN A5602 30NOV26",
+ "pedido": [
+  "A5602-EF"
+ ],
+ "cliente": "LUMIEN LTDA",
+ "entrega": "YURYS FREE SHOP",
+ "armo": "Natalia",
+ "fecha": "2026-11-30T17:50:42.010Z",
+ "lineas": [
+  {
+   "code": "2422",
+   "name": "WHISKY OCTOMORE 16.3 5 AÑOS 700 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2421",
+   "name": "WHISKY OCTOMORE 16.2 5 AÑOS 700 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "38",
+   "name": "WHISKY GLENMORANGIE NECTAR D'OR 16 AÑOS 700 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "40",
+   "name": "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "1427",
+   "name": "WHISKY PORT CHARLOTTE 10 YO 700 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2963",
+   "name": "WHISKY OCTOMORE 15 10 AÑOS 700 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2420",
+   "name": "WHISKY OCTOMORE 16.1 5 AÑOS 700 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  }
+ ],
+ "ents": [
+  {
+   "code": "1427",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796046042442
+  },
+  {
+   "code": "40",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796046428836
+  },
+  {
+   "code": "38",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796046606375
+  },
+  {
+   "code": "2420",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796046794492
+  },
+  {
+   "code": "2422",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796046988636
+  },
+  {
+   "code": "2421",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796047122852
+  },
+  {
+   "code": "2963",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796060842334
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "5055807418744": "2963"
+ },
+ "salt": {},
+ "inicio": 1796039674038,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_1427_P1_la1.jpg",
+  "producto_40_P1_nhz.jpg",
+  "producto_38_P1_efp.jpg",
+  "producto_2420_P1_ymv.jpg",
+  "producto_2422_P1_zsz.jpg",
+  "producto_2421_P1_ui4.jpg",
+  "producto_2963_P1_038.jpg"
+ ]
+}

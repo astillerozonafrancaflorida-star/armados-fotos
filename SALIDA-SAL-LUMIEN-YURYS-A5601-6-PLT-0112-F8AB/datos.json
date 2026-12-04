@@ -1,0 +1,78 @@
+{
+ "salida": "SAL-LUMIEN-YURYS-A5601-6-PLT-0112-f8ab",
+ "titulo": "LUMIEN / YURYS · A5601 · 6 PLT",
+ "nota": "Automática al terminar el armado",
+ "matricula": "HTP2400",
+ "chofer": "V. Guia",
+ "op": "Natalia",
+ "cerrada": "2026-12-02T19:28:57.378Z",
+ "motivo": "",
+ "total": 6,
+ "ok": 6,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5600|P1",
+   "grupo": "YURYS FREE SHOP · A5601",
+   "p": "P1",
+   "bot": 288,
+   "on": true,
+   "at": 1796239537530,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5600|P2",
+   "grupo": "YURYS FREE SHOP · A5601",
+   "p": "P2",
+   "bot": 516,
+   "on": true,
+   "at": 1796239113094,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5600|P3",
+   "grupo": "YURYS FREE SHOP · A5601",
+   "p": "P3",
+   "bot": 516,
+   "on": true,
+   "at": 1796238933662,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5600|P4",
+   "grupo": "YURYS FREE SHOP · A5601",
+   "p": "P4",
+   "bot": 429,
+   "on": true,
+   "at": 1796239053412,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5600|P5",
+   "grupo": "YURYS FREE SHOP · A5601",
+   "p": "P5",
+   "bot": 480,
+   "on": true,
+   "at": 1796239014895,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5600|P6",
+   "grupo": "YURYS FREE SHOP · A5601",
+   "p": "P6",
+   "bot": 684,
+   "on": true,
+   "at": 1796238946687,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ]
+}

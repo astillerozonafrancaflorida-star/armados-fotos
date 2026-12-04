@@ -1,0 +1,18 @@
+*ARMADO S00428 — BOREMIX TRADE S.A.*
+Armó: Gaston · 03/12 14:45
+✅ Completo: 36/36 líneas OK · 2.737/2.713 botellas
+
+*Pallets:*
+*P1:* 32 (5 cj) · 34 (11 cj) · 49 (5 cj) · 90 (5 cj) · 92 (10 cj) · 133 (10 cj) · 393 (20 cj) · 394 (10 cj) · 577 (5 cj) · 578 (5 cj) · 579 (5 cj) · 580 (11 cj) · 595 (10 cj) · 1018 (20 cj) · 1029 (5 cj) · 1030 (5 cj) · 1581 (5 cj) · 📷 4/4
+*P2:* 2527 (65 cj) · 📷 4/4
+*P3:* 818 (5 cj) · 820 (6 cj) · 1388 (6 cj) · 1442 (2 cj + 6 u.) · 2525 (40 cj) · 2556 (10 cj) · 2557 (1 cj + 1 u.) · 2558 (1 u.) · 2560 (1 cj + 6 u.) · 📷 4/4
+*P4:* 15 (11 cj) · 96 (20 cj) · 971 (5 cj) · 1022 (50 cj) · 1522 (5 cj) · 📷 4/4
+*P5:* 332 (5 cj) · 721 (10 cj) · 724 (6 u.) · 725 (18 u.) · 966 (10 cj) · 967 (10 cj) · 📷 4/4
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 850602025082 → 34 LICOR BOTTEGA CARAMEL 500 ML (caja x6)
+• 8005829259839 → 34 LICOR BOTTEGA CARAMEL 500 ML (caja x6)
+• 3185370770603 → 15 CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML (caja x6)
+• 5055807416955 → 971 WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML (caja x6)
+• 3352371009036 → 724  (caja x)
+• 3352371011084 → 725  (caja x)

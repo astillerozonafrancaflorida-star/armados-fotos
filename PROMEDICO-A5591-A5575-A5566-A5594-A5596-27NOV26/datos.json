@@ -1,0 +1,694 @@
+{
+ "nombre": "PROMEDICO A5591 A5575 A5566 A5594 A5596 27NOV26",
+ "pedido": [
+  "A5591-EF",
+  "A5575-EF",
+  "A5566-EF",
+  "A5594-EF",
+  "A5596-EF"
+ ],
+ "cliente": "PROMEDICO S.A.",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Denis Pecora",
+ "fecha": "2026-11-30T00:17:42.775Z",
+ "lineas": [
+  {
+   "code": "90",
+   "name": "LICOR BOTTEGA MELONCINO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3417",
+   "name": "VINO ROQUETTE & CAZES DOURO 2022 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "595",
+   "name": "LICOR BOTTEGA NEGRONI  700 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "428",
+   "name": "ESPUMANTE ANDRE DELORME TERROIRS MINERAUX BRUT CREMANT DE BOURGOGNE 750 ML",
+   "qty": 252,
+   "upc": 6,
+   "armado": 252
+  },
+  {
+   "code": "34",
+   "name": "LICOR BOTTEGA CARAMEL 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1533",
+   "name": "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "32",
+   "name": "LICOR BOTTEGA RASPBERRY 500 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "91",
+   "name": "LICOR BOTTEGA BOCCA DI ROSA ROSOLIO 500 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "2361",
+   "name": "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "96",
+   "name": "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2",
+   "name": "MOSCATO BOTTEGA PETALO AMORE 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "1030",
+   "name": "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1018",
+   "name": "LICOR BOTTEGA NERO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "327",
+   "name": "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "219",
+   "name": "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "579",
+   "name": "LICOR BOTTEGA POMEGRANATE 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3475",
+   "name": "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+   "qty": 42,
+   "upc": 12,
+   "armado": 42
+  },
+  {
+   "code": "3478",
+   "name": "VINO PAUL HOBBS CROSSBARN SONOMA COAST CHARDONNAY 2024 750 ML ",
+   "qty": 84,
+   "upc": 12,
+   "armado": 84
+  },
+  {
+   "code": "1991",
+   "name": "VINO VIÑA BOSCONIA RESERVA TINTO 2014 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2547",
+   "name": "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+   "qty": 162,
+   "upc": 6,
+   "armado": 162
+  },
+  {
+   "code": "1273",
+   "name": "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "3479",
+   "name": "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3477",
+   "name": "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "3480",
+   "name": "VINO BELLE GLOS DAIRYMAN PINOT NOIR 2024 750 ML ",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3472",
+   "name": "VINO BELLE GLOS LAS ALTURAS PINOT NOIR 2024 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2097",
+   "name": "VINO BELLE GLOS CLARK & TELEPHONE PINOT NOIR  2024 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3474",
+   "name": "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+   "qty": 90,
+   "upc": 12,
+   "armado": 90
+  },
+  {
+   "code": "2931",
+   "name": "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2023 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "1245",
+   "name": "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2932",
+   "name": "VINO CHATEAU MONTELENA NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML",
+   "qty": 54,
+   "upc": 12,
+   "armado": 54
+  },
+  {
+   "code": "2895",
+   "name": "VINO ANTINORI GUADO AL TASSO 2023 750 ML",
+   "qty": 96,
+   "upc": 6,
+   "armado": 96
+  },
+  {
+   "code": "2870",
+   "name": "VINO VIÑA CUBILLO CRIANZA TINTO 2018 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2755",
+   "name": "VINO LA VITE LUCENTE 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3378",
+   "name": "VINO ANTINORI VILLA ANTINORI ROSSO 2024 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "3350",
+   "name": "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+   "qty": 1200,
+   "upc": 12,
+   "armado": 1200
+  },
+  {
+   "code": "2091",
+   "name": "VINO HILLICK & HOBBS ESTATE DRY RIESLING SENECA LAKES 2021 750 ML",
+   "qty": 42,
+   "upc": 12,
+   "armado": 42
+  },
+  {
+   "code": "2768",
+   "name": "VINO QUILT CABERNET SAUVIGNON 2023 750 ML",
+   "qty": 48,
+   "upc": 12,
+   "armado": 48
+  },
+  {
+   "code": "2726",
+   "name": "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "1247",
+   "name": "VINO CHATEAU MONTELENA ESTATE CABERNET SAUVIGNON 2019 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3531",
+   "name": "VINO PRIMITIVO DEL SALENTO IGP 12 E MEZZO 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  }
+ ],
+ "ents": [
+  {
+   "code": "3472",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795733922008
+  },
+  {
+   "code": "2097",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795734778507
+  },
+  {
+   "code": "3480",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795735013353
+  },
+  {
+   "code": "2931",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795735262439
+  },
+  {
+   "code": "1273",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1795735472444
+  },
+  {
+   "code": "1245",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1795738115881
+  },
+  {
+   "code": "2870",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795738319404
+  },
+  {
+   "code": "1991",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795738928823
+  },
+  {
+   "code": "2755",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1795751326443
+  },
+  {
+   "code": "3350",
+   "total": 720,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1795752709744
+  },
+  {
+   "code": "3350",
+   "total": 480,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1795752790905
+  },
+  {
+   "code": "2932",
+   "total": 54,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1795752827033
+  },
+  {
+   "code": "2547",
+   "total": 162,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1795752956300
+  },
+  {
+   "code": "2726",
+   "total": 90,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1795753198975
+  },
+  {
+   "code": "2895",
+   "total": 96,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1795754084528
+  },
+  {
+   "code": "3478",
+   "total": 84,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795754281099
+  },
+  {
+   "code": "2768",
+   "total": 48,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1795754443508
+  },
+  {
+   "code": "3475",
+   "total": 42,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795754585410
+  },
+  {
+   "code": "3531",
+   "total": 60,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1795754729654
+  },
+  {
+   "code": "3479",
+   "total": 60,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795755980585
+  },
+  {
+   "code": "3474",
+   "total": 90,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795756230039
+  },
+  {
+   "code": "2091",
+   "total": 42,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795989548576
+  },
+  {
+   "code": "3378",
+   "total": 48,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795989721318
+  },
+  {
+   "code": "3477",
+   "total": 24,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795989899179
+  },
+  {
+   "code": "1247",
+   "total": 12,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1795990111654
+  },
+  {
+   "code": "327",
+   "total": 120,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795991182626
+  },
+  {
+   "code": "219",
+   "total": 120,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795991261291
+  },
+  {
+   "code": "1018",
+   "total": 30,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795991700049
+  },
+  {
+   "code": "1030",
+   "total": 60,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795991836537
+  },
+  {
+   "code": "91",
+   "total": 18,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795991958646
+  },
+  {
+   "code": "579",
+   "total": 30,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795992072778
+  },
+  {
+   "code": "32",
+   "total": 120,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795992283236
+  },
+  {
+   "code": "90",
+   "total": 30,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795992798949
+  },
+  {
+   "code": "34",
+   "total": 60,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795993286598
+  },
+  {
+   "code": "3417",
+   "total": 120,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1795993634674
+  },
+  {
+   "code": "2361",
+   "total": 30,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1795994668803
+  },
+  {
+   "code": "2",
+   "total": 300,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1795994741652
+  },
+  {
+   "code": "96",
+   "total": 60,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1795994762977
+  },
+  {
+   "code": "1533",
+   "total": 60,
+   "pallet": "P7",
+   "via": "caja",
+   "at": 1795996157619
+  },
+  {
+   "code": "428",
+   "total": 252,
+   "pallet": "P7",
+   "via": "caja",
+   "at": 1795996226063
+  },
+  {
+   "code": "595",
+   "total": 30,
+   "pallet": "P7",
+   "via": "lista",
+   "at": 1795996271324
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "123": "2768",
+  "124": "2097",
+  "25309": "2755",
+  "1080766": "34",
+  "6856151": "3480",
+  "10670965": "1533",
+  "17845359": "579",
+  "120855622000013": "3472",
+  "4231011860055": "3472",
+  "544014670328": "3472",
+  "733555352323": "2931",
+  "8423954260375": "2870",
+  "8423954260610": "1991",
+  "23535926010006": "3350",
+  "8031303001076": "2726",
+  "8001935002918": "2895",
+  "1413130444627": "3531",
+  "8005829243005": "327",
+  "8005829237233": "219",
+  "8005829228767": "1018",
+  "8005829007140": "1030",
+  "8005829221294": "91",
+  "8005829234157": "579",
+  "8005829256968": "32",
+  "8005829609610": "90",
+  "8005829610715": "90",
+  "15604123003003": "3417",
+  "8005829258351": "2361",
+  "1201483823837": "2",
+  "8005829510664": "96",
+  "6003889991920": "1533",
+  "3152302172224": "428"
+ },
+ "salt": {},
+ "inicio": 1795733713158,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "P7_cara1.jpg",
+  "P7_cara2.jpg",
+  "P7_cara3.jpg",
+  "P7_cara4.jpg",
+  "producto_3472_P1_ksc.jpg",
+  "producto_2097_P1_8ze.jpg",
+  "producto_3480_P1_mne.jpg",
+  "producto_2931_P1_4r8.jpg",
+  "producto_1273_P1_hul.jpg",
+  "producto_1245_P1_p3g.jpg",
+  "producto_2870_P1_kqr.jpg",
+  "producto_1991_P1_rfc.jpg",
+  "producto_2755_P1_p74.jpg",
+  "producto_3350_P2_lyx.jpg",
+  "producto_3350_P3_vmn.jpg",
+  "producto_2932_P3_v3s.jpg",
+  "producto_2547_P3_u2x.jpg",
+  "producto_2726_P3_38o.jpg",
+  "producto_2895_P4_ylb.jpg",
+  "producto_3478_P4_2b6.jpg",
+  "producto_2768_P4_8zi.jpg",
+  "producto_3475_P4_mtk.jpg",
+  "producto_3531_P4_iqq.jpg",
+  "producto_3479_P4_7a6.jpg",
+  "producto_3474_P4_yg8.jpg",
+  "producto_2091_P4_iot.jpg",
+  "producto_3378_P4_czm.jpg",
+  "producto_3477_P4_nb9.jpg",
+  "producto_1247_P4_kjw.jpg",
+  "producto_327_P5_3yv.jpg",
+  "producto_219_P5_z9l.jpg",
+  "producto_1018_P5_mwg.jpg",
+  "producto_1030_P5_h7x.jpg",
+  "producto_91_P5_n8z.jpg",
+  "producto_579_P5_jnj.jpg",
+  "producto_32_P5_po8.jpg",
+  "producto_90_P5_bug.jpg",
+  "producto_34_P5_lvr.jpg",
+  "producto_3417_P5_4tm.jpg",
+  "producto_2361_P6_7dl.jpg",
+  "producto_2_P6_i0v.jpg",
+  "producto_96_P6_9vf.jpg",
+  "producto_1533_P7_hvl.jpg",
+  "producto_428_P7_12y.jpg",
+  "producto_595_P7_wwx.jpg"
+ ]
+}

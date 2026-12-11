@@ -1,0 +1,51 @@
+{
+ "st": "dif",
+ "fecha": "2026-12-02",
+ "quien": "MARIO",
+ "nota": "Salió el 02/12 SIN AUTORIZACIÓN (no estaba en la orden de salida) en lugar del pallet A5517 · A169 Brandarg-Lumien, que quedó en depósito y salió el 08/12.",
+ "registrado": "2026-12-08T14:58:12.000Z",
+ "d": [
+  {
+   "c": "2422",
+   "q": 6,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  },
+  {
+   "c": "2421",
+   "q": 6,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  },
+  {
+   "c": "38",
+   "q": 12,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  },
+  {
+   "c": "40",
+   "q": 12,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  },
+  {
+   "c": "1427",
+   "q": 12,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  },
+  {
+   "c": "2963",
+   "q": 6,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  },
+  {
+   "c": "2420",
+   "q": 6,
+   "t": "sobrante",
+   "m": "pallet sin autorización"
+  }
+ ]
+}

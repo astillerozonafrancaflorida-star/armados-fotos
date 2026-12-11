@@ -1,0 +1,40 @@
+{
+ "nombre": "HIPER A5632 08DIC26",
+ "pedido": [
+  "A5632-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-08T18:53:36.212Z",
+ "lineas": [
+  {
+   "code": "2838",
+   "name": "VINO VEGA SICILIA UNICO RESERVA ESPECIAL \"VENTA 2026\" 750 ML",
+   "qty": 30,
+   "upc": 3,
+   "armado": 30
+  }
+ ],
+ "ents": [
+  {
+   "code": "2838",
+   "total": 30,
+   "pallet": "P8",
+   "via": "lista",
+   "at": 1796755454023
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796755219551,
+ "lotes": [],
+ "fotos": [
+  "P8_cara1.jpg",
+  "P8_cara2.jpg",
+  "P8_cara3.jpg",
+  "P8_cara4.jpg",
+  "producto_2838_P8_m2o.jpg"
+ ]
+}

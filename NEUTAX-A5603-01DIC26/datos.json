@@ -1,0 +1,165 @@
+{
+ "nombre": "NEUTAX A5603 01DIC26",
+ "pedido": [
+  "A5603-EF"
+ ],
+ "cliente": "NEUTAX S.R.L.",
+ "entrega": "NEUTRAL FREE SHOP",
+ "armo": "Denis Pecora",
+ "fecha": "2026-12-06T21:33:15.372Z",
+ "lineas": [
+  {
+   "code": "623",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL CON ESTUCHE 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "1",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+   "qty": 900,
+   "upc": 6,
+   "armado": 900
+  },
+  {
+   "code": "2782",
+   "name": "CHAMPAGNE DOM PERIGNON BLANC 2013 SIN ESTUCHE 1500 ML",
+   "qty": 6,
+   "upc": 3,
+   "armado": 6
+  },
+  {
+   "code": "15",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+   "qty": 900,
+   "upc": 6,
+   "armado": 900
+  },
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "724",
+   "name": "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "725",
+   "name": "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  }
+ ],
+ "ents": [
+  {
+   "code": "623",
+   "total": 300,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796081906020
+  },
+  {
+   "code": "622",
+   "total": 300,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796082155083
+  },
+  {
+   "code": "15",
+   "total": 630,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796082363399
+  },
+  {
+   "code": "15",
+   "total": 270,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796082491912
+  },
+  {
+   "code": "1",
+   "total": 390,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796082661714
+  },
+  {
+   "code": "1",
+   "total": 510,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796085509797
+  },
+  {
+   "code": "2782",
+   "total": 6,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796086037741
+  },
+  {
+   "code": "724",
+   "total": 6,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796269113649
+  },
+  {
+   "code": "725",
+   "total": 18,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796269166758
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "3185370773291": "623",
+  "3049614227165": "622",
+  "3185370770665": "15",
+  "3049614222405": "1",
+  "46944222405": "1",
+  "3185370791752": "2782"
+ },
+ "salt": {},
+ "inicio": 1796081774999,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "producto_623_P1_d0f.jpg",
+  "producto_622_P1_hhd.jpg",
+  "producto_15_P2_fah.jpg",
+  "producto_15_P3_gnz.jpg",
+  "producto_1_P3_f7k.jpg",
+  "producto_1_P4_7xk.jpg",
+  "producto_2782_P4_hhh.jpg",
+  "producto_724_P4_2h6.jpg",
+  "producto_725_P4_ztu.jpg"
+ ]
+}

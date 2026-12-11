@@ -1,0 +1,148 @@
+{
+ "nombre": "MARIO A5554 03DIC26",
+ "pedido": [
+  "A5554-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Sebastian",
+ "fecha": "2026-12-03T18:38:46.677Z",
+ "lineas": [
+  {
+   "code": "696",
+   "name": "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2555",
+   "name": "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+   "qty": 720,
+   "upc": 6,
+   "armado": 720
+  },
+  {
+   "code": "3104",
+   "name": "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+   "qty": 720,
+   "upc": 6,
+   "armado": 720
+  },
+  {
+   "code": "3485",
+   "name": "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+   "qty": 480,
+   "upc": 6,
+   "armado": 480
+  },
+  {
+   "code": "2789",
+   "name": "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+   "qty": 720,
+   "upc": 6,
+   "armado": 720
+  },
+  {
+   "code": "3105",
+   "name": "VINO LA RIOJA ALTA  ASTER RESERVA 2022 750 ML",
+   "qty": 84,
+   "upc": 12,
+   "armado": 84
+  }
+ ],
+ "ents": [
+  {
+   "code": "3104",
+   "total": 720,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796308982822
+  },
+  {
+   "code": "2555",
+   "total": 720,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796310847711
+  },
+  {
+   "code": "3105",
+   "total": 84,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1796311653202
+  },
+  {
+   "code": "3485",
+   "total": 480,
+   "pallet": "P6",
+   "via": "codigo",
+   "at": 1796318162991
+  },
+  {
+   "code": "696",
+   "total": 120,
+   "pallet": "P7",
+   "via": "caja",
+   "at": 1796321400177
+  },
+  {
+   "code": "2789",
+   "total": 216,
+   "pallet": "P7",
+   "via": "caja",
+   "at": 1796322080838
+  },
+  {
+   "code": "2789",
+   "total": 504,
+   "pallet": "P8",
+   "via": "caja",
+   "at": 1796322563408
+  }
+ ],
+ "nuevos": {
+  "8413529121071": "2555",
+  "8425704120014": "3485"
+ },
+ "cajasN": {
+  "29011000": "3105",
+  "29761097": "2789",
+  "29821081": "3104",
+  "78413529731002": "696",
+  "28413529761097": "2789"
+ },
+ "salt": {},
+ "inicio": 1796308621646,
+ "lotes": [],
+ "fotos": [
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "P7_cara1.jpg",
+  "P7_cara2.jpg",
+  "P7_cara3.jpg",
+  "P7_cara4.jpg",
+  "P8_cara1.jpg",
+  "P8_cara2.jpg",
+  "P8_cara3.jpg",
+  "P8_cara4.jpg",
+  "producto_3104_P4_sec.jpg",
+  "producto_2555_P5_qyx.jpg",
+  "producto_3105_P5_e0w.jpg",
+  "producto_3485_P6_gjd.jpg",
+  "producto_696_P7_pnn.jpg",
+  "producto_2789_P7_9j7.jpg",
+  "producto_2789_P8_pnd.jpg"
+ ]
+}

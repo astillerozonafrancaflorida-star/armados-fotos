@@ -1,0 +1,42 @@
+{
+ "nombre": "CASA A5604 02DIC26",
+ "pedido": [
+  "A5604-EF"
+ ],
+ "cliente": "CASA AMERICA S.A.",
+ "entrega": "SHOPPING CHINA RIVERA",
+ "armo": "Gaston",
+ "fecha": "2026-12-02T14:04:09.213Z",
+ "lineas": [
+  {
+   "code": "966",
+   "name": "LICOR COINTREAU 700 ML",
+   "qty": 180,
+   "upc": 12,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "966",
+   "total": 180,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796219890054
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "42004200": "966"
+ },
+ "salt": {},
+ "inicio": 1796219866965,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "producto_966_P3_f14.jpg"
+ ]
+}

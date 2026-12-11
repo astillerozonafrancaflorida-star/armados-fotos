@@ -1,0 +1,70 @@
+{
+ "tipo": "stock-index",
+ "items": {
+  "S00428-QzzTbiM9": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796923321629
+  },
+  "A5623-A5628-1RA-oAYd8UVB": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796930517741
+  },
+  "S00364-utx8zsrp": {
+   "on": true,
+   "por": "Mario",
+   "at": 1796987071309
+  },
+  "S00359-URUGUAIANA-7fwGARWs": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796988196388
+  },
+  "S00359-SAO-BORJA-OgrV9WrW": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796988203577
+  },
+  "S00359-QUARAI-ei8yY1pL": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796988214690
+  },
+  "S00359-ITAQUI-n0OwXyul": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796988225303
+  },
+  "S00359-LIVRAMENTO-rAVAfvBR": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796988236934
+  },
+  "A5611-pxBxmSO7": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796989090179
+  },
+  "A5622-mRTEwOHo": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1796989111520
+  },
+  "A5661-eyPZPo4t": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1797013920800
+  },
+  "A5653-QxsZQJxK": {
+   "on": true,
+   "por": "ANALIA",
+   "at": 1797013924586
+  },
+  "A5629-A5586-A5590-A5642-A5643-znc6TrjJ": {
+   "on": true,
+   "por": "Mario",
+   "at": 1797017885066
+  }
+ }
+}

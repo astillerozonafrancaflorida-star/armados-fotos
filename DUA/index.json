@@ -1,0 +1,106 @@
+{
+ "tipo": "dua-index",
+ "lista": [
+  {
+   "n": "865456",
+   "at": 1796414091862,
+   "por": "ANALIA",
+   "nota": "NEUTAX",
+   "pedidos": [
+    "A5603-x9XYAgqh"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835578",
+   "at": 1796644753707,
+   "por": "ANALIA",
+   "nota": "FM",
+   "pedidos": [
+    "A5520-WuVn7ILm"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835805",
+   "at": 1796663306250,
+   "por": "ANALIA",
+   "nota": "PROMEDICO",
+   "pedidos": [
+    "A5565-A5599-A5605-BZ0mfXqa",
+    "A5570-xMaDmxQw",
+    "A5618-EedTnEHI"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835804",
+   "at": 1796664000625,
+   "por": "ANALIA",
+   "nota": "MARIO H VIDALES Y CIA",
+   "pedidos": [
+    "A5554-iMZ7we40",
+    "A5598-w3RxOdMU",
+    "A5607-Jlajtn2J",
+    "A5514-kUmAeQ5X",
+    "A5609-eSorRrep"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835963",
+   "at": 1796672346629,
+   "por": "ANALIA",
+   "nota": "LUMIEN",
+   "pedidos": [
+    "A5571-LQRLxS0M"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835834",
+   "at": 1796674167744,
+   "por": "ANALIA",
+   "nota": "LUMIEN",
+   "pedidos": [
+    "A5517-uBcbObxU"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835456",
+   "at": 1796749607800,
+   "por": "Mario",
+   "nota": "NEUTAX -",
+   "pedidos": [
+    "A5610-HQPFqUbO"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "836627",
+   "at": 1796827933130,
+   "por": "Mario",
+   "nota": "",
+   "pedidos": [
+    "A5633-A5504-A5562-XwMl2kW5",
+    "A5515-0IraPHWn",
+    "A5568-2WfmFK0c",
+    "A5613-A5614-A5615-ijcZrpsd",
+    "A5624-A5625-ALv8HDMr",
+    "A5632-4s95n4Wx"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835287",
+   "at": 1797000926776,
+   "por": "ANALIA",
+   "nota": "LETRA",
+   "pedidos": [
+    "S00364-utx8zsrp"
+   ],
+   "facturas": []
+  }
+ ]
+}

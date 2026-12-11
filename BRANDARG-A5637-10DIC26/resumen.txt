@@ -1,0 +1,13 @@
+*ARMADO A5637 — BRANDARG SAS*
+Armó: Joaquin · 10/12 12:40
+✅ Completo: 7/7 líneas OK · 66/66 botellas
+
+*Pallets:*
+*P1:* 32 (2 cj) · 34 (1 cj) · 75 (2 cj) · 90 (1 cj) · 96 (2 cj) · 578 (1 cj) · 1022 (2 cj) · 📷 4/4
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 8005829258351 → 90 LICOR BOTTEGA MELONCINO 500 ML (caja x6)
+• 8005829258771 → 96 LICOR BOTTEGA CREMA DE LIMONCINO 500 ML (caja x6)
+• 8005829610715 → 90 LICOR BOTTEGA MELONCINO 500 ML (caja x6)
+• 8005829245832 → 578 LICOR BOTTEGA TIRAMISU 500 ML (caja x6)
+• 8005829224820 → 1022 LICOR BOTTEGA PISTACHO 500 ML (caja x6)

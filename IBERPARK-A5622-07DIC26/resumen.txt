@@ -1,0 +1,15 @@
+*ARMADO A5622 — IBERPARK SA*
+Armó: Brian · 07/12 14:43
+✅ Completo: 2/2 líneas OK · 828/828 botellas
+
+*Pallets:*
+*P1:* 3337 (100 cj) · 📷 4/4
+*P2:* 3337 (10 cj) · 3487 (28 cj) · 📷 4/4
+
+🏷️ Fotos de lote: 2/2
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 8413529901048 → 3337 VINO LAGAR DE CERVERA 2025 750 ML
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 28413529901042 → 3337 VINO LAGAR DE CERVERA 2025 750 ML (caja x6)

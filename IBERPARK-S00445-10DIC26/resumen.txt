@@ -1,0 +1,11 @@
+*ARMADO S00445 — IBERPARK SA*
+Armó: Joaquin y Natalia · 14/12 10:40
+✅ Completo: 13/13 líneas OK · 532/532 botellas
+
+🏷️ Fotos de lote: 0/13 · faltan: 327, 2548, 2901, 2897, 3393, 2547, 2972, 3180, 2341, 3189, 2902, 3381, 379
+
+⚠️ Quedan en ÁREA DE ARMADO sin paletizar: 327 (18 cj), 2548 (2 u.), 2901 (10 cj), 2897 (10 cj), 3393 (2 u.), 2547 (10 cj), 2972 (2 u.), 3180 (10 cj), 2341 (4 cj), 3189 (2 u.), 2902 (6 cj + 2 u.), 3381 (14 cj), 379 (30 u.)
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 8001935114529 → 2902 VINO MARCHESE ANTINORI RESERVA 2023 750 ML (caja x6)
+• 8026530001944 → 3381 VINO TORMARESCA NEPRICA PRIMITIVO 2025 750 ML (caja x6)

@@ -1,0 +1,68 @@
+{
+ "nombre": "MARIO A5656 A5670 15DIC26",
+ "pedido": [
+  "A5656-EF",
+  "A5670-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "ASTILLERO zff",
+ "fecha": "2026-12-15T14:01:49.166Z",
+ "lineas": [
+  {
+   "code": "2148",
+   "name": "CHAMPAGNE POL ROGER BLANC DE BLANCS CON ESTUCHE 2016 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "3350",
+   "name": "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+   "qty": 1200,
+   "upc": 12,
+   "armado": 1200
+  }
+ ],
+ "ents": [
+  {
+   "code": "3350",
+   "total": 720,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797342477787
+  },
+  {
+   "code": "3350",
+   "total": 480,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797342499616
+  },
+  {
+   "code": "2148",
+   "total": 6,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797342596785
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797342454042,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3350_P1_wv9.jpg",
+  "producto_3350_P2_lqs.jpg",
+  "producto_2148_P2_y3f.jpg"
+ ]
+}

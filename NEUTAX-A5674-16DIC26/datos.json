@@ -1,0 +1,336 @@
+{
+ "nombre": "NEUTAX A5674 16DIC26",
+ "pedido": [
+  "A5674-EF"
+ ],
+ "cliente": "NEUTAX S.R.L.",
+ "entrega": "NEUTRAL FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-17T14:46:42.270Z",
+ "lineas": [
+  {
+   "code": "2520",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "2521",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "2152",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+   "qty": 360,
+   "upc": 6,
+   "armado": 360
+  },
+  {
+   "code": "2153",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+   "qty": 360,
+   "upc": 6,
+   "armado": 360
+  },
+  {
+   "code": "2527",
+   "name": "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+   "qty": 36,
+   "upc": 4,
+   "armado": 36
+  },
+  {
+   "code": "2525",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "1388",
+   "name": "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "645",
+   "name": "VINO MATEUS ORIGINAL ROSE 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "2593",
+   "name": "CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2591",
+   "name": "CHAMPAGNE POMMERY APANAGE BLANC DE BLANC 1874 CON ESTUCHE 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "725",
+   "name": "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1389",
+   "name": "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1113",
+   "name": "VINO HAMPTON WATER 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3445",
+   "name": "VINO ALVARO PALACIOS LA VENDIMIA 2019 750 ML",
+   "qty": 180,
+   "upc": 12,
+   "armado": 180
+  },
+  {
+   "code": "2765",
+   "name": "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "2974",
+   "name": "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3399",
+   "name": "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2024 750 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "1390",
+   "name": "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3350",
+   "name": "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2979",
+   "name": "VINO MAISON SAINT AIX ROSE 2025 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  }
+ ],
+ "ents": [
+  {
+   "code": "2527",
+   "total": 36,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1797450296279
+  },
+  {
+   "code": "1388",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797450319639
+  },
+  {
+   "code": "645",
+   "total": 180,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797450356577
+  },
+  {
+   "code": "2525",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797450423473
+  },
+  {
+   "code": "2593",
+   "total": 24,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1797453103214
+  },
+  {
+   "code": "725",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797453235123
+  },
+  {
+   "code": "2591",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797453243506
+  },
+  {
+   "code": "2520",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797453382799
+  },
+  {
+   "code": "2521",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797453545038
+  },
+  {
+   "code": "3399",
+   "total": 72,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797508356615
+  },
+  {
+   "code": "2765",
+   "total": 72,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797508366075
+  },
+  {
+   "code": "2979",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797508388218
+  },
+  {
+   "code": "3445",
+   "total": 180,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797508418633
+  },
+  {
+   "code": "1113",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1797508600777
+  },
+  {
+   "code": "3350",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797508817703
+  },
+  {
+   "code": "1390",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797514651630
+  },
+  {
+   "code": "1389",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797514661942
+  },
+  {
+   "code": "2974",
+   "total": 120,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797514938615
+  },
+  {
+   "code": "2152",
+   "total": 360,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797517798373
+  },
+  {
+   "code": "2153",
+   "total": 360,
+   "pallet": "P3",
+   "via": "codigo",
+   "at": 1797517856458
+  }
+ ],
+ "nuevos": {
+  "8411580034590": "3445",
+  "8436003691655": "2153"
+ },
+ "cajasN": {
+  "6523716005144": "2593",
+  "3514123323375": "1113"
+ },
+ "salt": {},
+ "inicio": 1797450275154,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_2527_P1_i5e.jpg",
+  "producto_1388_P1_kv1.jpg",
+  "producto_645_P1_akx.jpg",
+  "producto_2525_P1_reb.jpg",
+  "producto_2593_P1_3po.jpg",
+  "producto_725_P1_g08.jpg",
+  "producto_2591_P1_7x9.jpg",
+  "producto_2520_P1_nzk.jpg",
+  "producto_2521_P1_pcu.jpg",
+  "producto_3399_P2_0rn.jpg",
+  "producto_2765_P2_74t.jpg",
+  "producto_2979_P2_xrt.jpg",
+  "producto_3445_P2_tqt.jpg",
+  "producto_1113_P2_8de.jpg",
+  "producto_3350_P2_jjk.jpg",
+  "producto_1390_P2_451.jpg",
+  "producto_1389_P2_ano.jpg",
+  "producto_2974_P2_qw3.jpg",
+  "producto_2152_P3_vcv.jpg",
+  "producto_2153_P3_ugj.jpg"
+ ]
+}

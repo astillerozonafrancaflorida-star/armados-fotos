@@ -1,0 +1,58 @@
+{
+ "nombre": "MARIO A5598 03DIC26",
+ "pedido": [
+  "A5598-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Sebastian",
+ "fecha": "2026-12-03T12:20:12.878Z",
+ "lineas": [
+  {
+   "code": "1",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "3565",
+   "name": "CHAMPAGNE DOM PERIGNON BLANC 2018 SIN ESTUCHE 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  }
+ ],
+ "ents": [
+  {
+   "code": "1",
+   "total": 600,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796299286825
+  },
+  {
+   "code": "3565",
+   "total": 30,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796299759794
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "881216403669": "1",
+  "3185370820230": "3565"
+ },
+ "salt": {},
+ "inicio": 1796299251114,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "producto_1_P3_oss.jpg",
+  "producto_3565_P3_t1j.jpg"
+ ]
+}

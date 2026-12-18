@@ -1,0 +1,235 @@
+{
+ "tipo": "dua-index",
+ "lista": [
+  {
+   "n": "865456",
+   "at": 1796414091862,
+   "por": "ANALIA",
+   "nota": "NEUTAX",
+   "pedidos": [
+    "A5603-x9XYAgqh"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835578",
+   "at": 1796644753707,
+   "por": "ANALIA",
+   "nota": "FM",
+   "pedidos": [
+    "A5520-WuVn7ILm"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835805",
+   "at": 1796663306250,
+   "por": "ANALIA",
+   "nota": "PROMEDICO",
+   "pedidos": [
+    "A5565-A5599-A5605-BZ0mfXqa",
+    "A5570-xMaDmxQw",
+    "A5618-EedTnEHI"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835804",
+   "at": 1796664000625,
+   "por": "ANALIA",
+   "nota": "MARIO H VIDALES Y CIA",
+   "pedidos": [
+    "A5554-iMZ7we40",
+    "A5598-w3RxOdMU",
+    "A5607-Jlajtn2J",
+    "A5514-kUmAeQ5X",
+    "A5609-eSorRrep"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835963",
+   "at": 1796672346629,
+   "por": "ANALIA",
+   "nota": "LUMIEN",
+   "pedidos": [
+    "A5571-LQRLxS0M"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835834",
+   "at": 1796674167744,
+   "por": "ANALIA",
+   "nota": "LUMIEN",
+   "pedidos": [
+    "A5517-uBcbObxU"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835456",
+   "at": 1796749607800,
+   "por": "Mario",
+   "nota": "NEUTAX -",
+   "pedidos": [
+    "A5610-HQPFqUbO"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "836627",
+   "at": 1796827933130,
+   "por": "Mario",
+   "nota": "",
+   "pedidos": [
+    "A5633-A5504-A5562-XwMl2kW5",
+    "A5515-0IraPHWn",
+    "A5568-2WfmFK0c",
+    "A5613-A5614-A5615-ijcZrpsd",
+    "A5624-A5625-ALv8HDMr",
+    "A5632-4s95n4Wx"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "835287",
+   "at": 1797000926776,
+   "por": "ANALIA",
+   "nota": "LETRA",
+   "pedidos": [
+    "S00364-utx8zsrp"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "252035",
+   "at": 1797248893587,
+   "por": "ANALIA",
+   "nota": "IBERPARK",
+   "pedidos": [
+    "A5611-pxBxmSO7",
+    "A5622-mRTEwOHo"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "244120",
+   "at": 1797253004143,
+   "por": "ANALIA",
+   "nota": "RECAHO",
+   "pedidos": [
+    "A5592-A5593-f2MygdSK"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "837993",
+   "at": 1797261122655,
+   "por": "ANALIA",
+   "nota": "PROMEDICO",
+   "pedidos": [
+    "A5639-BAKe5U7J",
+    "A5630-SLW8Ghys",
+    "A5631-eppx7M7D",
+    "A5659-4LhgIqPK"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "837920",
+   "at": 1797268113570,
+   "por": "ANALIA",
+   "nota": "CASA AMERICA",
+   "pedidos": [
+    "A5661-eyPZPo4t",
+    "A5653-QxsZQJxK"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "838566",
+   "at": 1797356403233,
+   "por": "ANALIA",
+   "nota": "VESPA",
+   "pedidos": [
+    "A5623-A5628-1RA-oAYd8UVB"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "838471",
+   "at": 1797430384709,
+   "por": "ANALIA",
+   "nota": "BOREMIX",
+   "pedidos": [
+    "S00428-QzzTbiM9"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "838777",
+   "at": 1797441756215,
+   "por": "ANALIA",
+   "nota": "BRANDARG CHUY",
+   "pedidos": [
+    "A5673-bLInPlBK",
+    "A5651-vVEwvoq4",
+    "A5638-2ftBvv4H",
+    "A5637-w28QhPjx",
+    "A5636-c0PlhjwB",
+    "A5650-JzdjRgpA"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "838953",
+   "at": 1797445303751,
+   "por": "ANALIA",
+   "nota": "LUMIEN",
+   "pedidos": [
+    "A5665-6orEfNeX",
+    "A5627-FFmhx9vq",
+    "A5649-rbnTtFNp"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "839222",
+   "at": 1797513370528,
+   "por": "ANALIA",
+   "nota": "MARIO H VIDALES Y CIA",
+   "pedidos": [
+    "A5656-A5670-opECQZ6y"
+   ],
+   "facturas": []
+  },
+  {
+   "n": "839329",
+   "at": 1797519733751,
+   "por": "ANALIA",
+   "nota": "HIPER",
+   "pedidos": [
+    "A5666-3zs00mgb",
+    "A5664-nn8nWVny"
+   ],
+   "facturas": [],
+   "anulada": true,
+   "anulada_por": "ANALIA",
+   "anulada_at": 1797519743717
+  },
+  {
+   "n": "839329",
+   "at": 1797519779041,
+   "por": "ANALIA",
+   "nota": "HIPER",
+   "pedidos": [
+    "A5666-3zs00mgb",
+    "A5664-nn8nWVny",
+    "A5680-QyyGMMyc",
+    "A5682-YH7Hypw2"
+   ],
+   "facturas": []
+  }
+ ]
+}

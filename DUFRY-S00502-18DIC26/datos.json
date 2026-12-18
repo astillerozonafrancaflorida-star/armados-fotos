@@ -1,0 +1,85 @@
+{
+ "nombre": "DUFRY S00502 18DIC26",
+ "pedido": [
+  "S00502"
+ ],
+ "cliente": "DUFRY URUGUAY CARRASCO",
+ "entrega": "DUFRY URUGUAY CARRASCO",
+ "armo": "Denis",
+ "fecha": "2026-12-18T12:59:27.468Z",
+ "lineas": [
+  {
+   "code": "3532",
+   "name": "VINO ALMA VIVA 2024 750 ML ",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "1894",
+   "name": "VINO VEGA SICILIA UNICO 2015 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3189",
+   "name": "VINO ANTINORI TIGNANELLO 2023 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2621",
+   "name": "VINO NIEPOORT VERTENTE 2022 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  }
+ ],
+ "ents": [
+  {
+   "code": "3532",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797598163900
+  },
+  {
+   "code": "3189",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797598298952
+  },
+  {
+   "code": "2621",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797598310645
+  },
+  {
+   "code": "1894",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797598412998
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797598136425,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3532_P1_oa3.jpg",
+  "producto_3189_P1_hbp.jpg",
+  "producto_2621_P1_l9a.jpg",
+  "producto_1894_P1_hun.jpg"
+ ]
+}

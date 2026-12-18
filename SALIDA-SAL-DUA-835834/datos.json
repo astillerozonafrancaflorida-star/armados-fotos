@@ -1,0 +1,59 @@
+{
+ "salida": "SAL-DUA-835834",
+ "dua": "835834",
+ "titulo": "DUA 835834 · BRANDARG SAS · A5517 · A169 · 1 PLT",
+ "nota": "LUMIEN · Orden de salida de ANALIA",
+ "matricula": "ATP5051",
+ "chofer": "",
+ "op": "Brian",
+ "cerrada": "2026-12-08T13:30:26.988Z",
+ "motivo": "",
+ "total": 1,
+ "ok": 1,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5517|P1",
+   "grupo": "LUMIEN · A5517 · A169",
+   "p": "P1",
+   "bot": 12,
+   "on": true,
+   "at": 1796735612399,
+   "op": "Brian",
+   "via": "foto",
+   "foto": "qr_A5517_P1_mxepzoui.jpg"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5517",
+   "alias": [
+    "A5517",
+    "A169"
+   ],
+   "nombre": "LUMIEN · A5517 · A169",
+   "cliente": "BRANDARG SAS",
+   "entrega": "LUMIEN",
+   "carpeta": "BRANDARG-LUMIEN-A5517-A169",
+   "armo": "Manual",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 12,
+     "items": [
+      [
+       "2563",
+       "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+       12
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5517-uBcbObxU"
+  }
+ ],
+ "extra": []
+}

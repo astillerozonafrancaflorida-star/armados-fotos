@@ -1,0 +1,178 @@
+{
+ "salida": "SAL-DUA-840343",
+ "dua": "840343",
+ "titulo": "DUA 840343 · LUMIEN LTDA · A5644 · A5645 · A5646 · 4 PLT",
+ "nota": "LUMIEN · Orden de salida de ANALIA",
+ "matricula": "FTP2862",
+ "chofer": "V.Guia",
+ "op": "Natalia",
+ "cerrada": "2026-12-21T19:44:07.141Z",
+ "motivo": "",
+ "total": 4,
+ "ok": 4,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5644-A5645-A5646|P1",
+   "grupo": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+   "p": "P1",
+   "bot": 582,
+   "on": true,
+   "at": 1797882033718,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5644-A5645-A5646|P2",
+   "grupo": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+   "p": "P2",
+   "bot": 960,
+   "on": true,
+   "at": 1797881727402,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5644-A5645-A5646|P3",
+   "grupo": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+   "p": "P3",
+   "bot": 372,
+   "on": true,
+   "at": 1797881819823,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5644-A5645-A5646|P4",
+   "grupo": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+   "p": "P4",
+   "bot": 720,
+   "on": true,
+   "at": 1797881677667,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5644-A5645-A5646",
+   "alias": [
+    "A5644-A5645-A5646",
+    "A5644",
+    "A5645",
+    "A5646"
+   ],
+   "nombre": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "carpeta": "LUMIEN-A5644-A5645-A5646-18DIC26",
+   "armo": "Denis",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 582,
+     "items": [
+      [
+       "202",
+       "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+       180
+      ],
+      [
+       "2764",
+       "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+       90
+      ],
+      [
+       "2765",
+       "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+       180
+      ],
+      [
+       "2766",
+       "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+       72
+      ],
+      [
+       "3131",
+       "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+       60
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 960,
+     "items": [
+      [
+       "2052",
+       "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+       60
+      ],
+      [
+       "2152",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+       36
+      ],
+      [
+       "2153",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+       36
+      ],
+      [
+       "2259",
+       "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+       24
+      ],
+      [
+       "3237",
+       "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+       240
+      ],
+      [
+       "3239",
+       "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+       240
+      ],
+      [
+       "3241",
+       "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+       240
+      ],
+      [
+       "3400",
+       "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+       84
+      ]
+     ]
+    },
+    {
+     "p": "P3",
+     "bot": 372,
+     "items": [
+      [
+       "2978",
+       "VINO PINTIA 2021 375 ML",
+       372
+      ]
+     ]
+    },
+    {
+     "p": "P4",
+     "bot": 720,
+     "items": [
+      [
+       "2978",
+       "VINO PINTIA 2021 375 ML",
+       720
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5644-A5645-A5646-hBGFMO4S"
+  }
+ ],
+ "extra": []
+}

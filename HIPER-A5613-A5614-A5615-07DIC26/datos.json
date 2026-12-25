@@ -1,0 +1,183 @@
+{
+ "nombre": "HIPER A5613 A5614 A5615 07DIC26",
+ "pedido": [
+  "A5613-EF",
+  "A5614-EF",
+  "A5615-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-07T14:28:59.557Z",
+ "lineas": [
+  {
+   "code": "2092",
+   "name": "VINO HARLAN ESTATE 2021 750 ML",
+   "qty": 3,
+   "upc": 3,
+   "armado": 3
+  },
+  {
+   "code": "2454",
+   "name": "VINO CORIMBO I 2018 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2259",
+   "name": "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "2849",
+   "name": "VINO OPUS ONE 2022 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3350",
+   "name": "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+   "qty": 240,
+   "upc": 12,
+   "armado": 240
+  },
+  {
+   "code": "2726",
+   "name": "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "1694",
+   "name": "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "1839",
+   "name": "VINO TOKAJI OREMUS ASZU 3 PUTTONYOS 2013 500 ML",
+   "qty": 132,
+   "upc": 6,
+   "armado": 132
+  },
+  {
+   "code": "3430",
+   "name": "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1112",
+   "name": "VINO GERARD BERTRAND COTE DES ROSES ROSE 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  }
+ ],
+ "ents": [
+  {
+   "code": "3350",
+   "total": 240,
+   "pallet": "P3",
+   "via": "codigo",
+   "at": 1796647693036
+  },
+  {
+   "code": "2849",
+   "total": 60,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796647736589
+  },
+  {
+   "code": "1694",
+   "total": 120,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796648695804
+  },
+  {
+   "code": "2726",
+   "total": 120,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796648908459
+  },
+  {
+   "code": "2259",
+   "total": 600,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796650209662
+  },
+  {
+   "code": "1112",
+   "total": 60,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796651986908
+  },
+  {
+   "code": "3430",
+   "total": 24,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796652069694
+  },
+  {
+   "code": "1839",
+   "total": 132,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796652317459
+  },
+  {
+   "code": "2454",
+   "total": 12,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796652825005
+  },
+  {
+   "code": "2092",
+   "total": 3,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796653025459
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "500500408769": "1112"
+ },
+ "salt": {},
+ "inicio": 1796645781464,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "producto_3350_P3_uvx.jpg",
+  "producto_2849_P3_45v.jpg",
+  "producto_1694_P3_e1l.jpg",
+  "producto_2726_P3_xvc.jpg",
+  "producto_2259_P4_fgm.jpg",
+  "producto_1112_P4_pgf.jpg",
+  "producto_3430_P4_uzp.jpg",
+  "producto_1839_P4_1le.jpg",
+  "producto_2454_P4_0k1.jpg",
+  "producto_2092_P4_66i.jpg"
+ ]
+}

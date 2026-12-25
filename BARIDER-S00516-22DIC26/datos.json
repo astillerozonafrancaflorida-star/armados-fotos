@@ -1,0 +1,209 @@
+{
+ "nombre": "BARIDER S00516 22DIC26",
+ "pedido": [
+  "S00516"
+ ],
+ "cliente": "BARIDER SA, COLONIA EXPRESS",
+ "entrega": "COLONIA EXPRESS",
+ "armo": "Denis Pecora",
+ "fecha": "2026-12-22T05:41:21.217Z",
+ "lineas": [
+  {
+   "code": "2153",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "2520",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+   "qty": 240,
+   "upc": 12,
+   "armado": 240
+  },
+  {
+   "code": "2521",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+   "qty": 240,
+   "upc": 12,
+   "armado": 240
+  },
+  {
+   "code": "2525",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+   "qty": 240,
+   "upc": 12,
+   "armado": 240
+  },
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "966",
+   "name": "LICOR COINTREAU 700 ML",
+   "qty": 72,
+   "upc": 12,
+   "armado": 72
+  },
+  {
+   "code": "1442",
+   "name": "PONCHE KUBA 700 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "967",
+   "name": "LICOR COINTREAU NOIR 700 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "923",
+   "name": "VERMOUTH ROSSO BOTTEGA 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "394",
+   "name": "LICOR BOTTEGA PANNA COTTA 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1533",
+   "name": "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2294",
+   "name": "WHISKY GLENMORANGIE THE ORIGINAL 12 AÑOS 1000 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  }
+ ],
+ "ents": [
+  {
+   "code": "1442",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797902090835
+  },
+  {
+   "code": "966",
+   "total": 72,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797902115808
+  },
+  {
+   "code": "622",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797902142348
+  },
+  {
+   "code": "2525",
+   "total": 240,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797902675977
+  },
+  {
+   "code": "2521",
+   "total": 240,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797903020177
+  },
+  {
+   "code": "2520",
+   "total": 240,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797903033278
+  },
+  {
+   "code": "967",
+   "total": 18,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797911101310
+  },
+  {
+   "code": "394",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1797911127949
+  },
+  {
+   "code": "923",
+   "total": 48,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1797911152275
+  },
+  {
+   "code": "1533",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797911186416
+  },
+  {
+   "code": "2294",
+   "total": 24,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797911294103
+  },
+  {
+   "code": "2153",
+   "total": 240,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797917071635
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797902075107,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_1442_P1_uet.jpg",
+  "producto_966_P1_off.jpg",
+  "producto_622_P1_fu1.jpg",
+  "producto_2525_P1_b53.jpg",
+  "producto_2521_P1_trr.jpg",
+  "producto_2520_P1_e8f.jpg",
+  "producto_967_P2_wjv.jpg",
+  "producto_394_P2_mpd.jpg",
+  "producto_923_P2_mzs.jpg",
+  "producto_1533_P2_j4l.jpg",
+  "producto_2294_P2_h34.jpg",
+  "producto_2153_P2_v5f.jpg"
+ ]
+}

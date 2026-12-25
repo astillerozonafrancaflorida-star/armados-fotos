@@ -1,0 +1,252 @@
+{
+ "nombre": "PROMEDICO A5701 A5685 A5660 A5595 24DIC26",
+ "pedido": [
+  "A5701-EF",
+  "A5685-EF",
+  "A5660-EF",
+  "A5595-EF"
+ ],
+ "cliente": "PROMEDICO S.A.",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Denis",
+ "fecha": "2026-12-24T14:05:34.508Z",
+ "lineas": [
+  {
+   "code": "3557",
+   "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3558",
+   "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3559",
+   "name": "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3555",
+   "name": "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "3543",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3542",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3547",
+   "name": "VINO CHATEAU LOS BOLDOS GRAN RESERVA CABERNET 2024 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3546",
+   "name": "VINO CHATEAU LOS BOLDOS GRAN RESERVA CARMENERE 2024 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "3556",
+   "name": "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3544",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3545",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 2026 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2416",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1879",
+   "name": "CHAMPAGNE NICOLAS FEUILLATTE RESERVE EXCLUSIVE BRUT 6000 ML",
+   "qty": 1,
+   "upc": 6,
+   "armado": 1
+  },
+  {
+   "code": "1432",
+   "name": "VINO MATEUS BRANCO 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  }
+ ],
+ "ents": [
+  {
+   "code": "3555",
+   "total": 90,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798114800537
+  },
+  {
+   "code": "3556",
+   "total": 12,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115494449
+  },
+  {
+   "code": "3559",
+   "total": 12,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115545000
+  },
+  {
+   "code": "3558",
+   "total": 12,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115562249
+  },
+  {
+   "code": "3557",
+   "total": 12,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115576361
+  },
+  {
+   "code": "3543",
+   "total": 60,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115624763
+  },
+  {
+   "code": "2416",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798115652180
+  },
+  {
+   "code": "3545",
+   "total": 36,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115672959
+  },
+  {
+   "code": "3544",
+   "total": 36,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115701551
+  },
+  {
+   "code": "3542",
+   "total": 60,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798116533118
+  },
+  {
+   "code": "3546",
+   "total": 24,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798116563559
+  },
+  {
+   "code": "3547",
+   "total": 36,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798117080476
+  },
+  {
+   "code": "1432",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798119540021
+  },
+  {
+   "code": "1879",
+   "total": 1,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798119651200
+  }
+ ],
+ "nuevos": {
+  "7804338000021": "3543",
+  "17804315002632": "3555",
+  "17804315016066": "3556",
+  "804315304962": "3559",
+  "17804315002359": "3558",
+  "27804315063369": "3557",
+  "27804338000032": "3545",
+  "27804338000018": "3544",
+  "27804338000629": "3542",
+  "27804338000643": "3546",
+  "27804338000469": "3547"
+ },
+ "cajasN": {
+  "27804338000025": "3543"
+ },
+ "salt": {},
+ "inicio": 1798112842100,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3555_P1_lkg.jpg",
+  "producto_3556_P1_71o.jpg",
+  "producto_3559_P1_isj.jpg",
+  "producto_3558_P1_5gc.jpg",
+  "producto_3557_P1_gu2.jpg",
+  "producto_3543_P1_szt.jpg",
+  "producto_2416_P1_an9.jpg",
+  "producto_3545_P1_s4m.jpg",
+  "producto_3544_P1_ejs.jpg",
+  "producto_3542_P1_uv2.jpg",
+  "producto_3546_P1_vc5.jpg",
+  "producto_3547_P1_wbr.jpg",
+  "producto_1432_P1_tfv.jpg",
+  "producto_1879_P1_2j0.jpg"
+ ]
+}

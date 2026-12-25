@@ -1,0 +1,11 @@
+*ARMADO A5690 · A5698 — MARIO H VIDALES Y CIA SC*
+Armó: Denis · 24/12 08:57
+✅ Completo: 15/15 líneas OK · 622/622 botellas
+
+*Pallets:*
+*P1:* 910 (2 cj) · 911 (6 cj) · 1164 (2 cj + 1 u.) · 1478 (30 cj) · 1693 (1 u.) · 1994 (3 cj) · 2200 (2 cj) · 2972 (10 cj) · 3181 (5 cj) · 3183 (5 cj) · 3476 (2 cj) · 3582 (2 u.) · 3585 (2 cj) · 📷 4/4
+*P2:* 332 (30 cj) · 2374 (5 cj) · 📷 4/4
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 8031822060240 → 3181 VINO BRANCAIA CHIANTI CLASSICO 2024 750 ML
+• 8436557310866 → 2200 VINO EMILIO MORO 2022 750 ML

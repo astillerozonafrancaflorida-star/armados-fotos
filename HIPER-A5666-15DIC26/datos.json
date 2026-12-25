@@ -1,0 +1,326 @@
+{
+ "nombre": "HIPER A5666 15DIC26",
+ "pedido": [
+  "A5666-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Denis",
+ "fecha": "2026-12-16T12:12:24.244Z",
+ "lineas": [
+  {
+   "code": "2416",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3556",
+   "name": "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3557",
+   "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3558",
+   "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3559",
+   "name": "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3141",
+   "name": "VINO MEMORIAS 2024 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "3532",
+   "name": "VINO ALMA VIVA 2024 750 ML ",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3543",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3542",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3555",
+   "name": "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3549",
+   "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3544",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3545",
+   "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 2026 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3397",
+   "name": "VINO ERRAZURIZ DON MAXIMIANO FOUNDER'S RESERVE 2022 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "2703",
+   "name": "VINO EL PRINCIPAL 2022 1500 ML",
+   "qty": 10,
+   "upc": 1,
+   "armado": 10
+  },
+  {
+   "code": "2355",
+   "name": "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "1813",
+   "name": "VINO ROCAS DE SEÑA 2022 750 ML",
+   "qty": 138,
+   "upc": 6,
+   "armado": 138
+  },
+  {
+   "code": "387",
+   "name": "VINO CHATEAU LOS BOLDOS VIEILLES VIGNES CABERNET 750 ML",
+   "qty": 3,
+   "upc": 6,
+   "armado": 3
+  },
+  {
+   "code": "3431",
+   "name": "VINO EL PRINCIPAL 2022 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  }
+ ],
+ "ents": [
+  {
+   "code": "3141",
+   "total": 600,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797346923743
+  },
+  {
+   "code": "3532",
+   "total": 120,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797348009729
+  },
+  {
+   "code": "3549",
+   "total": 120,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797348228367
+  },
+  {
+   "code": "3431",
+   "total": 120,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797348930861
+  },
+  {
+   "code": "3544",
+   "total": 120,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797354994090
+  },
+  {
+   "code": "3559",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797355733635
+  },
+  {
+   "code": "3556",
+   "total": 60,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797356641112
+  },
+  {
+   "code": "3558",
+   "total": 60,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797356925826
+  },
+  {
+   "code": "3557",
+   "total": 60,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797357318139
+  },
+  {
+   "code": "3545",
+   "total": 120,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797358855410
+  },
+  {
+   "code": "3543",
+   "total": 240,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797360069962
+  },
+  {
+   "code": "3542",
+   "total": 240,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797361153078
+  },
+  {
+   "code": "2416",
+   "total": 240,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797363403679
+  },
+  {
+   "code": "3555",
+   "total": 180,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797364747654
+  },
+  {
+   "code": "3397",
+   "total": 48,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797420326230
+  },
+  {
+   "code": "2355",
+   "total": 120,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797420345293
+  },
+  {
+   "code": "1813",
+   "total": 138,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797421670786
+  },
+  {
+   "code": "2703",
+   "total": 10,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797422321395
+  },
+  {
+   "code": "387",
+   "total": 3,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797422539500
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797346899725,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "producto_3141_P1_cvl.jpg",
+  "producto_3532_P2_920.jpg",
+  "producto_3549_P2_2tf.jpg",
+  "producto_3431_P2_3j0.jpg",
+  "producto_3544_P2_nqs.jpg",
+  "producto_3559_P2_iuj.jpg",
+  "producto_3556_P3_1uy.jpg",
+  "producto_3558_P3_yjq.jpg",
+  "producto_3557_P3_5y1.jpg",
+  "producto_3545_P3_o27.jpg",
+  "producto_3543_P3_rfa.jpg",
+  "producto_3542_P3_cdh.jpg",
+  "producto_2416_P4_jtb.jpg",
+  "producto_3555_P4_w03.jpg",
+  "producto_3397_P5_4ss.jpg",
+  "producto_2355_P5_tcp.jpg",
+  "producto_1813_P5_g9e.jpg",
+  "producto_2703_P5_dcf.jpg",
+  "producto_387_P5_g06.jpg"
+ ]
+}

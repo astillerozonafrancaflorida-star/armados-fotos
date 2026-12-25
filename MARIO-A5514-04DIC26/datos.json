@@ -1,0 +1,158 @@
+{
+ "nombre": "MARIO A5514 04DIC26",
+ "pedido": [
+  "A5514-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Denis Pecora",
+ "fecha": "2026-12-06T22:14:23.049Z",
+ "lineas": [
+  {
+   "code": "1597",
+   "name": "VINO CHATEAU PAVIE 2021 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3494",
+   "name": "VINO CHATEAU COS D ESTOURNEL SAINT ESTEPHE 2021 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3505",
+   "name": "VINO CHATEAU CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "3511",
+   "name": "VINO CHATEAU RAUZAN SEGLA MARGAUX 2021 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3090",
+   "name": "VINO CHATEAU DUCRU-BEAUCAILLOU SAINT JULIEN AOC ROUGE 2023 750 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "3491",
+   "name": "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3522",
+   "name": "VINO CHATEAU PICHON LONGUEVILLE LALANDE 2017 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3517",
+   "name": "VINO CHATEAU SOCIANDO MALLET 2021 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3498",
+   "name": "VINO CHATEAU LEOVILLE LAS CASES LE PETIT LION SAINT JULIEN 2019 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "3491",
+   "total": 240,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796333965312
+  },
+  {
+   "code": "3511",
+   "total": 30,
+   "pallet": "P9",
+   "via": "caja",
+   "at": 1796334268027
+  },
+  {
+   "code": "3090",
+   "total": 72,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796334475913
+  },
+  {
+   "code": "3494",
+   "total": 60,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796335108189
+  },
+  {
+   "code": "1597",
+   "total": 30,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796336032822
+  },
+  {
+   "code": "3505",
+   "total": 6,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796336906932
+  },
+  {
+   "code": "3498",
+   "total": 12,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796338363480
+  },
+  {
+   "code": "3517",
+   "total": 36,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796348546059
+  },
+  {
+   "code": "3522",
+   "total": 60,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796594706766
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "774456686025": "3511"
+ },
+ "salt": {},
+ "inicio": 1796333786273,
+ "lotes": [],
+ "fotos": [
+  "producto_3491_P9_x2f.jpg",
+  "producto_3511_P9_hjc.jpg",
+  "producto_3090_P9_fqc.jpg",
+  "producto_3494_P9_x5q.jpg",
+  "producto_1597_P9_y5k.jpg",
+  "producto_3505_P9_y51.jpg",
+  "producto_3498_P9_l3w.jpg",
+  "producto_3517_P9_v64.jpg",
+  "producto_3522_P9_2tq.jpg"
+ ]
+}

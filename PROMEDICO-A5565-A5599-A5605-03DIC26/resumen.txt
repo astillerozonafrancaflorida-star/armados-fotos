@@ -1,0 +1,13 @@
+*ARMADO A5565 · A5599 · A5605 — PROMEDICO S.A.*
+Armó: Brian · 03/12 16:05
+✅ Completo: 10/10 líneas OK · 2.256/2.256 botellas
+
+*Pallets:*
+*P1:* 721 (80 cj) · 📷 4/4
+*P2:* 721 (80 cj) · 📷 4/4
+*P3:* 721 (80 cj) · 📷 4/4
+*P4:* 721 (60 cj) · 1245 (2 cj + 6 u.) · 3261 (6 cj) · 3262 (6 cj) · 📷 4/4
+*P5:* 1273 (5 cj) · 3186 (10 cj) · 3474 (10 cj) · 3475 (5 cj) · 3477 (7 cj) · 3479 (1 cj) · 📷 4/4
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 3352370023880 → 721 CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML (caja x6)

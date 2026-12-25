@@ -1,0 +1,138 @@
+{
+ "nombre": "IBERPARK S00508 18DIC26",
+ "pedido": [
+  "S00508"
+ ],
+ "cliente": "IBERPARK SA",
+ "entrega": "IBERPARK SA",
+ "armo": "Denis",
+ "fecha": "2026-12-18T14:17:12.236Z",
+ "lineas": [
+  {
+   "code": "453",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL 1500 ML",
+   "qty": 5,
+   "upc": 3,
+   "armado": 5
+  },
+  {
+   "code": "1722",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT 1500 ML",
+   "qty": 3,
+   "upc": 3,
+   "armado": 3
+  },
+  {
+   "code": "15",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2785",
+   "name": "CHAMPAGNE LA GRANDE DAME BLANC 2018 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "2784",
+   "name": "CHAMPAGNE KRUG GRANDE CUVEE 173 EDITION CON ESTUCHE 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "3567",
+   "name": "CHAMPAGNE KRUG ROSE 29 EDITION 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  }
+ ],
+ "ents": [
+  {
+   "code": "2785",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1797595197334
+  },
+  {
+   "code": "453",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1797595387737
+  },
+  {
+   "code": "453",
+   "total": 3,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1797595457989
+  },
+  {
+   "code": "1722",
+   "total": 3,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1797595567482
+  },
+  {
+   "code": "15",
+   "total": 6,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1797595681246
+  },
+  {
+   "code": "3567",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1797595850687
+  },
+  {
+   "code": "2784",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1797596032441
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "11853703": "453",
+  "3049614239113": "2785",
+  "3049614234514": "1722",
+  "3258064129190": "3567",
+  "3258064128346": "2784"
+ },
+ "salt": {},
+ "inicio": 1797594860757,
+ "lotes": [
+  "15",
+  "453",
+  "1722",
+  "2784",
+  "2785",
+  "3567"
+ ],
+ "fotos": [
+  "producto_2785_ÁREA DE ARMADO_89a.jpg",
+  "producto_453_ÁREA DE ARMADO_94f.jpg",
+  "producto_453_ÁREA DE ARMADO_8o5.jpg",
+  "producto_1722_ÁREA DE ARMADO_1my.jpg",
+  "producto_15_ÁREA DE ARMADO_kv1.jpg",
+  "producto_3567_ÁREA DE ARMADO_y2h.jpg",
+  "producto_2784_ÁREA DE ARMADO_wzt.jpg",
+  "lote_15.jpg",
+  "lote_453.jpg",
+  "lote_1722.jpg",
+  "lote_2784.jpg",
+  "lote_2785.jpg",
+  "lote_3567.jpg"
+ ]
+}

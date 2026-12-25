@@ -1,0 +1,160 @@
+{
+ "nombre": "HIPER A5664 15DIC26",
+ "pedido": [
+  "A5664-EF",
+  "A5671-EF",
+  "A5672-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "ASTILLERO zff",
+ "fecha": "2026-12-15T20:12:12.348Z",
+ "lineas": [
+  {
+   "code": "2007",
+   "name": "VINO PERA VELHA GRAN RESERVA 2020 750 ML",
+   "qty": 48,
+   "upc": 3,
+   "armado": 45
+  },
+  {
+   "code": "2575",
+   "name": "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3157",
+   "name": "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "1",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "15",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "3564",
+   "name": "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3565",
+   "name": "CHAMPAGNE DOM PERIGNON BLANC 2018 SIN ESTUCHE 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3017",
+   "name": "VINO BARBI BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+   "qty": 422,
+   "upc": 6,
+   "armado": 422
+  }
+ ],
+ "ents": [
+  {
+   "code": "2575",
+   "total": 180,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1797346328453
+  },
+  {
+   "code": "3157",
+   "total": 120,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1797346382158
+  },
+  {
+   "code": "2007",
+   "total": 45,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797348037764
+  },
+  {
+   "code": "3565",
+   "total": 30,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797355411617
+  },
+  {
+   "code": "3564",
+   "total": 30,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797355445277
+  },
+  {
+   "code": "3017",
+   "total": 422,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797356169225
+  },
+  {
+   "code": "15",
+   "total": 600,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797360823570
+  },
+  {
+   "code": "1",
+   "total": 300,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797364632453
+  }
+ ],
+ "nuevos": {
+  "5601007478509": "3157"
+ },
+ "cajasN": {
+  "7478504": "3157",
+  "35601007476500": "2575"
+ },
+ "salt": {},
+ "inicio": 1797346219501,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_2575_P1_78j.jpg",
+  "producto_3157_P1_9tn.jpg",
+  "producto_2007_P1_5lt.jpg",
+  "producto_3565_P1_w3d.jpg",
+  "producto_3564_P1_1m0.jpg",
+  "producto_3017_P2_224.jpg",
+  "producto_15_P3_edt.jpg",
+  "producto_1_P2_tec.jpg"
+ ]
+}

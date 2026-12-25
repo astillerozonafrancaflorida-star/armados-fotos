@@ -1,0 +1,58 @@
+{
+ "nombre": "HIPER A5624 A5625 07DIC26",
+ "pedido": [
+  "A5624-EF",
+  "A5625-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-07T20:48:54.853Z",
+ "lineas": [
+  {
+   "code": "3441",
+   "name": "VINO ALVARO PALACIOS LES TERRASSES 2018 750 ML",
+   "qty": 30,
+   "upc": 12,
+   "armado": 30
+  },
+  {
+   "code": "2456",
+   "name": "VINO BARISTA PINOTAGE 2024 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  }
+ ],
+ "ents": [
+  {
+   "code": "3441",
+   "total": 30,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1796676082483
+  },
+  {
+   "code": "2456",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796676252989
+  }
+ ],
+ "nuevos": {
+  "8429073020203": "3441"
+ },
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796675999182,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3441_P1_2gy.jpg",
+  "producto_2456_P1_xvv.jpg"
+ ]
+}

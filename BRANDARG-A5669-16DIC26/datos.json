@@ -1,0 +1,55 @@
+{
+ "nombre": "BRANDARG A5669 16DIC26",
+ "pedido": [
+  "A5669-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "BRANDARG SAS",
+ "armo": "Denis",
+ "fecha": "2026-12-18T15:47:31.488Z",
+ "lineas": [
+  {
+   "code": "966",
+   "name": "LICOR COINTREAU 700 ML",
+   "qty": 300,
+   "upc": 12,
+   "armado": 300
+  },
+  {
+   "code": "3273",
+   "name": "LICOR SHERIDANS 700 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  }
+ ],
+ "ents": [
+  {
+   "code": "966",
+   "total": 300,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797449410743
+  },
+  {
+   "code": "3273",
+   "total": 300,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797608414210
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797449370598,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_966_P1_wgu.jpg",
+  "producto_3273_P1_ye1.jpg"
+ ]
+}

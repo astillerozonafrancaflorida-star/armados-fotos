@@ -1,0 +1,75 @@
+{
+ "nombre": "IBERPARK A5622 07DIC26",
+ "pedido": [
+  "A5622-EF"
+ ],
+ "cliente": "IBERPARK SA",
+ "entrega": "IBERPARK SA",
+ "armo": "Brian",
+ "fecha": "2026-12-07T17:43:30.949Z",
+ "lineas": [
+  {
+   "code": "3337",
+   "name": "VINO LAGAR DE CERVERA 2025 750 ML",
+   "qty": 660,
+   "upc": 6,
+   "armado": 660
+  },
+  {
+   "code": "3487",
+   "name": "VINO PAZO DE SEOANE 2025 750 ML ",
+   "qty": 168,
+   "upc": 6,
+   "armado": 168
+  }
+ ],
+ "ents": [
+  {
+   "code": "3337",
+   "total": 60,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1796664445812
+  },
+  {
+   "code": "3487",
+   "total": 168,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1796664563740
+  },
+  {
+   "code": "3337",
+   "total": 600,
+   "pallet": "P1",
+   "via": "armado",
+   "at": 1796664587060
+  }
+ ],
+ "nuevos": {
+  "8413529901048": "3337"
+ },
+ "cajasN": {
+  "28413529901042": "3337"
+ },
+ "salt": {},
+ "inicio": 1796664231950,
+ "lotes": [
+  "3337",
+  "3487"
+ ],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3337_P2_ajf.jpg",
+  "producto_3487_P2_fuk.jpg",
+  "lote_3337.jpg",
+  "lote_3487.jpg"
+ ]
+}

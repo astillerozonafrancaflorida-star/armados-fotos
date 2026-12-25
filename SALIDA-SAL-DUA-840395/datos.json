@@ -1,0 +1,593 @@
+{
+ "salida": "SAL-DUA-840395",
+ "dua": "840395",
+ "titulo": "DUA 840395 · BRANDARG SAS · A5634 · A5675 · A5652 · A5669 · A5574 · A5668 · 12 PLT",
+ "nota": "BRANDARG RIVERA · Orden de salida de ANALIA",
+ "matricula": "FTP2862",
+ "chofer": "V. Guía",
+ "op": "Natalia",
+ "cerrada": "2026-12-21T20:42:44.303Z",
+ "motivo": "",
+ "total": 12,
+ "ok": 12,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5634|P1",
+   "grupo": "BRANDARG SAS · A5634",
+   "p": "P1",
+   "bot": 660,
+   "on": true,
+   "at": 1797883442968,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5634|P2",
+   "grupo": "BRANDARG SAS · A5634",
+   "p": "P2",
+   "bot": 600,
+   "on": true,
+   "at": 1797885281478,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5634|P3",
+   "grupo": "BRANDARG SAS · A5634",
+   "p": "P3",
+   "bot": 600,
+   "on": true,
+   "at": 1797885211192,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5675|P1",
+   "grupo": "BRANDARG SAS · A5675",
+   "p": "P1",
+   "bot": 510,
+   "on": true,
+   "at": 1797882318066,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5675|P2",
+   "grupo": "BRANDARG SAS · A5675",
+   "p": "P2",
+   "bot": 576,
+   "on": true,
+   "at": 1797885290050,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5675|P3",
+   "grupo": "BRANDARG SAS · A5675",
+   "p": "P3",
+   "bot": 576,
+   "on": true,
+   "at": 1797885258360,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5652|P1",
+   "grupo": "CORDOBA FREE SHOP (RIVERA) · A5652",
+   "p": "P1",
+   "bot": 1680,
+   "on": true,
+   "at": 1797883001415,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5652|P2",
+   "grupo": "CORDOBA FREE SHOP (RIVERA) · A5652",
+   "p": "P2",
+   "bot": 1680,
+   "on": true,
+   "at": 1797883414966,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5669|P1",
+   "grupo": "BRANDARG SAS · A5669",
+   "p": "P1",
+   "bot": 600,
+   "on": true,
+   "at": 1797882329318,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5574|P1",
+   "grupo": "BRANDARG SAS · A5574",
+   "p": "P1",
+   "bot": 648,
+   "on": true,
+   "at": 1797882309167,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5574|P2",
+   "grupo": "BRANDARG SAS · A5574",
+   "p": "P2",
+   "bot": 396,
+   "on": true,
+   "at": 1797882324735,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5668|P1",
+   "grupo": "BRANDARG SAS · A5668",
+   "p": "P1",
+   "bot": 222,
+   "on": true,
+   "at": 1797882335330,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5634",
+   "alias": [
+    "A5634"
+   ],
+   "nombre": "BRANDARG SAS · A5634",
+   "cliente": "BRANDARG SAS",
+   "entrega": "BRANDARG SAS",
+   "carpeta": "BRANDARG-A5634-16DIC26",
+   "armo": "Brian",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 660,
+     "items": [
+      [
+       "3",
+       "CHAMPAGNE VEUVE CLICQUOT RICH ROSE ON ICE 750 ML",
+       60
+      ],
+      [
+       "622",
+       "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+       60
+      ],
+      [
+       "966",
+       "LICOR COINTREAU 700 ML",
+       240
+      ],
+      [
+       "1442",
+       "PONCHE KUBA 700 ML",
+       240
+      ],
+      [
+       "2234",
+       "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+       60
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 600,
+     "items": [
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       600
+      ]
+     ]
+    },
+    {
+     "p": "P3",
+     "bot": 600,
+     "items": [
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       600
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5634-naEsOimh"
+  },
+  {
+   "clave": "A5675",
+   "alias": [
+    "A5675"
+   ],
+   "nombre": "BRANDARG SAS · A5675",
+   "cliente": "BRANDARG SAS",
+   "entrega": "BRANDARG SAS",
+   "carpeta": "BRANDARG-A5675-16DIC26",
+   "armo": "Denis",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 510,
+     "items": [
+      [
+       "2",
+       "MOSCATO BOTTEGA PETALO AMORE 750 ML",
+       60
+      ],
+      [
+       "32",
+       "LICOR BOTTEGA RASPBERRY 500 ML",
+       18
+      ],
+      [
+       "43",
+       "LICOR BOTTEGA ESPRESSO 500 ML",
+       18
+      ],
+      [
+       "49",
+       "LICOR BOTTEGA CANNELLA 500 ML",
+       18
+      ],
+      [
+       "88",
+       "VINO OPORTO FERREIRA TAWNY 750 ML",
+       12
+      ],
+      [
+       "90",
+       "LICOR BOTTEGA MELONCINO 500 ML",
+       18
+      ],
+      [
+       "92",
+       "LICOR BOTTEGA GIANDUIA 500 ML",
+       18
+      ],
+      [
+       "96",
+       "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+       18
+      ],
+      [
+       "133",
+       "LICOR BOTTEGA PESCA 500 ML",
+       18
+      ],
+      [
+       "160",
+       "POETI PROSECCO DOC BOTTEGA 750 ML",
+       24
+      ],
+      [
+       "219",
+       "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+       36
+      ],
+      [
+       "327",
+       "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+       36
+      ],
+      [
+       "393",
+       "LICOR BOTTEGA SAMBUCA 700 ML",
+       12
+      ],
+      [
+       "394",
+       "LICOR BOTTEGA PANNA COTTA 500 ML",
+       18
+      ],
+      [
+       "577",
+       "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+       18
+      ],
+      [
+       "578",
+       "LICOR BOTTEGA TIRAMISU 500 ML",
+       12
+      ],
+      [
+       "579",
+       "LICOR BOTTEGA POMEGRANATE 500 ML",
+       18
+      ],
+      [
+       "580",
+       "LICOR BOTTEGA CAPPUCCINO 500 ML",
+       18
+      ],
+      [
+       "721",
+       "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+       18
+      ],
+      [
+       "736",
+       "LICOR GABRIEL BOUDIER CREME DE CASSIS DE DIJON 500 ML",
+       24
+      ],
+      [
+       "1018",
+       "LICOR BOTTEGA NERO 500 ML",
+       18
+      ],
+      [
+       "1028",
+       "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+       24
+      ],
+      [
+       "1581",
+       "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+       12
+      ],
+      [
+       "2361",
+       "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+       18
+      ],
+      [
+       "2593",
+       "CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML",
+       6
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 576,
+     "items": [
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       576
+      ]
+     ]
+    },
+    {
+     "p": "P3",
+     "bot": 576,
+     "items": [
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       576
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5675-WV6BoLAm"
+  },
+  {
+   "clave": "A5652",
+   "alias": [
+    "A5652"
+   ],
+   "nombre": "CORDOBA FREE SHOP (RIVERA) · A5652",
+   "cliente": "BRANDARG SAS",
+   "entrega": "CORDOBA FREE SHOP (RIVERA)",
+   "carpeta": "BRANDARG-A5652-15DIC26",
+   "armo": "Brian",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 1680,
+     "items": [
+      [
+       "1014",
+       "CERVEZA BUDWEISER LATA 473 ML",
+       1680
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 1680,
+     "items": [
+      [
+       "1014",
+       "CERVEZA BUDWEISER LATA 473 ML",
+       1680
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5652-PyfOhtwB"
+  },
+  {
+   "clave": "A5669",
+   "alias": [
+    "A5669"
+   ],
+   "nombre": "BRANDARG SAS · A5669",
+   "cliente": "BRANDARG SAS",
+   "entrega": "BRANDARG SAS",
+   "carpeta": "BRANDARG-A5669-16DIC26",
+   "armo": "Denis",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 600,
+     "items": [
+      [
+       "966",
+       "LICOR COINTREAU 700 ML",
+       300
+      ],
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       300
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5669-DYKA7myU"
+  },
+  {
+   "clave": "A5574",
+   "alias": [
+    "A5574"
+   ],
+   "nombre": "BRANDARG SAS · A5574",
+   "cliente": "BRANDARG SAS",
+   "entrega": "BRANDARG SAS",
+   "carpeta": "BRANDARG-A5574-16DIC26",
+   "armo": "Brian",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 648,
+     "items": [
+      [
+       "3104",
+       "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+       648
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 396,
+     "items": [
+      [
+       "3104",
+       "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+       72
+      ],
+      [
+       "3485",
+       "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+       84
+      ],
+      [
+       "3486",
+       "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+       240
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5574-PnN7C25V"
+  },
+  {
+   "clave": "A5668",
+   "alias": [
+    "A5668"
+   ],
+   "nombre": "BRANDARG SAS · A5668",
+   "cliente": "BRANDARG SAS",
+   "entrega": "BRANDARG SAS",
+   "carpeta": "BRANDARG-A5668-16DIC26",
+   "armo": "Brian",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 222,
+     "items": [
+      [
+       "32",
+       "LICOR BOTTEGA RASPBERRY 500 ML",
+       6
+      ],
+      [
+       "34",
+       "LICOR BOTTEGA CARAMEL 500 ML",
+       6
+      ],
+      [
+       "43",
+       "LICOR BOTTEGA ESPRESSO 500 ML",
+       6
+      ],
+      [
+       "96",
+       "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+       6
+      ],
+      [
+       "133",
+       "LICOR BOTTEGA PESCA 500 ML",
+       6
+      ],
+      [
+       "159",
+       "LICOR BOTTEGA GINGER 500 ML",
+       6
+      ],
+      [
+       "393",
+       "LICOR BOTTEGA SAMBUCA 700 ML",
+       6
+      ],
+      [
+       "394",
+       "LICOR BOTTEGA PANNA COTTA 500 ML",
+       6
+      ],
+      [
+       "577",
+       "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+       6
+      ],
+      [
+       "1022",
+       "LICOR BOTTEGA PISTACHO 500 ML",
+       12
+      ],
+      [
+       "1029",
+       "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+       6
+      ],
+      [
+       "1030",
+       "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+       6
+      ],
+      [
+       "1442",
+       "PONCHE KUBA 700 ML",
+       6
+      ],
+      [
+       "1533",
+       "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+       6
+      ],
+      [
+       "1581",
+       "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+       6
+      ],
+      [
+       "2361",
+       "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+       6
+      ],
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       120
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5668-yROBx5tm"
+  }
+ ],
+ "extra": []
+}

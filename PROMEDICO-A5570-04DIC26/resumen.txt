@@ -1,0 +1,18 @@
+*ARMADO A5570 — PROMEDICO S.A.*
+Armó: Brian · 04/12 10:39
+✅ Completo: 7/7 líneas OK · 3.084/3.084 botellas
+
+*Pallets:*
+*P1:* 3336 (100 cj) · 📷 4/4
+*P2:* 3336 (100 cj) · 📷 4/4
+*P3:* 3336 (100 cj) · 3484 (24 u.) · 📷 4/4
+*P4:* 3104 (100 cj) · 📷 4/4
+*P5:* 2426 (6 cj) · 2555 (40 cj) · 2789 (10 cj) · 2791 (4 cj) · 3104 (50 cj) · 📷 4/4
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 8413529761093 → 2789 VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML
+• 8425704211019 → 3484 VINO LA RIOJA ALTA EL CAMINO 2023 750 ML 
+• 8413529221054 → 2426 VINO LINDEIROS ALBARIÑO 2022 750 ML
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 28413529221058 → 2426 VINO LINDEIROS ALBARIÑO 2022 750 ML (caja x6)

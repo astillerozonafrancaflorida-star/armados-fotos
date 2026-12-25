@@ -1,0 +1,29 @@
+{
+ "nombre": "BRANDARG-LUMIEN-A5517-A169",
+ "pedido": [
+  "A5517-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "LUMIEN",
+ "armo": "Manual",
+ "fecha": "2026-11-24T15:14:00.000Z",
+ "lineas": [
+  {
+   "code": "2563",
+   "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "2563",
+   "total": 12,
+   "pallet": "P1",
+   "via": "manual",
+   "at": 1795533240000
+  }
+ ],
+ "nota": "Pallet armado a mano (sin app). Incluye además lo de la factura Brandarg A169, que no está en este sistema."
+}

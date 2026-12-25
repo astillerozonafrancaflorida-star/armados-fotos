@@ -1,0 +1,184 @@
+{
+ "salida": "SAL-DUA-NEUTAX",
+ "dua": "NEUTAX",
+ "titulo": "DUA NEUTAX · NEUTAX S.R.L. · A5674 · 3 PLT",
+ "nota": "Orden de salida de ANALIA",
+ "matricula": "MTP6017",
+ "chofer": "Fernández",
+ "op": "Natalia",
+ "cerrada": "2026-12-22T13:11:16.469Z",
+ "motivo": "",
+ "total": 3,
+ "ok": 3,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5674|P1",
+   "grupo": "NEUTRAL FREE SHOP · A5674",
+   "p": "P1",
+   "bot": 708,
+   "on": true,
+   "at": 1797944146556,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5674|P2",
+   "grupo": "NEUTRAL FREE SHOP · A5674",
+   "p": "P2",
+   "bot": 744,
+   "on": true,
+   "at": 1797943424777,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5674|P3",
+   "grupo": "NEUTRAL FREE SHOP · A5674",
+   "p": "P3",
+   "bot": 720,
+   "on": true,
+   "at": 1797944949926,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5674",
+   "alias": [
+    "A5674"
+   ],
+   "nombre": "NEUTRAL FREE SHOP · A5674",
+   "cliente": "NEUTAX S.R.L.",
+   "entrega": "NEUTRAL FREE SHOP",
+   "carpeta": "NEUTAX-A5674-16DIC26",
+   "armo": "Brian",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 708,
+     "items": [
+      [
+       "645",
+       "VINO MATEUS ORIGINAL ROSE 750 ML",
+       180
+      ],
+      [
+       "725",
+       "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+       24
+      ],
+      [
+       "1388",
+       "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+       60
+      ],
+      [
+       "2520",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+       120
+      ],
+      [
+       "2521",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+       120
+      ],
+      [
+       "2525",
+       "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+       120
+      ],
+      [
+       "2527",
+       "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+       36
+      ],
+      [
+       "2591",
+       "CHAMPAGNE POMMERY APANAGE BLANC DE BLANC 1874 CON ESTUCHE 750 ML",
+       24
+      ],
+      [
+       "2593",
+       "CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML",
+       24
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 744,
+     "items": [
+      [
+       "1113",
+       "VINO HAMPTON WATER 2024 750 ML",
+       60
+      ],
+      [
+       "1389",
+       "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+       60
+      ],
+      [
+       "1390",
+       "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+       60
+      ],
+      [
+       "2765",
+       "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+       72
+      ],
+      [
+       "2974",
+       "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+       120
+      ],
+      [
+       "2979",
+       "VINO MAISON SAINT AIX ROSE 2025 750 ML",
+       60
+      ],
+      [
+       "3350",
+       "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+       60
+      ],
+      [
+       "3399",
+       "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2024 750 ML",
+       72
+      ],
+      [
+       "3445",
+       "VINO ALVARO PALACIOS LA VENDIMIA 2019 750 ML",
+       180
+      ]
+     ]
+    },
+    {
+     "p": "P3",
+     "bot": 720,
+     "items": [
+      [
+       "2152",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+       360
+      ],
+      [
+       "2153",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+       360
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5674-LcsPQx3T"
+  }
+ ],
+ "extra": []
+}

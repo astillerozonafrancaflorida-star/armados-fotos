@@ -1,0 +1,125 @@
+{
+ "nombre": "BRANDARG A5634 16DIC26",
+ "pedido": [
+  "A5634-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "BRANDARG SAS",
+ "armo": "Brian",
+ "fecha": "2026-12-16T15:01:25.940Z",
+ "lineas": [
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2234",
+   "name": "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "966",
+   "name": "LICOR COINTREAU 700 ML",
+   "qty": 240,
+   "upc": 12,
+   "armado": 240
+  },
+  {
+   "code": "1442",
+   "name": "PONCHE KUBA 700 ML",
+   "qty": 240,
+   "upc": 12,
+   "armado": 240
+  },
+  {
+   "code": "3",
+   "name": "CHAMPAGNE VEUVE CLICQUOT RICH ROSE ON ICE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3273",
+   "name": "LICOR SHERIDANS 700 ML",
+   "qty": 1200,
+   "upc": 6,
+   "armado": 1200
+  }
+ ],
+ "ents": [
+  {
+   "code": "1442",
+   "total": 240,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797430635920
+  },
+  {
+   "code": "622",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1797430652700
+  },
+  {
+   "code": "2234",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797430826571
+  },
+  {
+   "code": "3",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797430969709
+  },
+  {
+   "code": "966",
+   "total": 240,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797430997252
+  },
+  {
+   "code": "3273",
+   "total": 600,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797432297576
+  },
+  {
+   "code": "3273",
+   "total": 600,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797432312887
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797430614096,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P3_cara1.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_1442_P1_6px.jpg",
+  "producto_622_P1_31o.jpg",
+  "producto_2234_P1_3wt.jpg",
+  "producto_3_P1_acv.jpg",
+  "producto_966_P1_n2r.jpg",
+  "producto_3273_P2_gvu.jpg",
+  "producto_3273_P3_oxj.jpg"
+ ]
+}

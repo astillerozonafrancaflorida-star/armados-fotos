@@ -1,0 +1,16 @@
+*ARMADO A5674 — NEUTAX S.R.L.*
+Armó: Brian · 17/12 11:46
+✅ Completo: 20/20 líneas OK · 2.172/2.172 botellas
+
+*Pallets:*
+*P1:* 645 (30 cj) · 725 (4 cj) · 1388 (10 cj) · 2520 (10 cj) · 2521 (10 cj) · 2525 (10 cj) · 2527 (9 cj) · 2591 (4 cj) · 2593 (4 cj) · 📷 4/4
+*P2:* 1113 (10 cj) · 1389 (10 cj) · 1390 (10 cj) · 2765 (12 cj) · 2974 (20 cj) · 2979 (5 cj) · 3350 (5 cj) · 3399 (12 cj) · 3445 (15 cj) · 📷 4/4
+*P3:* 2152 (60 cj) · 2153 (60 cj) · 📷 1/4
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 8411580034590 → 3445 VINO ALVARO PALACIOS LA VENDIMIA 2019 750 ML
+• 8436003691655 → 2153 ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 6523716005144 → 2593 CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML (caja x6)
+• 3514123323375 → 1113 VINO HAMPTON WATER 2024 750 ML (caja x6)

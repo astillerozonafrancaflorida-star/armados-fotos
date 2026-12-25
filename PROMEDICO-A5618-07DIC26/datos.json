@@ -1,0 +1,40 @@
+{
+ "nombre": "PROMEDICO A5618 07DIC26",
+ "pedido": [
+  "A5618-EF"
+ ],
+ "cliente": "PROMEDICO S.A.",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Denis Pecora",
+ "fecha": "2026-12-07T04:52:31.676Z",
+ "lineas": [
+  {
+   "code": "640",
+   "name": "VINO SAN MARZANO COLLEZIONE 50 VINO ROSSO D'ITALIA 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "640",
+   "total": 180,
+   "pallet": "P11",
+   "via": "lista",
+   "at": 1796617215383
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796617145515,
+ "lotes": [],
+ "fotos": [
+  "P11_cara1.jpg",
+  "P11_cara2.jpg",
+  "P11_cara3.jpg",
+  "P11_cara4.jpg",
+  "producto_640_P11_9y6.jpg"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "nombre": "VESPA A5597 07DIC26",
+ "pedido": [
+  "A5597-EF"
+ ],
+ "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+ "entrega": "LE CARROUSSEL FREE SHOP",
+ "armo": "Natalia",
+ "fecha": "2026-12-07T18:36:18.913Z",
+ "lineas": [
+  {
+   "code": "2553",
+   "name": "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+   "qty": 192,
+   "upc": 6,
+   "armado": 192
+  },
+  {
+   "code": "3022",
+   "name": "VINO SOLDERA CASE BASSE 2021 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  }
+ ],
+ "ents": [
+  {
+   "code": "2553",
+   "total": 192,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796666777353
+  },
+  {
+   "code": "3022",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796666870527
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1795789138780,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_2553_P1_l02.jpg",
+  "producto_3022_P1_eez.jpg"
+ ]
+}

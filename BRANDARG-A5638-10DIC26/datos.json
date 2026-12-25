@@ -1,0 +1,40 @@
+{
+ "nombre": "BRANDARG A5638 10DIC26",
+ "pedido": [
+  "A5638-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "SIX FREE SHOP (CHUY)",
+ "armo": "Joaquin",
+ "fecha": "2026-12-10T15:03:02.736Z",
+ "lineas": [
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  }
+ ],
+ "ents": [
+  {
+   "code": "622",
+   "total": 90,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796914593453
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796914134064,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_622_P1_7g9.jpg"
+ ]
+}

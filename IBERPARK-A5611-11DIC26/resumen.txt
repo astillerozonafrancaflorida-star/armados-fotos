@@ -1,0 +1,26 @@
+*ARMADO A5611 — IBERPARK SA*
+Armó: Natalia · 14/12 11:33
+⚠️ 1/3 líneas OK · 8.636/8.674 botellas
+
+*Diferencias:*
+• 2152 ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML: pedido 4.410, armado 4.409 → FALTAN 1
+• 2523 ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 250 ML: pedido 1.960, armado 1.923 → FALTAN 37
+
+*Pallets:*
+*P1:* 2152 (105 cj) · 📷 4/4
+*P2:* 2152 (105 cj) · 📷 4/4
+*P3:* 2152 (105 cj) · 📷 4/4
+*P4:* 2152 (105 cj) · 📷 4/4
+*P5:* 2152 (105 cj) · 📷 4/4
+*P6:* 2152 (104 cj + 5 u.) · 📷 4/4
+*P7:* 2152 (105 cj) · 📷 4/4
+*P8:* 2523 (160 cj + 3 u.) · 📷 4/4
+*P9:* 2153 (192 cj) · 📷 4/4
+*P10:* 2153 (192 cj) · 📷 4/4
+
+🏷️ Fotos de lote: 0/3 · faltan: 2152, 2153, 2523
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 3603691011 → 2523 ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 250 ML (caja x12)
+• 3843600369 → 2152 ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML (caja x6)
+• 62766003691656 → 2153 ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML (caja x6)

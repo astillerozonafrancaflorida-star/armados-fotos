@@ -1,0 +1,215 @@
+{
+ "nombre": "IBERPARK S00445 10DIC26",
+ "pedido": [
+  "S00445"
+ ],
+ "cliente": "IBERPARK SA",
+ "entrega": "IBERPARK SA",
+ "armo": "Joaquin y Natalia",
+ "fecha": "2026-12-14T13:40:26.236Z",
+ "lineas": [
+  {
+   "code": "327",
+   "name": "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+   "qty": 108,
+   "upc": 6,
+   "armado": 108
+  },
+  {
+   "code": "2548",
+   "name": "VINO ANTINORI SOLAIA 2022 750 ML",
+   "qty": 2,
+   "upc": 3,
+   "armado": 2
+  },
+  {
+   "code": "2901",
+   "name": "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2897",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3393",
+   "name": "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "2547",
+   "name": "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2972",
+   "name": "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "3180",
+   "name": "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2341",
+   "name": "VINO GAJA IDDA BLANCO 2024 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "3189",
+   "name": "VINO ANTINORI TIGNANELLO 2023 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "2902",
+   "name": "VINO MARCHESE ANTINORI RESERVA 2023 750 ML",
+   "qty": 38,
+   "upc": 6,
+   "armado": 38
+  },
+  {
+   "code": "3381",
+   "name": "VINO TORMARESCA NEPRICA PRIMITIVO 2025 750 ML",
+   "qty": 84,
+   "upc": 6,
+   "armado": 84
+  },
+  {
+   "code": "379",
+   "name": "COPA DE VINO ZALTO BORDEAUX X 1",
+   "qty": 30,
+   "upc": 1,
+   "armado": 30
+  }
+ ],
+ "ents": [
+  {
+   "code": "2901",
+   "total": 60,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1796903701313
+  },
+  {
+   "code": "2897",
+   "total": 60,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796903780731
+  },
+  {
+   "code": "2972",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "codigo",
+   "at": 1796903952583
+  },
+  {
+   "code": "3189",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "codigo",
+   "at": 1796904030046
+  },
+  {
+   "code": "2341",
+   "total": 24,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1796904209296
+  },
+  {
+   "code": "3180",
+   "total": 60,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796904312965
+  },
+  {
+   "code": "3393",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "codigo",
+   "at": 1796904436160
+  },
+  {
+   "code": "2902",
+   "total": 38,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796904517409
+  },
+  {
+   "code": "2547",
+   "total": 60,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796904608200
+  },
+  {
+   "code": "3381",
+   "total": 84,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796904713392
+  },
+  {
+   "code": "2548",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796904826331
+  },
+  {
+   "code": "327",
+   "total": 60,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1796913406487
+  },
+  {
+   "code": "327",
+   "total": 48,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1797255129141
+  },
+  {
+   "code": "379",
+   "total": 30,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1797255607936
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "8001935114529": "2902",
+  "8026530001944": "3381"
+ },
+ "salt": {},
+ "inicio": 1796902243547,
+ "lotes": [],
+ "fotos": [
+  "producto_327_ÁREA DE ARMADO_i0o.jpg",
+  "producto_379_ÁREA DE ARMADO_aev.jpg"
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "nombre": "CASA A5653 14DIC26",
+ "pedido": [
+  "A5653-EF"
+ ],
+ "cliente": "CASA AMERICA S.A.",
+ "entrega": "SHOPPING CHINA RIVERA",
+ "armo": "Brian",
+ "fecha": "2026-12-14T18:16:16.581Z",
+ "lineas": [
+  {
+   "code": "1014",
+   "name": "CERVEZA BUDWEISER LATA 473 ML",
+   "qty": 25200,
+   "upc": 24,
+   "armado": 25200
+  }
+ ],
+ "ents": [
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797268815132
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797269001316
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797269214095
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797269380571
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797269541508
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1797269710617
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P7",
+   "via": "lista",
+   "at": 1797269895422
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P8",
+   "via": "lista",
+   "at": 1797270451816
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1797271762639
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P10",
+   "via": "lista",
+   "at": 1797271946504
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P11",
+   "via": "lista",
+   "at": 1797271983960
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P12",
+   "via": "lista",
+   "at": 1797272026483
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P13",
+   "via": "lista",
+   "at": 1797272060837
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P14",
+   "via": "lista",
+   "at": 1797272094496
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P15",
+   "via": "lista",
+   "at": 1797272131564
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797268753839,
+ "lotes": [],
+ "fotos": [
+  "producto_1014_P1_ft7.jpg",
+  "producto_1014_P2_t9a.jpg",
+  "producto_1014_P3_lck.jpg",
+  "producto_1014_P4_ro4.jpg",
+  "producto_1014_P5_5xt.jpg",
+  "producto_1014_P6_drf.jpg",
+  "producto_1014_P7_qju.jpg",
+  "producto_1014_P8_453.jpg",
+  "producto_1014_P9_8t1.jpg",
+  "producto_1014_P10_7pu.jpg",
+  "producto_1014_P11_j30.jpg",
+  "producto_1014_P12_8t3.jpg",
+  "producto_1014_P13_ly1.jpg",
+  "producto_1014_P14_0wj.jpg",
+  "producto_1014_P15_cgj.jpg"
+ ]
+}

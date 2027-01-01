@@ -1,0 +1,147 @@
+{
+ "nombre": "PROMEDICO A5730 28DIC26",
+ "pedido": [
+  "A5730-EF"
+ ],
+ "cliente": "PROMEDICO S.A.",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-29T13:54:58.115Z",
+ "lineas": [
+  {
+   "code": "16",
+   "name": "PROSECCO BOTTEGA GOLD 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1018",
+   "name": "LICOR BOTTEGA NERO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "327",
+   "name": "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2696",
+   "name": "LICOR BOTTEGA LIMONCELLO 1000 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "90",
+   "name": "LICOR BOTTEGA MELONCINO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "92",
+   "name": "LICOR BOTTEGA GIANDUIA 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "219",
+   "name": "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "394",
+   "name": "LICOR BOTTEGA PANNA COTTA 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  }
+ ],
+ "ents": [
+  {
+   "code": "327",
+   "total": 120,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798487471989
+  },
+  {
+   "code": "219",
+   "total": 120,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798487489521
+  },
+  {
+   "code": "90",
+   "total": 30,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798487880611
+  },
+  {
+   "code": "16",
+   "total": 24,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798551586274
+  },
+  {
+   "code": "92",
+   "total": 30,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798551835857
+  },
+  {
+   "code": "394",
+   "total": 30,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798551858064
+  },
+  {
+   "code": "1018",
+   "total": 30,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798551874416
+  },
+  {
+   "code": "2696",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798551946789
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "8005829236694": "16"
+ },
+ "salt": {},
+ "inicio": 1798487434137,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_327_P2_703.jpg",
+  "producto_219_P2_x1a.jpg",
+  "producto_90_P2_fxe.jpg",
+  "producto_16_P2_rp1.jpg",
+  "producto_92_P2_0ah.jpg",
+  "producto_394_P2_l91.jpg",
+  "producto_1018_P2_l68.jpg",
+  "producto_2696_P2_iyt.jpg"
+ ]
+}

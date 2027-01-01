@@ -1,0 +1,82 @@
+{
+ "nombre": "BRANDARG A5574 16DIC26",
+ "pedido": [
+  "A5574-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "BRANDARG SAS",
+ "armo": "Brian",
+ "fecha": "2026-12-16T13:13:07.384Z",
+ "lineas": [
+  {
+   "code": "3486",
+   "name": "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3485",
+   "name": "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+   "qty": 84,
+   "upc": 6,
+   "armado": 84
+  },
+  {
+   "code": "3104",
+   "name": "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+   "qty": 720,
+   "upc": 6,
+   "armado": 720
+  }
+ ],
+ "ents": [
+  {
+   "code": "3104",
+   "total": 648,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1797424632656
+  },
+  {
+   "code": "3485",
+   "total": 84,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797424705071
+  },
+  {
+   "code": "3486",
+   "total": 240,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797426209060
+  },
+  {
+   "code": "3104",
+   "total": 72,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797426419173
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797424607095,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3104_P1_q04.jpg",
+  "producto_3485_P2_cqy.jpg",
+  "producto_3486_P2_k1a.jpg",
+  "producto_3104_P2_ikh.jpg"
+ ]
+}

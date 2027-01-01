@@ -1,0 +1,70 @@
+{
+ "nombre": "MARIO A5697 29DIC26",
+ "pedido": [
+  "A5697-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Marcos",
+ "fecha": "2026-12-29T20:10:24.783Z",
+ "lineas": [
+  {
+   "code": "971",
+   "name": "WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "1975",
+   "name": "WHISKY BRUICHLADDICH BERE BARLEY 10 AÑOS 700 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2964",
+   "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  }
+ ],
+ "ents": [
+  {
+   "code": "971",
+   "total": 12,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798574696773
+  },
+  {
+   "code": "1975",
+   "total": 6,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798574747436
+  },
+  {
+   "code": "2964",
+   "total": 18,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798574844098
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798574596636,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "producto_971_P3_e1b.jpg",
+  "producto_1975_P3_lnl.jpg",
+  "producto_2964_P3_4rg.jpg"
+ ]
+}

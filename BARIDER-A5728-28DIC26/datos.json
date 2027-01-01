@@ -1,0 +1,55 @@
+{
+ "nombre": "BARIDER A5728 28DIC26",
+ "pedido": [
+  "A5728-EF"
+ ],
+ "cliente": "BARIDER SA",
+ "entrega": "COLONIA EXPRESS",
+ "armo": "Brian",
+ "fecha": "2026-12-28T14:52:01.778Z",
+ "lineas": [
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "6",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT ROSE CON ESTUCHE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  }
+ ],
+ "ents": [
+  {
+   "code": "622",
+   "total": 60,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798469037647
+  },
+  {
+   "code": "6",
+   "total": 60,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798469103943
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798469023865,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "producto_622_P3_4p4.jpg",
+  "producto_6_P3_sdf.jpg"
+ ]
+}

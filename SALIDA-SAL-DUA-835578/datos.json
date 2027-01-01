@@ -1,0 +1,88 @@
+{
+ "salida": "SAL-DUA-835578",
+ "dua": "835578",
+ "titulo": "DUA 835578 · FM RADIO INTEGRACION 101.5 MHZ S.R.L. · A5520 · 1 PLT",
+ "nota": "FM · Orden de salida de ANALIA",
+ "matricula": "LTP7173",
+ "chofer": "",
+ "op": "Brian",
+ "cerrada": "2026-12-08T14:36:40.242Z",
+ "motivo": "",
+ "total": 1,
+ "ok": 1,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5520|P1",
+   "grupo": "447 FREE SHOP · A5520",
+   "p": "P1",
+   "bot": 192,
+   "on": true,
+   "at": 1796740051565,
+   "op": "Brian",
+   "via": "foto",
+   "foto": "qr_A5520_P1_mxesmuj8.jpg"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5520",
+   "alias": [
+    "A5520"
+   ],
+   "nombre": "447 FREE SHOP · A5520",
+   "cliente": "FM RADIO INTEGRACION 101.5 MHZ S.R.L.",
+   "entrega": "447 FREE SHOP",
+   "carpeta": "FM-RADIO-A5520-19NOV26",
+   "armo": "Natalia",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 192,
+     "items": [
+      [
+       "75",
+       "LICOR BOTTEGA LIMONCELLO 500 ML",
+       24
+      ],
+      [
+       "622",
+       "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+       48
+      ],
+      [
+       "966",
+       "LICOR COINTREAU 700 ML",
+       18
+      ],
+      [
+       "2234",
+       "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+       36
+      ],
+      [
+       "2398",
+       "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+       18
+      ],
+      [
+       "3132",
+       "VINO ERRAZURIZ ESTATE SAUVIGNON BLANC 2025 750 ML",
+       12
+      ],
+      [
+       "3174",
+       "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+       36
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5520-WuVn7ILm"
+  }
+ ],
+ "extra": []
+}

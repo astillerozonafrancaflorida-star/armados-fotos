@@ -1,0 +1,83 @@
+{
+ "nombre": "RAGAMAR A5732 A5734 30DIC26",
+ "pedido": [
+  "A5732-EF",
+  "A5734-EF"
+ ],
+ "cliente": "RAGAMAR SA",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-30T17:43:18.268Z",
+ "lineas": [
+  {
+   "code": "3355",
+   "name": "VINO DROIN CHABLIS 1ER CRU MONTMAINS 2025 750 ML",
+   "qty": 180,
+   "upc": 12,
+   "armado": 180
+  },
+  {
+   "code": "3353",
+   "name": "VINO DROIN CHABLIS 2025 750 ML",
+   "qty": 480,
+   "upc": 12,
+   "armado": 480
+  },
+  {
+   "code": "1654",
+   "name": "LICOR DEEP HUEVO 700 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  }
+ ],
+ "ents": [
+  {
+   "code": "3353",
+   "total": 336,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798651547662
+  },
+  {
+   "code": "3353",
+   "total": 144,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798651570112
+  },
+  {
+   "code": "3355",
+   "total": 180,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798651624901
+  },
+  {
+   "code": "1654",
+   "total": 30,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798651786648
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798651456316,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3353_P1_5a9.jpg",
+  "producto_3353_P2_4t8.jpg",
+  "producto_3355_P2_lvc.jpg",
+  "producto_1654_P2_549.jpg"
+ ]
+}

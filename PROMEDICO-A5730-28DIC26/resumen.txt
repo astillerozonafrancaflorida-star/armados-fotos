@@ -1,0 +1,9 @@
+*ARMADO A5730 — PROMEDICO S.A.*
+Armó: Brian · 29/12 10:54
+✅ Completo: 8/8 líneas OK · 444/444 botellas
+
+*Pallets:*
+*P2:* 16 (4 cj) · 90 (5 cj) · 92 (5 cj) · 219 (20 cj) · 327 (20 cj) · 394 (5 cj) · 1018 (5 cj) · 2696 (10 cj) · 📷 4/4
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 8005829236694 → 16 PROSECCO BOTTEGA GOLD 750 ML (caja x6)

@@ -1,0 +1,690 @@
+{
+ "nombre": "BRANDARG A5636 10DIC26",
+ "pedido": [
+  "A5636-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "NATURAL FREE SHOP (CHUY)",
+ "armo": "Denis Pecora",
+ "fecha": "2026-12-14T22:15:04.414Z",
+ "lineas": [
+  {
+   "code": "49",
+   "name": "LICOR BOTTEGA CANNELLA 500 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "43",
+   "name": "LICOR BOTTEGA ESPRESSO 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "133",
+   "name": "LICOR BOTTEGA PESCA 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "90",
+   "name": "LICOR BOTTEGA MELONCINO 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1581",
+   "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "1022",
+   "name": "LICOR BOTTEGA PISTACHO 500 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "1388",
+   "name": "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1741",
+   "name": "GIN PUERTO DE INDIAS SWEET MELON 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "393",
+   "name": "LICOR BOTTEGA SAMBUCA 700 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "879",
+   "name": "GIN PUERTO DE INDIAS BLACKBERRY 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "334",
+   "name": "GIN PUERTO DE INDIAS BLACK 700 ML + COPA",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "1742",
+   "name": "GIN PUERTO DE INDIAS LEMONBERRY 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "595",
+   "name": "LICOR BOTTEGA NEGRONI  700 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1522",
+   "name": "VERMOUTH QUITAPENAS 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "406",
+   "name": "GIN PUERTO DE INDIAS PEACH & ORANGE 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2154",
+   "name": "LICOR CREMA TEQUILA PELIGRO CATRINA SANDIA 700 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "333",
+   "name": "GIN PUERTO DE INDIAS STRAWBERRY 700 ML + COPA",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "2156",
+   "name": "LICOR CREMA TEQUILA PELIGRO CATRINA MELÓN 700 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2157",
+   "name": "CREMA DE WHISKY ANDALUSI 700 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "877",
+   "name": "LICOR CREMA TEQUILA PELIGRO CATRINA FRESA 700 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "966",
+   "name": "LICOR COINTREAU 700 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "2590",
+   "name": "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "724",
+   "name": "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "332",
+   "name": "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "1442",
+   "name": "PONCHE KUBA 700 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "968",
+   "name": "BRANDY SAINT REMY VSOP 700 ML",
+   "qty": 24,
+   "upc": 12,
+   "armado": 24
+  },
+  {
+   "code": "92",
+   "name": "LICOR BOTTEGA GIANDUIA 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1067",
+   "name": "VERMUT LUSTAU BLANCO 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "580",
+   "name": "LICOR BOTTEGA CAPPUCCINO 500 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "2361",
+   "name": "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1029",
+   "name": "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "96",
+   "name": "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "394",
+   "name": "LICOR BOTTEGA PANNA COTTA 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1018",
+   "name": "LICOR BOTTEGA NERO 500 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "327",
+   "name": "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "219",
+   "name": "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "2374",
+   "name": "LICOR BEIRAO CON ESTUCHE 700 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "159",
+   "name": "LICOR BOTTEGA GINGER 500 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1028",
+   "name": "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1389",
+   "name": "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 480,
+   "upc": 6,
+   "armado": 480
+  },
+  {
+   "code": "577",
+   "name": "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1390",
+   "name": "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  }
+ ],
+ "ents": [
+  {
+   "code": "1022",
+   "total": 72,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796865886940
+  },
+  {
+   "code": "49",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796865922916
+  },
+  {
+   "code": "159",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796866324760
+  },
+  {
+   "code": "96",
+   "total": 36,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796866431534
+  },
+  {
+   "code": "90",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796866529534
+  },
+  {
+   "code": "577",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796866648121
+  },
+  {
+   "code": "133",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796866761270
+  },
+  {
+   "code": "43",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796866862855
+  },
+  {
+   "code": "1029",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796872427142
+  },
+  {
+   "code": "1018",
+   "total": 72,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796872541067
+  },
+  {
+   "code": "394",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796872696772
+  },
+  {
+   "code": "1581",
+   "total": 72,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796872820914
+  },
+  {
+   "code": "2361",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796872956425
+  },
+  {
+   "code": "1522",
+   "total": 48,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796873202728
+  },
+  {
+   "code": "333",
+   "total": 48,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796874216212
+  },
+  {
+   "code": "622",
+   "total": 480,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796875049473
+  },
+  {
+   "code": "327",
+   "total": 120,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796882094490
+  },
+  {
+   "code": "219",
+   "total": 48,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796882110981
+  },
+  {
+   "code": "1028",
+   "total": 60,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796882157142
+  },
+  {
+   "code": "580",
+   "total": 72,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796882629468
+  },
+  {
+   "code": "1390",
+   "total": 24,
+   "pallet": "P3",
+   "via": "codigo",
+   "at": 1796882851808
+  },
+  {
+   "code": "1389",
+   "total": 24,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796882993672
+  },
+  {
+   "code": "2374",
+   "total": 24,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796883200216
+  },
+  {
+   "code": "1067",
+   "total": 24,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796884352221
+  },
+  {
+   "code": "92",
+   "total": 36,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796884522066
+  },
+  {
+   "code": "2154",
+   "total": 36,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796938473400
+  },
+  {
+   "code": "877",
+   "total": 36,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796938551180
+  },
+  {
+   "code": "2156",
+   "total": 36,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796938677859
+  },
+  {
+   "code": "1742",
+   "total": 36,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796938764673
+  },
+  {
+   "code": "2590",
+   "total": 24,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796939099122
+  },
+  {
+   "code": "724",
+   "total": 24,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796939117643
+  },
+  {
+   "code": "966",
+   "total": 120,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796959382432
+  },
+  {
+   "code": "1442",
+   "total": 120,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796959458962
+  },
+  {
+   "code": "393",
+   "total": 36,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796959762681
+  },
+  {
+   "code": "1388",
+   "total": 24,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796959898418
+  },
+  {
+   "code": "2157",
+   "total": 36,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796960103559
+  },
+  {
+   "code": "595",
+   "total": 36,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796960281867
+  },
+  {
+   "code": "968",
+   "total": 24,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796960539109
+  },
+  {
+   "code": "879",
+   "total": 36,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796960898229
+  },
+  {
+   "code": "334",
+   "total": 48,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797197216311
+  },
+  {
+   "code": "1741",
+   "total": 36,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797197624014
+  },
+  {
+   "code": "406",
+   "total": 36,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797199688132
+  },
+  {
+   "code": "332",
+   "total": 72,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797284993607
+  }
+ ],
+ "nuevos": {
+  "5013626111239": "1390"
+ },
+ "cajasN": {
+  "8005829510664": "96"
+ },
+ "salt": {},
+ "inicio": 1796865856726,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "producto_1022_P1_8g4.jpg",
+  "producto_49_P1_d0e.jpg",
+  "producto_159_P1_weq.jpg",
+  "producto_96_P1_yfm.jpg",
+  "producto_90_P1_mb4.jpg",
+  "producto_577_P1_b07.jpg",
+  "producto_133_P1_f9v.jpg",
+  "producto_43_P1_mkl.jpg",
+  "producto_1029_P1_wdh.jpg",
+  "producto_1018_P1_rit.jpg",
+  "producto_394_P1_gcl.jpg",
+  "producto_1581_P1_5ap.jpg",
+  "producto_2361_P1_vl4.jpg",
+  "producto_1522_P1_mua.jpg",
+  "producto_333_P1_k6i.jpg",
+  "producto_622_P2_fyb.jpg",
+  "producto_327_P3_uq1.jpg",
+  "producto_219_P3_pog.jpg",
+  "producto_1028_P3_12y.jpg",
+  "producto_580_P3_0ui.jpg",
+  "producto_1390_P3_gtc.jpg",
+  "producto_1389_P3_plw.jpg",
+  "producto_2374_P3_6m8.jpg",
+  "producto_1067_P3_8nw.jpg",
+  "producto_92_P3_ryp.jpg",
+  "producto_2154_P3_c7h.jpg",
+  "producto_877_P3_u3p.jpg",
+  "producto_2156_P3_ipw.jpg",
+  "producto_1742_P3_f2g.jpg",
+  "producto_2590_P3_kxc.jpg",
+  "producto_724_P3_ys7.jpg",
+  "producto_966_P4_wyf.jpg",
+  "producto_1442_P4_5pw.jpg",
+  "producto_393_P4_avo.jpg",
+  "producto_1388_P4_es8.jpg",
+  "producto_2157_P4_mjc.jpg",
+  "producto_595_P4_z53.jpg",
+  "producto_968_P4_tg1.jpg",
+  "producto_879_P4_4hi.jpg",
+  "producto_334_P4_ru1.jpg",
+  "producto_1741_P4_n25.jpg",
+  "producto_406_P5_mbr.jpg",
+  "producto_332_P5_e0h.jpg"
+ ]
+}

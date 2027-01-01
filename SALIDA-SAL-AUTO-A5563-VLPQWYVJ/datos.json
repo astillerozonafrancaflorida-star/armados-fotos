@@ -1,0 +1,87 @@
+{
+ "salida": "SAL-AUTO-A5563-VLpQwyVJ",
+ "titulo": "PROMEDICO / BARAO · A5563 · 6 PLT",
+ "nota": "Cerrada a mano por Claude a pedido de Mario (03/12): fotos de los pallets por WhatsApp, etiquetas 8 a 13. Se cargó en el mismo camión que Promedico 7 PLT.",
+ "matricula": "NTP2755",
+ "chofer": "Chelo",
+ "op": "Mario (manual)",
+ "cerrada": "2026-12-03T14:17:11.098Z",
+ "motivo": "",
+ "total": 6,
+ "ok": 6,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5563|P1",
+   "grupo": "BARAO FREE SHOP · A5563",
+   "p": "P1",
+   "bot": 480,
+   "on": true,
+   "at": 1796307431098,
+   "op": "Mario (manual)",
+   "via": "foto",
+   "foto": "qr_A5563_P1_etq8.jpg",
+   "etiqueta": 8
+  },
+  {
+   "k": "A5563|P2",
+   "grupo": "BARAO FREE SHOP · A5563",
+   "p": "P2",
+   "bot": 480,
+   "on": true,
+   "at": 1796307431098,
+   "op": "Mario (manual)",
+   "via": "foto",
+   "foto": "qr_A5563_P2_etq9.jpg",
+   "etiqueta": 9
+  },
+  {
+   "k": "A5563|P3",
+   "grupo": "BARAO FREE SHOP · A5563",
+   "p": "P3",
+   "bot": 480,
+   "on": true,
+   "at": 1796307431098,
+   "op": "Mario (manual)",
+   "via": "foto",
+   "foto": "qr_A5563_P3_etq10.jpg",
+   "etiqueta": 10
+  },
+  {
+   "k": "A5563|P4",
+   "grupo": "BARAO FREE SHOP · A5563",
+   "p": "P4",
+   "bot": 480,
+   "on": true,
+   "at": 1796307431098,
+   "op": "Mario (manual)",
+   "via": "foto",
+   "foto": "qr_A5563_P4_etq11.jpg",
+   "etiqueta": 11
+  },
+  {
+   "k": "A5563|P5",
+   "grupo": "BARAO FREE SHOP · A5563",
+   "p": "P5",
+   "bot": 480,
+   "on": true,
+   "at": 1796307431098,
+   "op": "Mario (manual)",
+   "via": "foto",
+   "foto": "qr_A5563_P5_etq12.jpg",
+   "etiqueta": 12
+  },
+  {
+   "k": "A5563|P6",
+   "grupo": "BARAO FREE SHOP · A5563",
+   "p": "P6",
+   "bot": 600,
+   "on": true,
+   "at": 1796307431098,
+   "op": "Mario (manual)",
+   "via": "foto",
+   "foto": "qr_A5563_P6_etq13.jpg",
+   "etiqueta": 13
+  }
+ ]
+}

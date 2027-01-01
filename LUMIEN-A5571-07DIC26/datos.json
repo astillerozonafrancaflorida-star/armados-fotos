@@ -1,0 +1,175 @@
+{
+ "nombre": "LUMIEN A5571 07DIC26",
+ "pedido": [
+  "A5571-EF"
+ ],
+ "cliente": "LUMIEN LTDA",
+ "entrega": "YURYS FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-07T15:23:41.579Z",
+ "lineas": [
+  {
+   "code": "696",
+   "name": "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+   "qty": 78,
+   "upc": 6,
+   "armado": 78
+  },
+  {
+   "code": "2555",
+   "name": "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3336",
+   "name": "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+   "qty": 1200,
+   "upc": 6,
+   "armado": 1200
+  },
+  {
+   "code": "3104",
+   "name": "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "3484",
+   "name": "VINO LA RIOJA ALTA EL CAMINO 2023 750 ML ",
+   "qty": 12,
+   "upc": 1,
+   "armado": 12
+  },
+  {
+   "code": "3485",
+   "name": "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3486",
+   "name": "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2426",
+   "name": "VINO LINDEIROS ALBARIÑO 2022 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "3104",
+   "total": 600,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796655102430
+  },
+  {
+   "code": "3336",
+   "total": 600,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796655180142
+  },
+  {
+   "code": "3336",
+   "total": 600,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796655794128
+  },
+  {
+   "code": "2555",
+   "total": 180,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796655846334
+  },
+  {
+   "code": "3486",
+   "total": 60,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796655902898
+  },
+  {
+   "code": "2426",
+   "total": 12,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796655996084
+  },
+  {
+   "code": "3485",
+   "total": 120,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796656038421
+  },
+  {
+   "code": "696",
+   "total": 78,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796656128976
+  },
+  {
+   "code": "3484",
+   "total": 12,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796656306024
+  }
+ ],
+ "nuevos": {
+  "443529621071": "2555",
+  "405100030016": "3486",
+  "8413529221054": "2426",
+  "8425704120014": "3485",
+  "8413529731003": "696",
+  "8425704211019": "3484"
+ },
+ "cajasN": {
+  "28425704081012": "3486",
+  "28425704120018": "3485"
+ },
+ "salt": {},
+ "inicio": 1796655067139,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "producto_3104_P1_fug.jpg",
+  "producto_3336_P2_v3x.jpg",
+  "producto_3336_P3_wil.jpg",
+  "producto_2555_P4_uyc.jpg",
+  "producto_3486_P4_5d6.jpg",
+  "producto_2426_P4_6pk.jpg",
+  "producto_3485_P4_yi5.jpg",
+  "producto_696_P4_lw6.jpg",
+  "producto_3484_P4_171.jpg"
+ ]
+}

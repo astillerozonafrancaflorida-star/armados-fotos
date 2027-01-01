@@ -1,0 +1,177 @@
+{
+ "nombre": "GEMISTER A5717 24DIC26",
+ "pedido": [
+  "A5717-EF"
+ ],
+ "cliente": "GEMISTER S.A",
+ "entrega": "BRASIL FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-29T19:21:10.193Z",
+ "lineas": [
+  {
+   "code": "1977",
+   "name": "WHISKY PORT CHARLOTTE ISLAY BARLEY 7 AÑOS 700 ML 2014",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "1978",
+   "name": "WHISKY PORT CHARLOTTE SYRAH CASK 10 AÑOS 700 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1913",
+   "name": "WHISKY ARDBEG ANTHOLOGY 14 AÑOS 700 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "40",
+   "name": "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "1974",
+   "name": "WHISKY BRUICHLADDICH ORGANIC BARLEY 10 AÑOS 700 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "1973",
+   "name": "WHISKY BRUICHLADDICH ISLAY BARLEY 8 AÑOS 700 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "1453",
+   "name": "WHISKY GLENMORANGIE THE ACCORD 12 ANOS 1000 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "1976",
+   "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "3613",
+   "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "3612",
+   "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "1977",
+   "total": 30,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798115434331
+  },
+  {
+   "code": "1978",
+   "total": 24,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798115493962
+  },
+  {
+   "code": "1973",
+   "total": 18,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798115561651
+  },
+  {
+   "code": "1453",
+   "total": 12,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115679590
+  },
+  {
+   "code": "40",
+   "total": 18,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798115775380
+  },
+  {
+   "code": "1913",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798115958616
+  },
+  {
+   "code": "1974",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798569998474
+  },
+  {
+   "code": "1976",
+   "total": 24,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798570245053
+  },
+  {
+   "code": "3613",
+   "total": 90,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798570994638
+  },
+  {
+   "code": "3612",
+   "total": 180,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798571571716
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "5055807415972": "1977",
+  "5055807418782": "1978",
+  "5055807417136": "1973",
+  "5010494988284": "1913",
+  "5055807417785": "1976",
+  "5055807422239": "3613",
+  "5055807422192": "3612"
+ },
+ "salt": {},
+ "inicio": 1798115380575,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_1974_P1_snp.jpg",
+  "producto_1976_P1_hzk.jpg",
+  "producto_3613_P1_wtr.jpg",
+  "producto_3612_P1_t7e.jpg"
+ ]
+}

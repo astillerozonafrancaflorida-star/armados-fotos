@@ -1,0 +1,416 @@
+{
+ "nombre": "HIPER S00560 30DIC26",
+ "pedido": [
+  "S00560"
+ ],
+ "cliente": "HIPER T Y N SRL, HIPER FREE SHOP",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-31T14:37:01.244Z",
+ "lineas": [
+  {
+   "code": "645",
+   "name": "VINO MATEUS ORIGINAL ROSE 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3266",
+   "name": "VINO ANTINORI MATAROCCHIO 2022 750 ML",
+   "qty": 12,
+   "upc": 3,
+   "armado": 12
+  },
+  {
+   "code": "1831",
+   "name": "VINO OPORTO SANDEMAN 10 AÑOS TAWNY 4500 ML",
+   "qty": 1,
+   "upc": 6,
+   "armado": 1
+  },
+  {
+   "code": "3165",
+   "name": "VINO OPORTO SANDEMAN 20 AÑOS TAWNY 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3575",
+   "name": "VINO CASA FERREIRINHA RESERVA ESPECIAL 2017 750 ML",
+   "qty": 60,
+   "upc": 3,
+   "armado": 60
+  },
+  {
+   "code": "3160",
+   "name": "VINO LEGADO FERNANDO GUEDES DOURO 2021 750 ML",
+   "qty": 18,
+   "upc": 3,
+   "armado": 18
+  },
+  {
+   "code": "3626",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2009 1500 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "3627",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2018 1500 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "2901",
+   "name": "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3619",
+   "name": "VINO ANTINORI BADIA PASSIGNANO GRAN SELEZIONE 2020 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "3617",
+   "name": "VINO ANTINORI BADIA PASSIGNANO RISERVA 2003 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3618",
+   "name": "VINO ANTINORI BADIA PASSIGNANO RISERVA 2004 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "3625",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2003 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2898",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3166",
+   "name": "VINO OPORTO SANDEMAN 10 AÑOS TAWNY 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1088",
+   "name": "VINO ANTINORI TIGNANELLO 2019 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2547",
+   "name": "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "2019",
+   "name": "VINO GRAO VASCO 2023 750 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "3573",
+   "name": "VINO SILK AND SPICE 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "471",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2019 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "1729",
+   "name": "VINO ANTINORI TIGNANELLO 2012 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3616",
+   "name": "VINO ANTINORI TIGNANELLO 2020 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2897",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "191",
+   "name": "VINO ANTINORI TIGNANELLO 2021 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "3208",
+   "name": "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "3208",
+   "total": 180,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798659055790
+  },
+  {
+   "code": "2897",
+   "total": 300,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798659125892
+  },
+  {
+   "code": "645",
+   "total": 180,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798660088961
+  },
+  {
+   "code": "2901",
+   "total": 240,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798660111087
+  },
+  {
+   "code": "3575",
+   "total": 60,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798661920447
+  },
+  {
+   "code": "2898",
+   "total": 120,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798661958279
+  },
+  {
+   "code": "3166",
+   "total": 60,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798717522268
+  },
+  {
+   "code": "3165",
+   "total": 30,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798717761617
+  },
+  {
+   "code": "3573",
+   "total": 60,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798717897780
+  },
+  {
+   "code": "2019",
+   "total": 72,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798718181639
+  },
+  {
+   "code": "1729",
+   "total": 12,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1798718520512
+  },
+  {
+   "code": "3627",
+   "total": 1,
+   "pallet": "P3",
+   "via": "codigo",
+   "at": 1798718846853
+  },
+  {
+   "code": "3626",
+   "total": 1,
+   "pallet": "P3",
+   "via": "codigo",
+   "at": 1798718995794
+  },
+  {
+   "code": "1831",
+   "total": 1,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798719186723
+  },
+  {
+   "code": "1088",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798720206939
+  },
+  {
+   "code": "3616",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798720378363
+  },
+  {
+   "code": "191",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798720408658
+  },
+  {
+   "code": "3619",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798720519814
+  },
+  {
+   "code": "3618",
+   "total": 6,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798720726191
+  },
+  {
+   "code": "3617",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798720849025
+  },
+  {
+   "code": "3266",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798721058925
+  },
+  {
+   "code": "3160",
+   "total": 18,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798721921987
+  },
+  {
+   "code": "3625",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798722252011
+  },
+  {
+   "code": "2547",
+   "total": 90,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798722809919
+  },
+  {
+   "code": "471",
+   "total": 6,
+   "pallet": "P3",
+   "via": "codigo",
+   "at": 1798727276343
+  }
+ ],
+ "nuevos": {
+  "8001935124504": "1729",
+  "4001335000303": "3627",
+  "40239000303": "3626",
+  "4001633064526": "3619",
+  "8001935064503": "3618",
+  "8001935003571": "471"
+ },
+ "cajasN": {
+  "35601083002125": "3166",
+  "601083001630": "3165",
+  "55601078005012": "2019",
+  "8001935002857": "1729",
+  "41245002855": "191",
+  "8001935002864": "3619"
+ },
+ "salt": {},
+ "inicio": 1798659017557,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3166_P3_56a.jpg",
+  "producto_3165_P3_nih.jpg",
+  "producto_3573_P3_wt9.jpg",
+  "producto_2019_P3_och.jpg",
+  "producto_1729_P3_g0t.jpg",
+  "producto_3627_P3_ntg.jpg",
+  "producto_3626_P3_6q6.jpg",
+  "producto_1831_P3_rcq.jpg",
+  "producto_1088_P1_gn1.jpg",
+  "producto_3616_P1_p8h.jpg",
+  "producto_191_P1_brr.jpg",
+  "producto_3619_P1_yxn.jpg",
+  "producto_3618_P1_5pr.jpg",
+  "producto_3617_P1_hq5.jpg",
+  "producto_3266_P1_cc4.jpg",
+  "producto_3160_P1_418.jpg",
+  "producto_3625_P1_i1d.jpg",
+  "producto_2547_P2_d3a.jpg",
+  "producto_471_P3_eih.jpg"
+ ]
+}

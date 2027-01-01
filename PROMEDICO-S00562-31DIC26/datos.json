@@ -1,0 +1,254 @@
+{
+ "nombre": "PROMEDICO S00562 31DIC26",
+ "pedido": [
+  "S00562"
+ ],
+ "cliente": "PROMEDICO S.A., BARAO FREE SHOP",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Sebastian",
+ "fecha": "2026-12-31T14:46:15.590Z",
+ "lineas": [
+  {
+   "code": "3574",
+   "name": "VINO CASA FERREIRINHA CASTAS ESCONDIDAS 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3131",
+   "name": "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2764",
+   "name": "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2757",
+   "name": "VINO RATTI LANGHE DOC NEBBIOLO OCHETTI 2023 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "2575",
+   "name": "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1080",
+   "name": "VINO CASANOVA DI NERI IRROSSO 2021 750 ML",
+   "qty": 27,
+   "upc": 6,
+   "armado": 27
+  },
+  {
+   "code": "3180",
+   "name": "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2755",
+   "name": "VINO LA VITE LUCENTE 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1432",
+   "name": "VINO MATEUS BRANCO 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1394",
+   "name": "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2897",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3246",
+   "name": "VINO CUNE IMPERIAL RESERVA 2020 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2726",
+   "name": "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2274",
+   "name": "VINO OPORTO CRASTO TAWNY 10 AÑOS 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "3208",
+   "name": "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  }
+ ],
+ "ents": [
+  {
+   "code": "3180",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798716439284
+  },
+  {
+   "code": "3208",
+   "total": 120,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798716853250
+  },
+  {
+   "code": "2757",
+   "total": 180,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798717840635
+  },
+  {
+   "code": "2726",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798718343377
+  },
+  {
+   "code": "2897",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798718803999
+  },
+  {
+   "code": "2755",
+   "total": 60,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798719330947
+  },
+  {
+   "code": "3131",
+   "total": 60,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798724883347
+  },
+  {
+   "code": "2764",
+   "total": 120,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798724950262
+  },
+  {
+   "code": "2575",
+   "total": 60,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798725220693
+  },
+  {
+   "code": "1080",
+   "total": 27,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798725392000
+  },
+  {
+   "code": "3574",
+   "total": 60,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798725504715
+  },
+  {
+   "code": "1432",
+   "total": 24,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798725559080
+  },
+  {
+   "code": "3246",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798725638297
+  },
+  {
+   "code": "1394",
+   "total": 12,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798726699281
+  },
+  {
+   "code": "2274",
+   "total": 18,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1798726792076
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798716009421,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3180_P1_54h.jpg",
+  "producto_3208_P1_6af.jpg",
+  "producto_2757_P1_mtr.jpg",
+  "producto_2726_P1_ukr.jpg",
+  "producto_2897_P1_u02.jpg",
+  "producto_2755_P1_pjd.jpg",
+  "producto_3131_P2_lr4.jpg",
+  "producto_2764_P2_6yc.jpg",
+  "producto_2575_P2_fkb.jpg",
+  "producto_1080_P2_48n.jpg",
+  "producto_3574_P2_kj4.jpg",
+  "producto_1432_P2_062.jpg",
+  "producto_3246_P2_lck.jpg",
+  "producto_1394_P2_s1q.jpg",
+  "producto_2274_P2_jx0.jpg"
+ ]
+}

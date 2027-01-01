@@ -1,0 +1,94 @@
+{
+ "nombre": "BRANDARG A5651 A5654 A5638 15DIC26",
+ "pedido": [
+  "A5651-EF",
+  "A5654-EF",
+  "A5638-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "SIX FREE SHOP (CHUY)",
+ "armo": "Brian",
+ "fecha": "2026-12-15T12:35:30.063Z",
+ "lineas": [
+  {
+   "code": "1014",
+   "name": "CERVEZA BUDWEISER LATA 473 ML",
+   "qty": 3360,
+   "upc": 24,
+   "armado": 3360
+  },
+  {
+   "code": "3564",
+   "name": "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  }
+ ],
+ "ents": [
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797334017501
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797334041157
+  },
+  {
+   "code": "3564",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1797335133277
+  },
+  {
+   "code": "622",
+   "total": 66,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797335393835
+  },
+  {
+   "code": "622",
+   "total": 24,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797335410792
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "3185370820100": "3564"
+ },
+ "salt": {},
+ "inicio": 1797333995477,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_1014_P1_662.jpg",
+  "producto_1014_P2_ckf.jpg",
+  "producto_3564_P1_7m8.jpg",
+  "producto_622_P1_q6h.jpg",
+  "producto_622_P2_a8e.jpg"
+ ]
+}

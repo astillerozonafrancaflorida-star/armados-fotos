@@ -1,0 +1,40 @@
+{
+ "nombre": "NEUTAX A5610 08DIC26",
+ "pedido": [
+  "A5610-EF"
+ ],
+ "cliente": "NEUTAX S.R.L.",
+ "entrega": "NEUTRAL FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-08T15:54:17.685Z",
+ "lineas": [
+  {
+   "code": "3273",
+   "name": "LICOR SHERIDANS 700 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  }
+ ],
+ "ents": [
+  {
+   "code": "3273",
+   "total": 600,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796745194772
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796745174554,
+ "lotes": [],
+ "fotos": [
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "producto_3273_P5_my3.jpg"
+ ]
+}

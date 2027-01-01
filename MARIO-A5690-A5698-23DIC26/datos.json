@@ -1,0 +1,258 @@
+{
+ "nombre": "MARIO A5690 A5698 23DIC26",
+ "pedido": [
+  "A5690-EF",
+  "A5698-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Denis",
+ "fecha": "2026-12-24T11:57:39.117Z",
+ "lineas": [
+  {
+   "code": "332",
+   "name": "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "2374",
+   "name": "LICOR BEIRAO CON ESTUCHE 700 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "910",
+   "name": "VINO BRANCAIA IL BLUE 2019 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "1164",
+   "name": "VINO MALLEOLUS VALDERRAMIRO 2020 750 ML",
+   "qty": 7,
+   "upc": 3,
+   "armado": 7
+  },
+  {
+   "code": "1478",
+   "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "1693",
+   "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 3000 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "2972",
+   "name": "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3181",
+   "name": "VINO BRANCAIA CHIANTI CLASSICO 2024 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "911",
+   "name": "VINO BRANCAIA ILTRAIA 2020 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3476",
+   "name": "VINO VALDICAVA BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "1994",
+   "name": "VINO CIACCI PICCOLOMINI BRUNELLO DI MONTALCINO PIANROSSO 2018 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "3183",
+   "name": "VINO BRANCAIA CHIANTI CLASSICO RISERVA 2022 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "2200",
+   "name": "VINO EMILIO MORO 2022 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3582",
+   "name": "VINO MARQUES DE MURRIETA TINTO 2021 6000 ML",
+   "qty": 2,
+   "upc": 1,
+   "armado": 2
+  },
+  {
+   "code": "3585",
+   "name": "VINO MALLEOLUS 2023 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "1693",
+   "total": 1,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798053561720
+  },
+  {
+   "code": "1478",
+   "total": 180,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798053591462
+  },
+  {
+   "code": "2972",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798053611588
+  },
+  {
+   "code": "3582",
+   "total": 2,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798053823271
+  },
+  {
+   "code": "910",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798054161972
+  },
+  {
+   "code": "3181",
+   "total": 30,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798054393941
+  },
+  {
+   "code": "3183",
+   "total": 30,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798054481781
+  },
+  {
+   "code": "911",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798056488675
+  },
+  {
+   "code": "1994",
+   "total": 18,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798056694205
+  },
+  {
+   "code": "3476",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798057063340
+  },
+  {
+   "code": "1164",
+   "total": 7,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798057295341
+  },
+  {
+   "code": "3585",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798058424473
+  },
+  {
+   "code": "2200",
+   "total": 12,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798058517812
+  },
+  {
+   "code": "332",
+   "total": 180,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798112326945
+  },
+  {
+   "code": "2374",
+   "total": 30,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798112340803
+  }
+ ],
+ "nuevos": {
+  "8031822060240": "3181",
+  "8436557310866": "2200"
+ },
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798051293903,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_1693_P1_5yt.jpg",
+  "producto_1478_P1_ef1.jpg",
+  "producto_2972_P1_ttr.jpg",
+  "producto_3582_P1_x4a.jpg",
+  "producto_910_P1_xap.jpg",
+  "producto_3181_P1_jmh.jpg",
+  "producto_3183_P1_10n.jpg",
+  "producto_911_P1_yf4.jpg",
+  "producto_1994_P1_jtp.jpg",
+  "producto_3476_P1_z5v.jpg",
+  "producto_1164_P1_xg8.jpg",
+  "producto_3585_P1_qxv.jpg",
+  "producto_2200_P1_bjj.jpg",
+  "producto_332_P2_qsr.jpg",
+  "producto_2374_P2_r3w.jpg"
+ ]
+}

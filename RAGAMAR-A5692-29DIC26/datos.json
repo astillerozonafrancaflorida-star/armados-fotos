@@ -1,0 +1,164 @@
+{
+ "nombre": "RAGAMAR A5692 29DIC26",
+ "pedido": [
+  "A5692-EF"
+ ],
+ "cliente": "RAGAMAR SA",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Marcos",
+ "fecha": "2026-12-30T12:34:36.566Z",
+ "lineas": [
+  {
+   "code": "2564",
+   "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2556",
+   "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "2560",
+   "name": "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+   "qty": 12,
+   "upc": 12,
+   "armado": 12
+  },
+  {
+   "code": "2557",
+   "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+   "qty": 2,
+   "upc": 3,
+   "armado": 2
+  },
+  {
+   "code": "3579",
+   "name": "VINO AALTO PS 2024 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3580",
+   "name": "VINO AALTO 2024 750 ML",
+   "qty": 900,
+   "upc": 6,
+   "armado": 900
+  },
+  {
+   "code": "2563",
+   "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+   "qty": 30,
+   "upc": 12,
+   "armado": 30
+  },
+  {
+   "code": "3606",
+   "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
+   "qty": 12,
+   "upc": 12,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "2556",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798577013677
+  },
+  {
+   "code": "2560",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798577074587
+  },
+  {
+   "code": "3606",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798577197854
+  },
+  {
+   "code": "2563",
+   "total": 30,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798577212141
+  },
+  {
+   "code": "2557",
+   "total": 2,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798577370752
+  },
+  {
+   "code": "3580",
+   "total": 600,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798630230931
+  },
+  {
+   "code": "3579",
+   "total": 240,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798631249212
+  },
+  {
+   "code": "3580",
+   "total": 300,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1798631264627
+  },
+  {
+   "code": "2564",
+   "total": 12,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798633753386
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "3": "2564",
+  "82467030260000": "3580"
+ },
+ "salt": {},
+ "inicio": 1798576948147,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_2556_P1_vbw.jpg",
+  "producto_2560_P1_wy0.jpg",
+  "producto_3606_P1_xaq.jpg",
+  "producto_2563_P1_au5.jpg",
+  "producto_2557_P1_8f3.jpg",
+  "producto_3580_P2_uq8.jpg",
+  "producto_3579_P3_9tq.jpg",
+  "producto_3580_P3_q59.jpg",
+  "producto_2564_P1_ty8.jpg"
+ ]
+}

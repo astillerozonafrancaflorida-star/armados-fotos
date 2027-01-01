@@ -1,0 +1,85 @@
+{
+ "salida": "SAL-DUA-839222",
+ "dua": "839222",
+ "titulo": "DUA 839222 · MARIO H VIDALES Y CIA SC · A5656 · A5670 · 2 PLT",
+ "nota": "MARIO H VIDALES Y CIA · Orden de salida de ANALIA",
+ "matricula": "OTP3811",
+ "chofer": "De Maria",
+ "op": "Natalia",
+ "cerrada": "2026-12-17T15:14:05.934Z",
+ "motivo": "",
+ "total": 2,
+ "ok": 2,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5656-A5670|P1",
+   "grupo": "MARIO FREE SHOP · A5656 · A5670",
+   "p": "P1",
+   "bot": 720,
+   "on": true,
+   "at": 1797520314248,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5656-A5670|P2",
+   "grupo": "MARIO FREE SHOP · A5656 · A5670",
+   "p": "P2",
+   "bot": 486,
+   "on": true,
+   "at": 1797520310010,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5656-A5670",
+   "alias": [
+    "A5656-A5670",
+    "A5656",
+    "A5670"
+   ],
+   "nombre": "MARIO FREE SHOP · A5656 · A5670",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "carpeta": "MARIO-A5656-A5670-15DIC26",
+   "armo": "ASTILLERO zff",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 720,
+     "items": [
+      [
+       "3350",
+       "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+       720
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 486,
+     "items": [
+      [
+       "2148",
+       "CHAMPAGNE POL ROGER BLANC DE BLANCS CON ESTUCHE 2016 750 ML",
+       6
+      ],
+      [
+       "3350",
+       "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+       480
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5656-A5670-opECQZ6y"
+  }
+ ],
+ "extra": []
+}

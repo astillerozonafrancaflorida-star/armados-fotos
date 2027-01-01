@@ -1,0 +1,28 @@
+{
+ "salida": "SAL-LUMIEN-YURYS-A5602-1-PLT-0112-0026",
+ "titulo": "LUMIEN / YURYS · A5602 · 1 PLT",
+ "nota": "Automática al terminar el armado",
+ "matricula": "HTP2400",
+ "chofer": "V. Guía",
+ "op": "Natalia",
+ "cerrada": "2026-12-02T19:35:14.024Z",
+ "motivo": "",
+ "total": 1,
+ "ok": 1,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5602|P1",
+   "grupo": "YURYS FREE SHOP · A5602",
+   "p": "P1",
+   "bot": 60,
+   "on": true,
+   "at": 1796239799904,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ]
+}

@@ -1,0 +1,16 @@
+*ARMADO A5636 — BRANDARG SAS*
+Armó: Denis Pecora · 15/12 09:15
+✅ Completo: 43/43 líneas OK · 2.400/2.400 botellas
+
+*Pallets:*
+*P1:* 43 (6 cj) · 49 (4 cj) · 90 (6 cj) · 96 (6 cj) · 133 (6 cj) · 159 (4 cj) · 333 (8 cj) · 394 (6 cj) · 577 (6 cj) · 1018 (12 cj) · 1022 (12 cj) · 1029 (10 cj) · 1522 (8 cj) · 1581 (12 cj) · 2361 (6 cj) · 📷 4/4
+*P2:* 622 (80 cj) · 📷 4/4
+*P3:* 92 (6 cj) · 219 (8 cj) · 327 (20 cj) · 580 (12 cj) · 724 (4 cj) · 877 (6 cj) · 1028 (10 cj) · 1067 (4 cj) · 1389 (4 cj) · 1390 (4 cj) · 1742 (6 cj) · 2154 (6 cj) · 2156 (6 cj) · 2374 (4 cj) · 2590 (4 cj) · 📷 4/4
+*P4:* 334 (8 cj) · 393 (6 cj) · 595 (6 cj) · 879 (6 cj) · 966 (10 cj) · 968 (2 cj) · 1388 (4 cj) · 1442 (10 cj) · 1741 (6 cj) · 2157 (6 cj) · 📷 4/4
+*P5:* 332 (12 cj) · 406 (6 cj) · 📷 4/4
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 5013626111239 → 1390 VINO OPORTO TAYLOR`S FINE WHITE 750 ML
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 8005829510664 → 96 LICOR BOTTEGA CREMA DE LIMONCINO 500 ML (caja x6)

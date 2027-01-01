@@ -1,0 +1,353 @@
+{
+ "nombre": "IBERPARK S00542 28DIC26",
+ "pedido": [
+  "S00542",
+  "S00508"
+ ],
+ "cliente": "IBERPARK SA",
+ "entrega": "IBERPARK SA",
+ "armo": "Brian",
+ "fecha": "2026-12-29T12:19:44.263Z",
+ "lineas": [
+  {
+   "code": "963",
+   "name": "COGNAC REMY MARTIN VSOP 700 ML",
+   "qty": 2,
+   "upc": 12,
+   "armado": 2
+  },
+  {
+   "code": "10027",
+   "name": "VINO JOSEPH DROUHIN BEAUJOLAIS VILLAGES 2024 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2552",
+   "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2038",
+   "name": "VINO RAUL PEREZ ULTREIA SAINT JACQUES 2022 750 ML",
+   "qty": 12,
+   "upc": 12,
+   "armado": 12
+  },
+  {
+   "code": "3158",
+   "name": "VINO CASA FERREIRINHA VINHA GRANDE TINTO 2023 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2341",
+   "name": "VINO GAJA IDDA BLANCO 2024 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2892",
+   "name": "VINO CERETTO BAROLO 2021 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "2306",
+   "name": "VINO MARQUES DE MURRIETA PAZO BARRANTES ALBARIÑO 2022 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2843",
+   "name": "VINO PINTIA 2021 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "3178",
+   "name": "VINO ALLEGRINI AMARONE DELLA VALPOLICELLA CLASSICO 2021 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "831",
+   "name": "VINO LUIS PATO VINHA PAN TINTO 2019 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2906",
+   "name": "VINO PRUNOTTO BAROLO 2022 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "1722",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT 1500 ML",
+   "qty": 3,
+   "upc": 3,
+   "armado": 3
+  },
+  {
+   "code": "15",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "453",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL 1500 ML",
+   "qty": 5,
+   "upc": 3,
+   "armado": 5
+  },
+  {
+   "code": "2785",
+   "name": "CHAMPAGNE LA GRANDE DAME BLANC 2018 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "2784",
+   "name": "CHAMPAGNE KRUG GRANDE CUVEE 173 EDITION CON ESTUCHE 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "3567",
+   "name": "CHAMPAGNE KRUG ROSE 29 EDITION 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "3628",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2005 3000 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "3629",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2008 3000 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "3632",
+   "name": "VINO ANTINORI PINOT NERO DELLA SALA 2000 1500 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  }
+ ],
+ "ents": [
+  {
+   "code": "2552",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798470158238
+  },
+  {
+   "code": "2038",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798470528539
+  },
+  {
+   "code": "3158",
+   "total": 12,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798470833617
+  },
+  {
+   "code": "2341",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798471049737
+  },
+  {
+   "code": "2892",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798471367977
+  },
+  {
+   "code": "2306",
+   "total": 60,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798471896321
+  },
+  {
+   "code": "2843",
+   "total": 24,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798472307424
+  },
+  {
+   "code": "3178",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798472576881
+  },
+  {
+   "code": "831",
+   "total": 12,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798472800367
+  },
+  {
+   "code": "963",
+   "total": 2,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798478184283
+  },
+  {
+   "code": "1722",
+   "total": 3,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798480009515
+  },
+  {
+   "code": "15",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798480025739
+  },
+  {
+   "code": "453",
+   "total": 5,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798480084170
+  },
+  {
+   "code": "2785",
+   "total": 2,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798480355221
+  },
+  {
+   "code": "2784",
+   "total": 2,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798480429269
+  },
+  {
+   "code": "3567",
+   "total": 2,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798480489869
+  },
+  {
+   "code": "3628",
+   "total": 1,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798543153314
+  },
+  {
+   "code": "3629",
+   "total": 1,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798543390107
+  },
+  {
+   "code": "3632",
+   "total": 1,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798543527156
+  },
+  {
+   "code": "10027",
+   "total": 24,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1798543923159
+  },
+  {
+   "code": "2906",
+   "total": 24,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798545994659
+  }
+ ],
+ "nuevos": {
+  "8001935000310": "3628",
+  "8016001000019": "2906"
+ },
+ "cajasN": {
+  "41992100": "3628",
+  "41461253256": "2892",
+  "8424432220218": "2306",
+  "65601743999889": "831",
+  "13024480006875": "963",
+  "8001935000273": "3629",
+  "8001935756989": "3632",
+  "8016001000118": "2906"
+ },
+ "salt": {},
+ "inicio": 1798470104614,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_2552_P1_mnx.jpg",
+  "producto_2038_P1_w04.jpg",
+  "producto_3158_P1_f2g.jpg",
+  "producto_2341_P1_r12.jpg",
+  "producto_2892_P1_fzx.jpg",
+  "producto_2306_P1_966.jpg",
+  "producto_2843_P1_gyz.jpg",
+  "producto_3178_P1_7zm.jpg",
+  "producto_831_P1_8z6.jpg",
+  "producto_963_P1_6qo.jpg",
+  "producto_1722_P1_iqj.jpg",
+  "producto_15_P1_959.jpg",
+  "producto_453_P1_yjh.jpg",
+  "producto_2785_P1_tol.jpg",
+  "producto_2784_P1_92k.jpg",
+  "producto_3567_P1_v1e.jpg",
+  "producto_3628_P1_cog.jpg",
+  "producto_3629_P1_kn9.jpg",
+  "producto_3632_P1_9pg.jpg",
+  "producto_10027_P1_hlb.jpg",
+  "producto_2906_P1_ojo.jpg"
+ ]
+}

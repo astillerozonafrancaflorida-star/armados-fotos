@@ -1,0 +1,95 @@
+{
+ "salida": "SAL-PROMEDICO-BARAO-A5591-A5-0112-689b",
+ "titulo": "PROMEDICO / BARAO · A5591 · A5575 · A5566 · A5594 · A5596 · 7 PLT",
+ "nota": "Automática al terminar el armado",
+ "matricula": "NTP2755",
+ "chofer": "Chelo",
+ "op": "Natalia",
+ "cerrada": "2026-12-03T14:17:11.098Z",
+ "motivo": "",
+ "total": 7,
+ "ok": 7,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5566|P1",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P1",
+   "bot": 600,
+   "on": true,
+   "at": 1796304427346,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P1_mx7l9wmx.jpg"
+  },
+  {
+   "k": "A5566|P2",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P2",
+   "bot": 720,
+   "on": true,
+   "at": 1796304762289,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P2_mx7lh341.jpg"
+  },
+  {
+   "k": "A5566|P3",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P3",
+   "bot": 786,
+   "on": true,
+   "at": 1796304868796,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P3_mx7ljdfr.jpg"
+  },
+  {
+   "k": "A5566|P4",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P4",
+   "bot": 606,
+   "on": true,
+   "at": 1796304634611,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P4_mx7lecob.jpg"
+  },
+  {
+   "k": "A5566|P5",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P5",
+   "bot": 708,
+   "on": true,
+   "at": 1796305288389,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P5_mx7lsdez.jpg"
+  },
+  {
+   "k": "A5566|P6",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P6",
+   "bot": 390,
+   "on": true,
+   "at": 1796305272854,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P6_mx7ls1gt.jpg"
+  },
+  {
+   "k": "A5566|P7",
+   "grupo": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+   "p": "P7",
+   "bot": 342,
+   "on": true,
+   "at": 1796305260848,
+   "op": "Natalia",
+   "via": "foto",
+   "foto": "qr_A5566_P7_mx7lrrxo.jpg"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ]
+}

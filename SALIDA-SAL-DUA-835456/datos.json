@@ -1,0 +1,58 @@
+{
+ "salida": "SAL-DUA-835456",
+ "dua": "835456",
+ "titulo": "DUA 835456 · NEUTAX S.R.L. · A5610 · 1 PLT",
+ "nota": "NEUTAX - · Orden de salida de Mario",
+ "matricula": "Q",
+ "chofer": "Q",
+ "op": "Mario",
+ "cerrada": "2026-12-08T17:11:03.243Z",
+ "motivo": "",
+ "total": 1,
+ "ok": 1,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5610|P5",
+   "grupo": "NEUTRAL FREE SHOP · A5610",
+   "p": "P5",
+   "bot": 600,
+   "on": true,
+   "at": 1796749822721,
+   "op": "Mario",
+   "via": "foto",
+   "foto": "qr_A5610_P5_mxeyg9y9.jpg"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5610",
+   "alias": [
+    "A5610"
+   ],
+   "nombre": "NEUTRAL FREE SHOP · A5610",
+   "cliente": "NEUTAX S.R.L.",
+   "entrega": "NEUTRAL FREE SHOP",
+   "carpeta": "NEUTAX-A5610-08DIC26",
+   "armo": "Brian",
+   "pallets": [
+    {
+     "p": "P5",
+     "bot": 600,
+     "items": [
+      [
+       "3273",
+       "LICOR SHERIDANS 700 ML",
+       600
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5610-HQPFqUbO"
+  }
+ ],
+ "extra": []
+}

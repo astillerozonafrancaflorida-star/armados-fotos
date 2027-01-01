@@ -1,0 +1,55 @@
+{
+ "nombre": "MARIO A5696 29DIC26",
+ "pedido": [
+  "A5696-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Marcos",
+ "fecha": "2026-12-29T19:56:19.888Z",
+ "lineas": [
+  {
+   "code": "616",
+   "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+   "qty": 300,
+   "upc": 12,
+   "armado": 300
+  },
+  {
+   "code": "3614",
+   "name": "LICOR COINTREAU SPICY 700 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "3614",
+   "total": 12,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798571574831
+  },
+  {
+   "code": "616",
+   "total": 300,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798573691649
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798571535341,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3614_P2_y4y.jpg",
+  "producto_616_P2_ajf.jpg"
+ ]
+}

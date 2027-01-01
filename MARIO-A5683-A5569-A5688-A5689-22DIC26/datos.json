@@ -1,0 +1,90 @@
+{
+ "nombre": "MARIO A5683 A5569 A5688 A5689 22DIC26",
+ "pedido": [
+  "A5683-EF",
+  "A5569-EF",
+  "A5688-EF",
+  "A5689-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Denis Pecora y Brian",
+ "fecha": "2026-12-22T20:19:13.198Z",
+ "lineas": [
+  {
+   "code": "15",
+   "name": "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "1478",
+   "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3393",
+   "name": "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "379",
+   "name": "COPA DE VINO ZALTO BORDEAUX X 1",
+   "qty": 50,
+   "upc": 1,
+   "armado": 50
+  }
+ ],
+ "ents": [
+  {
+   "code": "1478",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797889618550
+  },
+  {
+   "code": "3393",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797889634251
+  },
+  {
+   "code": "15",
+   "total": 600,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797945045718
+  },
+  {
+   "code": "379",
+   "total": 50,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797970439616
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797889587793,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_15_P2_pd9.jpg",
+  "producto_379_P1_gp2.jpg"
+ ]
+}

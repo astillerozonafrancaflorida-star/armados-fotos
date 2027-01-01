@@ -1,0 +1,11 @@
+*ARMADO S00558 — LUMIEN LTDA*
+Armó: Denis😄 · 31/12 09:11
+✅ Completo: 19/19 líneas OK · 1.304/1.304 botellas
+
+*Pallets:*
+*P1:* 2487 (20 u.) · 2575 (20 cj) · 2903 (20 cj) · 3154 (20 cj) · 3157 (10 cj) · 3158 (10 cj) · 3208 (30 cj) · 3265 (2 u.) · 3621 (1 u.) · 3622 (1 u.) · 3624 (1 u.) · 📷 4/4
+*P2:* 1866 (6 u.) · 2578 (10 cj) · 2898 (30 cj) · 2900 (20 cj) · 3180 (40 cj) · 3264 (10 u.) · 3620 (2 u.) · 3623 (1 u.) · 📷 4/4
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 8001935113102 → 3621 VINO MARCHESE ANTINORI RESERVA 2004 1500 ML
+• 4001637004788 → 3265 VINO ANTINORI TIGNANELLO 2023 3000 ML

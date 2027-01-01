@@ -1,0 +1,85 @@
+{
+ "nombre": "VESPA A5647 09DIC26",
+ "pedido": [
+  "A5647-EF"
+ ],
+ "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+ "entrega": "LE CARROUSSEL FREE SHOP",
+ "armo": "Sebastian",
+ "fecha": "2026-12-09T20:49:32.224Z",
+ "lineas": [
+  {
+   "code": "2843",
+   "name": "VINO PINTIA 2021 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "2553",
+   "name": "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "3022",
+   "name": "VINO SOLDERA CASE BASSE 2021 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2552",
+   "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "2843",
+   "total": 180,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796848379530
+  },
+  {
+   "code": "2552",
+   "total": 180,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796848414721
+  },
+  {
+   "code": "2553",
+   "total": 90,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796848812770
+  },
+  {
+   "code": "3022",
+   "total": 12,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796848825199
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796848358705,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_2843_P2_fv3.jpg",
+  "producto_2552_P2_can.jpg",
+  "producto_2553_P2_d36.jpg",
+  "producto_3022_P2_y9h.jpg"
+ ]
+}

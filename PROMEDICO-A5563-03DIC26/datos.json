@@ -1,0 +1,100 @@
+{
+ "nombre": "PROMEDICO A5563 03DIC26",
+ "pedido": [
+  "A5563-EF"
+ ],
+ "cliente": "PROMEDICO S.A.",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-03T14:12:25.758Z",
+ "lineas": [
+  {
+   "code": "3273",
+   "name": "LICOR SHERIDANS 700 ML",
+   "qty": 3000,
+   "upc": 6,
+   "armado": 3000
+  }
+ ],
+ "ents": [
+  {
+   "code": "3273",
+   "total": 480,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796303502005
+  },
+  {
+   "code": "3273",
+   "total": 480,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796303653477
+  },
+  {
+   "code": "3273",
+   "total": 480,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796303921981
+  },
+  {
+   "code": "3273",
+   "total": 480,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796304075782
+  },
+  {
+   "code": "3273",
+   "total": 480,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796304613143
+  },
+  {
+   "code": "3273",
+   "total": 600,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796305100137
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796302686920,
+ "lotes": [],
+ "fotos": [
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "producto_3273_P1_yno.jpg",
+  "producto_3273_P2_xq5.jpg",
+  "producto_3273_P3_fkn.jpg",
+  "producto_3273_P4_oei.jpg",
+  "producto_3273_P5_0z5.jpg",
+  "producto_3273_P6_ra1.jpg"
+ ]
+}

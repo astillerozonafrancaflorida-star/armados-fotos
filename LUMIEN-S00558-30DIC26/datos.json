@@ -1,0 +1,317 @@
+{
+ "nombre": "LUMIEN S00558 30DIC26",
+ "pedido": [
+  "S00558"
+ ],
+ "cliente": "LUMIEN LTDA, YURYS FREE SHOP",
+ "entrega": "YURYS FREE SHOP",
+ "armo": "Denis😄",
+ "fecha": "2026-12-31T12:11:11.293Z",
+ "lineas": [
+  {
+   "code": "2578",
+   "name": "VINO CASA FERREIRINHA PAPA FIGOS ROSE 2022 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3264",
+   "name": "VINO ANTINORI TIGNANELLO 2023 1500 ML",
+   "qty": 10,
+   "upc": 1,
+   "armado": 10
+  },
+  {
+   "code": "1866",
+   "name": "VINO ANTINORI TIGNANELLO 2022 3000 ML",
+   "qty": 6,
+   "upc": 1,
+   "armado": 6
+  },
+  {
+   "code": "3620",
+   "name": "VINO ANTINORI BADIA PASSIGNANO RISERVA 2003 1500 ML",
+   "qty": 2,
+   "upc": 1,
+   "armado": 2
+  },
+  {
+   "code": "2487",
+   "name": "VINO ANTINORI TIGNANELLO 2022 1500 ML",
+   "qty": 20,
+   "upc": 1,
+   "armado": 20
+  },
+  {
+   "code": "3265",
+   "name": "VINO ANTINORI TIGNANELLO 2023 3000 ML",
+   "qty": 2,
+   "upc": 1,
+   "armado": 2
+  },
+  {
+   "code": "3621",
+   "name": "VINO MARCHESE ANTINORI RESERVA 2004 1500 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "3622",
+   "name": "VINO MARCHESE ANTINORI RESERVA 2020 1500 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "3624",
+   "name": "VINO MARCHESE ANTINORI RESERVA 2021 3000 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  },
+  {
+   "code": "2903",
+   "name": "VINO PRUNOTTO BARBARESCO 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2898",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3154",
+   "name": "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2575",
+   "name": "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3158",
+   "name": "VINO CASA FERREIRINHA VINHA GRANDE TINTO 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2900",
+   "name": "VINO ANTINORI VERMENTINO GUADO AL TASO 2025 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3180",
+   "name": "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3157",
+   "name": "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3208",
+   "name": "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3623",
+   "name": "VINO MARCHESE ANTINORI RESERVA 2001 3000 ML",
+   "qty": 1,
+   "upc": 1,
+   "armado": 1
+  }
+ ],
+ "ents": [
+  {
+   "code": "3154",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798653487390
+  },
+  {
+   "code": "3158",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798654987387
+  },
+  {
+   "code": "3157",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798655842524
+  },
+  {
+   "code": "3208",
+   "total": 180,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798656539367
+  },
+  {
+   "code": "2575",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798656850767
+  },
+  {
+   "code": "2903",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798657161179
+  },
+  {
+   "code": "3624",
+   "total": 1,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798658940811
+  },
+  {
+   "code": "3621",
+   "total": 1,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798659037294
+  },
+  {
+   "code": "3622",
+   "total": 1,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798659207795
+  },
+  {
+   "code": "2487",
+   "total": 20,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798659682384
+  },
+  {
+   "code": "3265",
+   "total": 2,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1798659704578
+  },
+  {
+   "code": "2898",
+   "total": 180,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798662605458
+  },
+  {
+   "code": "3180",
+   "total": 240,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1798662635465
+  },
+  {
+   "code": "2900",
+   "total": 120,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798662720941
+  },
+  {
+   "code": "3623",
+   "total": 1,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798716024082
+  },
+  {
+   "code": "1866",
+   "total": 6,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798716648564
+  },
+  {
+   "code": "3264",
+   "total": 10,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798716701047
+  },
+  {
+   "code": "3620",
+   "total": 2,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798716715027
+  },
+  {
+   "code": "2578",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798718449923
+  }
+ ],
+ "nuevos": {
+  "8001935113102": "3621",
+  "4001637004788": "3265"
+ },
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798653454970,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3154_P1_km8.jpg",
+  "producto_3158_P1_6dd.jpg",
+  "producto_3157_P1_fg0.jpg",
+  "producto_3208_P1_2v2.jpg",
+  "producto_2575_P1_9f7.jpg",
+  "producto_2903_P1_xxl.jpg",
+  "producto_3624_P1_phx.jpg",
+  "producto_3621_P1_1zc.jpg",
+  "producto_3622_P1_aae.jpg",
+  "producto_2487_P1_udp.jpg",
+  "producto_3265_P1_4g5.jpg",
+  "producto_2898_P2_mdm.jpg",
+  "producto_3180_P2_jc5.jpg",
+  "producto_2900_P2_r9h.jpg",
+  "producto_3623_P2_0fy.jpg",
+  "producto_1866_P2_1j1.jpg",
+  "producto_3264_P2_79k.jpg",
+  "producto_3620_P2_u69.jpg",
+  "producto_2578_P2_fan.jpg"
+ ]
+}

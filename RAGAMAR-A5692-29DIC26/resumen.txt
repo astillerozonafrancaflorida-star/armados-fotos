@@ -1,0 +1,12 @@
+*ARMADO A5692 — RAGAMAR SA*
+Armó: Marcos · 30/12 09:34
+✅ Completo: 8/8 líneas OK · 1.328/1.328 botellas
+
+*Pallets:*
+*P1:* 2556 (10 cj) · 2557 (2 u.) · 2560 (1 cj) · 2563 (2 cj + 6 u.) · 2564 (2 cj) · 3606 (1 cj) · 📷 4/4
+*P2:* 3580 (100 cj) · 📷 4/4
+*P3:* 3579 (40 cj) · 3580 (50 cj) · 📷 4/4
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 3 → 2564 CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML (caja x6)
+• 82467030260000 → 3580 VINO AALTO 2024 750 ML (caja x6)

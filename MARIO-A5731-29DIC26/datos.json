@@ -1,0 +1,130 @@
+{
+ "nombre": "MARIO A5731 29DIC26",
+ "pedido": [
+  "A5731-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Denis😄",
+ "fecha": "2026-12-29T19:31:50.463Z",
+ "lineas": [
+  {
+   "code": "3264",
+   "name": "VINO ANTINORI TIGNANELLO 2023 1500 ML",
+   "qty": 2,
+   "upc": 1,
+   "armado": 2
+  },
+  {
+   "code": "3180",
+   "name": "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+   "qty": 108,
+   "upc": 6,
+   "armado": 108
+  },
+  {
+   "code": "2900",
+   "name": "VINO ANTINORI VERMENTINO GUADO AL TASO 2025 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "3381",
+   "name": "VINO TORMARESCA NEPRICA PRIMITIVO 2025 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2894",
+   "name": "VINO ANTINORI CERVARO DELLA SALA 2024 750 ML",
+   "qty": 96,
+   "upc": 6,
+   "armado": 96
+  },
+  {
+   "code": "3630",
+   "name": "VINO ANTINORI PINOT NERO DELLA SALA 2001 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2906",
+   "name": "VINO PRUNOTTO BAROLO 2022 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  }
+ ],
+ "ents": [
+  {
+   "code": "3180",
+   "total": 108,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798571452285
+  },
+  {
+   "code": "2906",
+   "total": 120,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798571614527
+  },
+  {
+   "code": "2894",
+   "total": 96,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798571850463
+  },
+  {
+   "code": "3630",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798571912748
+  },
+  {
+   "code": "2900",
+   "total": 18,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798572072555
+  },
+  {
+   "code": "3264",
+   "total": 2,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798572087632
+  },
+  {
+   "code": "3381",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798572107425
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798570201542,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3180_P1_3bw.jpg",
+  "producto_2906_P1_an1.jpg",
+  "producto_2894_P1_h92.jpg",
+  "producto_3630_P1_h28.jpg",
+  "producto_2900_P1_j2i.jpg",
+  "producto_3264_P1_axe.jpg",
+  "producto_3381_P1_5he.jpg"
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "salida": "SAL-DUA-840277",
+ "dua": "840277",
+ "titulo": "DUA 840277 · MARIO H VIDALES Y CIA SC · A5678 · A5629 · A5586 · A5590 · A5642 · A5643 · 10 PLT",
+ "nota": "MARIO H VIDALES Y CIA · Orden de salida de ANALIA",
+ "matricula": "OTP4373",
+ "chofer": "De Maria",
+ "op": "Natalia",
+ "cerrada": "2026-12-21T19:18:30.523Z",
+ "motivo": "",
+ "total": 10,
+ "ok": 10,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5678|P10",
+   "grupo": "MARIO FREE SHOP · A5678",
+   "p": "P10",
+   "bot": 60,
+   "on": true,
+   "at": 1797878875722,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P1",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P1",
+   "bot": 360,
+   "on": true,
+   "at": 1797878888792,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P2",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P2",
+   "bot": 600,
+   "on": true,
+   "at": 1797878900319,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P3",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P3",
+   "bot": 540,
+   "on": true,
+   "at": 1797879730468,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P4",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P4",
+   "bot": 504,
+   "on": true,
+   "at": 1797879421145,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P5",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P5",
+   "bot": 504,
+   "on": true,
+   "at": 1797879718900,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P6",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P6",
+   "bot": 450,
+   "on": true,
+   "at": 1797879435230,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P7",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P7",
+   "bot": 600,
+   "on": true,
+   "at": 1797879726384,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P8",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P8",
+   "bot": 630,
+   "on": true,
+   "at": 1797880319764,
+   "op": "Natalia",
+   "via": "qr"
+  },
+  {
+   "k": "A5629-A5586-A5590-A5642-A5643|P9",
+   "grupo": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "p": "P9",
+   "bot": 570,
+   "on": true,
+   "at": 1797880448412,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ],
+ "grupos": [
+  {
+   "clave": "A5678",
+   "alias": [
+    "A5678"
+   ],
+   "nombre": "MARIO FREE SHOP · A5678",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "carpeta": "MARIO-A5678-17DIC26",
+   "armo": "Denis",
+   "pallets": [
+    {
+     "p": "P10",
+     "bot": 60,
+     "items": [
+      [
+       "2548",
+       "VINO ANTINORI SOLAIA 2022 750 ML",
+       60
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5678-0S5uj05p"
+  },
+  {
+   "clave": "A5629-A5586-A5590-A5642-A5643",
+   "alias": [
+    "A5629-A5586-A5590-A5642-A5643",
+    "A5629",
+    "A5586",
+    "A5590",
+    "A5642",
+    "A5643"
+   ],
+   "nombre": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "carpeta": "MARIO-A5629-A5586-A5590-A5642-A5643-09DIC26",
+   "armo": "Sebastian y Denis Pecora",
+   "pallets": [
+    {
+     "p": "P1",
+     "bot": 360,
+     "items": [
+      [
+       "2834",
+       "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+       300
+      ],
+      [
+       "2844",
+       "VINO PINTIA 2021 1500 ML",
+       60
+      ]
+     ]
+    },
+    {
+     "p": "P2",
+     "bot": 600,
+     "items": [
+      [
+       "2153",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+       360
+      ],
+      [
+       "2965",
+       "VINO MACAN 2021 750 ML",
+       240
+      ]
+     ]
+    },
+    {
+     "p": "P3",
+     "bot": 540,
+     "items": [
+      [
+       "3532",
+       "VINO ALMA VIVA 2024 750 ML ",
+       540
+      ]
+     ]
+    },
+    {
+     "p": "P4",
+     "bot": 504,
+     "items": [
+      [
+       "3532",
+       "VINO ALMA VIVA 2024 750 ML ",
+       504
+      ]
+     ]
+    },
+    {
+     "p": "P5",
+     "bot": 504,
+     "items": [
+      [
+       "3532",
+       "VINO ALMA VIVA 2024 750 ML ",
+       504
+      ]
+     ]
+    },
+    {
+     "p": "P6",
+     "bot": 450,
+     "items": [
+      [
+       "2520",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+       60
+      ],
+      [
+       "3532",
+       "VINO ALMA VIVA 2024 750 ML ",
+       252
+      ],
+      [
+       "3539",
+       "VINO ALMA VIVA 2024 1500 ML",
+       12
+      ],
+      [
+       "3540",
+       "VINO ALMA VIVA 2024 3000 ML",
+       3
+      ],
+      [
+       "3541",
+       "VINO ALMA VIVA 2024 6000 ML",
+       3
+      ],
+      [
+       "3549",
+       "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+       120
+      ]
+     ]
+    },
+    {
+     "p": "P7",
+     "bot": 600,
+     "items": [
+      [
+       "3141",
+       "VINO MEMORIAS 2024 750 ML",
+       600
+      ]
+     ]
+    },
+    {
+     "p": "P8",
+     "bot": 630,
+     "items": [
+      [
+       "2152",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+       630
+      ]
+     ]
+    },
+    {
+     "p": "P9",
+     "bot": 570,
+     "items": [
+      [
+       "2152",
+       "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+       570
+      ]
+     ]
+    }
+   ],
+   "pedido": "A5629-A5586-A5590-A5642-A5643-znc6TrjJ"
+  }
+ ],
+ "extra": []
+}

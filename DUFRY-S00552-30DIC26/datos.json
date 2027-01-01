@@ -1,0 +1,100 @@
+{
+ "nombre": "DUFRY S00552 30DIC26",
+ "pedido": [
+  "S00552"
+ ],
+ "cliente": "DUFRY URUGUAY PUNTA DEL ESTE",
+ "entrega": "DUFRY URUGUAY PUNTA DEL ESTE",
+ "armo": "Denis😄",
+ "fecha": "2026-12-30T12:26:55.319Z",
+ "lineas": [
+  {
+   "code": "2548",
+   "name": "VINO ANTINORI SOLAIA 2022 750 ML",
+   "qty": 36,
+   "upc": 3,
+   "armado": 36
+  },
+  {
+   "code": "2833",
+   "name": "VINO VEGA SICILIA UNICO 2016 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2306",
+   "name": "VINO MARQUES DE MURRIETA PAZO BARRANTES ALBARIÑO 2022 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3189",
+   "name": "VINO ANTINORI TIGNANELLO 2023 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "2834",
+   "name": "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  }
+ ],
+ "ents": [
+  {
+   "code": "2548",
+   "total": 36,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798632355175
+  },
+  {
+   "code": "3189",
+   "total": 30,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798632369137
+  },
+  {
+   "code": "2833",
+   "total": 24,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798632389880
+  },
+  {
+   "code": "2834",
+   "total": 36,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798632404193
+  },
+  {
+   "code": "2306",
+   "total": 36,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1798632701614
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798632325278,
+ "lotes": [],
+ "fotos": [
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_2548_P2_oc4.jpg",
+  "producto_3189_P2_6k6.jpg",
+  "producto_2833_P2_665.jpg",
+  "producto_2834_P2_iib.jpg",
+  "producto_2306_P2_f6w.jpg"
+ ]
+}

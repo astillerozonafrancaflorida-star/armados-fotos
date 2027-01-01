@@ -1,0 +1,28 @@
+{
+ "salida": "SAL-VESPA-BERTONE-Y-AGUINSKY-0112-e4d6",
+ "titulo": "VESPA BERTONE Y AGUINSKY FERNANDEZ / LE CARROUSSEL · A5543 · A5588 · A5573 · 1 PLT",
+ "nota": "Automática al terminar el armado",
+ "matricula": "HTP2400",
+ "chofer": "V. Guia",
+ "op": "Natalia",
+ "cerrada": "2026-12-02T19:38:44.900Z",
+ "motivo": "",
+ "total": 1,
+ "ok": 1,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5543-A5588-A5573|P1",
+   "grupo": "LE CARROUSSEL FREE SHOP · A5543 · A5588 · A5573",
+   "p": "P1",
+   "bot": 112,
+   "on": true,
+   "at": 1796240283159,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ]
+}

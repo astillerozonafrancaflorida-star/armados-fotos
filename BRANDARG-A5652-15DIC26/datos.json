@@ -1,0 +1,46 @@
+{
+ "nombre": "BRANDARG A5652 15DIC26",
+ "pedido": [
+  "A5652-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "CORDOBA FREE SHOP (RIVERA)",
+ "armo": "Brian",
+ "fecha": "2026-12-15T12:49:57.369Z",
+ "lineas": [
+  {
+   "code": "1014",
+   "name": "CERVEZA BUDWEISER LATA 473 ML",
+   "qty": 3360,
+   "upc": 24,
+   "armado": 3360
+  }
+ ],
+ "ents": [
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797337780256
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797337796622
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797337753718,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P2_cara1.jpg",
+  "producto_1014_P1_nis.jpg",
+  "producto_1014_P2_j80.jpg"
+ ]
+}

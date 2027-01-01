@@ -1,0 +1,38 @@
+{
+ "nombre": "BRANDARG A5673 15DIC26",
+ "pedido": [
+  "A5673-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "BRANDARG SAS",
+ "armo": "Natalia",
+ "fecha": "2026-12-15T17:56:16.890Z",
+ "lineas": [
+  {
+   "code": "3564",
+   "name": "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  }
+ ],
+ "ents": [
+  {
+   "code": "3564",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797357352813
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797357029306,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "producto_3564_P1_tdk.jpg"
+ ]
+}

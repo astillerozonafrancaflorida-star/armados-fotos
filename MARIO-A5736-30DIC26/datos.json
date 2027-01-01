@@ -1,0 +1,194 @@
+{
+ "nombre": "MARIO A5736 30DIC26",
+ "pedido": [
+  "A5736-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Denis😄",
+ "fecha": "2026-12-30T14:14:26.585Z",
+ "lineas": [
+  {
+   "code": "645",
+   "name": "VINO MATEUS ORIGINAL ROSE 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "175",
+   "name": "VINO GAZELA VERDE BLANCO 750 ML",
+   "qty": 78,
+   "upc": 6,
+   "armado": 78
+  },
+  {
+   "code": "3575",
+   "name": "VINO CASA FERREIRINHA RESERVA ESPECIAL 2017 750 ML",
+   "qty": 18,
+   "upc": 3,
+   "armado": 18
+  },
+  {
+   "code": "3159",
+   "name": "VINO CASA FERREIRINHA ANTONIA ADELAIDE  FERREIRA TINTO 2021 750 ML",
+   "qty": 3,
+   "upc": 3,
+   "armado": 3
+  },
+  {
+   "code": "3574",
+   "name": "VINO CASA FERREIRINHA CASTAS ESCONDIDAS 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3154",
+   "name": "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3162",
+   "name": "VINO GRAO VASCO 2024 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3573",
+   "name": "VINO SILK AND SPICE 2024 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2575",
+   "name": "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3163",
+   "name": "VINO FIO A FIO 2024 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "1432",
+   "name": "VINO MATEUS BRANCO 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "3154",
+   "total": 120,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798631469197
+  },
+  {
+   "code": "3162",
+   "total": 30,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798631485541
+  },
+  {
+   "code": "3163",
+   "total": 30,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798631534096
+  },
+  {
+   "code": "3574",
+   "total": 120,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798634187701
+  },
+  {
+   "code": "645",
+   "total": 240,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798634461510
+  },
+  {
+   "code": "3575",
+   "total": 18,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798635482589
+  },
+  {
+   "code": "3159",
+   "total": 3,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1798635611948
+  },
+  {
+   "code": "175",
+   "total": 78,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1798639189729
+  },
+  {
+   "code": "1432",
+   "total": 180,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1798639218352
+  },
+  {
+   "code": "3573",
+   "total": 120,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1798639465670
+  },
+  {
+   "code": "2575",
+   "total": 60,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1798639492896
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798631435743,
+ "lotes": [],
+ "fotos": [
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "producto_3154_P4_ens.jpg",
+  "producto_3162_P4_p4z.jpg",
+  "producto_3163_P4_5w5.jpg",
+  "producto_3574_P4_4yz.jpg",
+  "producto_645_P4_dnw.jpg",
+  "producto_3575_P4_qvi.jpg",
+  "producto_3159_P4_k33.jpg",
+  "producto_175_P5_2ga.jpg",
+  "producto_1432_P5_m7y.jpg",
+  "producto_3573_P5_92f.jpg",
+  "producto_2575_P5_bip.jpg"
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "nombre": "HIPER A5515 08DIC26",
+ "pedido": [
+  "A5515-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-08T18:39:33.249Z",
+ "lineas": [
+  {
+   "code": "2145",
+   "name": "VINO CHATEAU PALMER MARGAUX AOC ROUGE 2017 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3500",
+   "name": "VINO CHATEAU LA FLEUR PETRUS POMEROL 2020 750 ML",
+   "qty": 12,
+   "upc": 1,
+   "armado": 12
+  },
+  {
+   "code": "2144",
+   "name": "VINO CHATEAU FIGEAC SAINT EMILION GRAND CRU 2021 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "3527",
+   "name": "VINO CHATEAU TALBOT SAINT JULIEN 2023 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3528",
+   "name": "VINO CHATEAU MONTROSE SAINT ESTEPHE 2013 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3529",
+   "name": "VINO CHATEAU LASCOMBES MARGAUX AOC ROUGE 2020 750 ML",
+   "qty": 48,
+   "upc": 12,
+   "armado": 48
+  },
+  {
+   "code": "3496",
+   "name": "VINO CHATEAU TROPLONG MONDOT SAINT EMILION GRAND CRU 2019 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3524",
+   "name": "VINO CHATEAU LYNCH-BAGES PAUILLAC AOC ROUGE 2023 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "3508",
+   "name": "VINO CHATEAU MONTROSE SAINT ESTEPHE 2011 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3526",
+   "name": "VINO CHATEAU DARMAILHAC PAUILLAC 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2604",
+   "name": "VINO CHATEAU ANGELUS TEMPO 2023 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3491",
+   "name": "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3497",
+   "name": "VINO CHATEAU ANGELUS LE CARILLON DANGELUS 2019 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3520",
+   "name": "VINO CHATEAU DE PEZ SAINT ESTEPHE 2016 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "2543",
+   "name": "VINO CHATEAU POTENSAC MEDOC AOC ROUGE 2017 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3525",
+   "name": "VINO ECHO DE LYNCH-BAGES PAUILLAC 2023 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "3501",
+   "name": "VINO BARON DE BRANE MARGAUX 2020 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "3492",
+   "name": "VINO CHATEAU LATOUR 2012 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "3502",
+   "name": "VINO LES FORTS DE LATOUR 2020 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3509",
+   "name": "VINO LA DAME DE MONTROSE SAINT ESTEPHE 2021 750 ML",
+   "qty": 96,
+   "upc": 6,
+   "armado": 96
+  },
+  {
+   "code": "3512",
+   "name": "VINO PAGODES DE COS SAINT ESTEPHE 2021 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2605",
+   "name": "VINO CHATEAU ANGELUS Nº 3 2023 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "3518",
+   "name": "VINO CHATEAU GLORIA 2021 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "3506",
+   "name": "VINO CHATEAU LEOVILLE POYFERRE SAINT JULIEN 2021 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3507",
+   "name": "VINO CHATEAU PHELAN SEGUR SAINT ESTEPHE 2021 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "3519",
+   "name": "VINO CHATEAU PONTET CANET 2021 750 ML",
+   "qty": 480,
+   "upc": 6,
+   "armado": 480
+  },
+  {
+   "code": "3504",
+   "name": "VINO LE C DE CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3521",
+   "name": "VINO BLASON DISSAN MARGAUX 2021 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3523",
+   "name": "VINO CHATEAU PICHON LONGUEVILLE COMTESSE DE LALANDE PAUILLAC 2017 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "3490",
+   "name": "VINO CHATEAU DISSAN MARGAUX 2023 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3493",
+   "name": "VINO RESERVE DE LA COMTESSE PAUILLAC 2023 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "3495",
+   "name": "VINO CHATEAU DU TERTRE MARGAUX 2023 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "3499",
+   "name": "VINO CHATEAU PAVIE MACQUIN SAINT EMILION GRAND CRU 2018 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "3524",
+   "total": 300,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1796729618154
+  },
+  {
+   "code": "3528",
+   "total": 60,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796729751137
+  },
+  {
+   "code": "3500",
+   "total": 12,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796729941193
+  },
+  {
+   "code": "3496",
+   "total": 12,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796730126876
+  },
+  {
+   "code": "3512",
+   "total": 120,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796730333389
+  },
+  {
+   "code": "2144",
+   "total": 48,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796730679336
+  },
+  {
+   "code": "3527",
+   "total": 36,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796730814709
+  },
+  {
+   "code": "3497",
+   "total": 12,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796730957770
+  },
+  {
+   "code": "3518",
+   "total": 300,
+   "pallet": "P7",
+   "via": "lista",
+   "at": 1796731346109
+  },
+  {
+   "code": "3509",
+   "total": 96,
+   "pallet": "P7",
+   "via": "caja",
+   "at": 1796731395743
+  },
+  {
+   "code": "3519",
+   "total": 390,
+   "pallet": "P8",
+   "via": "lista",
+   "at": 1796732830474
+  },
+  {
+   "code": "3519",
+   "total": 90,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796732968944
+  },
+  {
+   "code": "3490",
+   "total": 120,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796733281312
+  },
+  {
+   "code": "3529",
+   "total": 48,
+   "pallet": "P9",
+   "via": "caja",
+   "at": 1796733882146
+  },
+  {
+   "code": "3502",
+   "total": 36,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796734068951
+  },
+  {
+   "code": "3521",
+   "total": 120,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796734213963
+  },
+  {
+   "code": "3504",
+   "total": 120,
+   "pallet": "P9",
+   "via": "caja",
+   "at": 1796734382885
+  },
+  {
+   "code": "2605",
+   "total": 180,
+   "pallet": "P10",
+   "via": "lista",
+   "at": 1796737943176
+  },
+  {
+   "code": "2604",
+   "total": 240,
+   "pallet": "P10",
+   "via": "lista",
+   "at": 1796738222227
+  },
+  {
+   "code": "3492",
+   "total": 6,
+   "pallet": "P10",
+   "via": "lista",
+   "at": 1796738649123
+  },
+  {
+   "code": "3506",
+   "total": 60,
+   "pallet": "P10",
+   "via": "lista",
+   "at": 1796738740062
+  },
+  {
+   "code": "2543",
+   "total": 60,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796741161461
+  },
+  {
+   "code": "3501",
+   "total": 48,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796741238087
+  },
+  {
+   "code": "3523",
+   "total": 18,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796741643981
+  },
+  {
+   "code": "3491",
+   "total": 120,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796742127071
+  },
+  {
+   "code": "3526",
+   "total": 60,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1796742986475
+  },
+  {
+   "code": "3508",
+   "total": 60,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796743047536
+  },
+  {
+   "code": "3499",
+   "total": 12,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796743553349
+  },
+  {
+   "code": "3507",
+   "total": 90,
+   "pallet": "P7",
+   "via": "lista",
+   "at": 1796750352681
+  },
+  {
+   "code": "3520",
+   "total": 30,
+   "pallet": "P7",
+   "via": "lista",
+   "at": 1796750734746
+  },
+  {
+   "code": "3525",
+   "total": 24,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796753895931
+  },
+  {
+   "code": "3495",
+   "total": 18,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796754045083
+  },
+  {
+   "code": "2145",
+   "total": 12,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796754092816
+  },
+  {
+   "code": "3493",
+   "total": 48,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796754150332
+  }
+ ],
+ "nuevos": {
+  "3328155014916": "3500",
+  "3419466256154": "3499"
+ },
+ "cajasN": {
+  "3760020138929": "3524",
+  "3277038410850": "3497",
+  "3410251201243": "3529",
+  "3701034106238": "3504",
+  "3262156178140": "3526"
+ },
+ "salt": {},
+ "inicio": 1796729511678,
+ "lotes": [],
+ "fotos": [
+  "P7_cara1.jpg",
+  "P7_cara2.jpg",
+  "P7_cara3.jpg",
+  "P7_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "P8_cara1.jpg",
+  "P8_cara2.jpg",
+  "P8_cara3.jpg",
+  "P8_cara4.jpg",
+  "P9_cara1.jpg",
+  "P9_cara2.jpg",
+  "P9_cara3.jpg",
+  "P9_cara4.jpg",
+  "P10_cara1.jpg",
+  "P10_cara2.jpg",
+  "P10_cara3.jpg",
+  "P10_cara4.jpg",
+  "producto_3524_P5_07p.jpg",
+  "producto_3528_P5_n1y.jpg",
+  "producto_3500_P5_vh8.jpg",
+  "producto_3496_P5_6zh.jpg",
+  "producto_3512_P6_xws.jpg",
+  "producto_2144_P6_e1o.jpg",
+  "producto_3527_P6_88n.jpg",
+  "producto_3497_P6_fr1.jpg",
+  "producto_3518_P7_yki.jpg",
+  "producto_3509_P7_eim.jpg",
+  "producto_3519_P8_fcw.jpg",
+  "producto_3519_P9_ofz.jpg",
+  "producto_3490_P9_zos.jpg",
+  "producto_3529_P9_4kw.jpg",
+  "producto_3502_P9_9vu.jpg",
+  "producto_3521_P9_1v3.jpg",
+  "producto_3504_P9_tlm.jpg",
+  "producto_2605_P10_llm.jpg",
+  "producto_2604_P10_zi3.jpg",
+  "producto_3492_P10_3ki.jpg",
+  "producto_3506_P10_vn4.jpg",
+  "producto_2543_P6_ecm.jpg",
+  "producto_3501_P6_3cp.jpg",
+  "producto_3523_P6_kdr.jpg",
+  "producto_3491_P6_8wu.jpg",
+  "producto_3526_P5_bd8.jpg",
+  "producto_3508_P5_e6u.jpg",
+  "producto_3499_P5_df9.jpg",
+  "producto_3507_P7_d0f.jpg",
+  "producto_3520_P7_06f.jpg",
+  "producto_3525_P9_fnh.jpg",
+  "producto_3495_P9_13u.jpg",
+  "producto_2145_P9_rwx.jpg",
+  "producto_3493_P9_vhc.jpg"
+ ]
+}

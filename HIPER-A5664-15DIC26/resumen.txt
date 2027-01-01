@@ -1,0 +1,18 @@
+*ARMADO A5664 · A5671 · A5672 — HIPER T Y N SRL*
+Armó: ASTILLERO zff · 15/12 17:12
+⚠️ 7/8 líneas OK · 1.727/1.730 botellas
+
+*Diferencias:*
+• 2007 VINO PERA VELHA GRAN RESERVA 2020 750 ML: pedido 48, armado 45 → FALTAN 3
+
+*Pallets:*
+*P1:* 2007 (15 cj) · 2575 (30 cj) · 3157 (20 cj) · 3564 (5 cj) · 3565 (5 cj) · 📷 4/4
+*P2:* 1 (50 cj) · 3017 (70 cj + 2 u.) · 📷 4/4
+*P3:* 15 (100 cj) · 📷 4/4
+
+*Códigos de barras nuevos (cargar en Odoo):*
+• 5601007478509 → 3157 VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML
+
+*Códigos de CAJA nuevos (cargar en Odoo):*
+• 7478504 → 3157 VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML (caja x6)
+• 35601007476500 → 2575 VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML (caja x6)

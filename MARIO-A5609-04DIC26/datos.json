@@ -1,0 +1,40 @@
+{
+ "nombre": "MARIO A5609 04DIC26",
+ "pedido": [
+  "A5609-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Denis Pecora",
+ "fecha": "2026-12-04T01:40:32.869Z",
+ "lineas": [
+  {
+   "code": "2969",
+   "name": "VINO MACAN CLASICO 2022 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  }
+ ],
+ "ents": [
+  {
+   "code": "2969",
+   "total": 300,
+   "pallet": "P10",
+   "via": "lista",
+   "at": 1796347821690
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796347693641,
+ "lotes": [],
+ "fotos": [
+  "P10_cara1.jpg",
+  "P10_cara2.jpg",
+  "P10_cara3.jpg",
+  "P10_cara4.jpg",
+  "producto_2969_P10_cvb.jpg"
+ ]
+}

@@ -1,0 +1,670 @@
+{
+ "nombre": "LUMIEN A5601 30NOV26",
+ "pedido": [
+  "A5601-EF"
+ ],
+ "cliente": "LUMIEN LTDA",
+ "entrega": "YURYS FREE SHOP",
+ "armo": "Sebastian",
+ "fecha": "2026-12-01T14:17:12.122Z",
+ "lineas": [
+  {
+   "code": "2525",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2527",
+   "name": "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+   "qty": 12,
+   "upc": 4,
+   "armado": 12
+  },
+  {
+   "code": "1742",
+   "name": "GIN PUERTO DE INDIAS LEMONBERRY 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "645",
+   "name": "VINO MATEUS ORIGINAL ROSE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "406",
+   "name": "GIN PUERTO DE INDIAS PEACH & ORANGE 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "333",
+   "name": "GIN PUERTO DE INDIAS STRAWBERRY 700 ML + COPA",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2590",
+   "name": "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+   "qty": 42,
+   "upc": 6,
+   "armado": 42
+  },
+  {
+   "code": "2591",
+   "name": "CHAMPAGNE POMMERY APANAGE BLANC DE BLANC 1874 CON ESTUCHE 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "332",
+   "name": "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1442",
+   "name": "PONCHE KUBA 700 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2811",
+   "name": "CHAMPAGNE POL ROGER BRUT VINTAGE CON ESTUCHE 2018 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "14",
+   "name": "CHAMPAGNE MOET CHANDON ICE IMPERIAL 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2574",
+   "name": "CHAMPAGNE POL ROGER ROSE CON ESTUCHE 2019 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "22",
+   "name": "CHAMPAGNE MOET CHANDON ICE IMPERIAL ROSE 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "725",
+   "name": "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2772",
+   "name": "VINO PRINCIPAL GRANDE RESERVA TINTO 2013 750ML",
+   "qty": 120,
+   "upc": 3,
+   "armado": 120
+  },
+  {
+   "code": "2936",
+   "name": "VINO ESPUMOSO DECOY SPARKLING BRUT CUVEE 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3164",
+   "name": "VINO MATEUS DRY ROSE 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2446",
+   "name": "VINO VALDUERO RESERVA 6 AÑOS 2016 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "2703",
+   "name": "VINO EL PRINCIPAL 2022 1500 ML",
+   "qty": 6,
+   "upc": 1,
+   "armado": 6
+  },
+  {
+   "code": "2354",
+   "name": "VINO GARCES SILVA AMAYNA SAUVIGNON BLANC 2025 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2897",
+   "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "3470",
+   "name": "VINO DUCKHORN NAPA VALLEY MERLOT 2022 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3469",
+   "name": "VINO DUCKHORN NAPA VALLEY CABERNET SAUVIGNON 2023 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2192",
+   "name": "VINO JOSEPH DROUHIN BOURGOGNE BLANC 2022 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1991",
+   "name": "VINO VIÑA BOSCONIA RESERVA TINTO 2014 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2974",
+   "name": "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "2570",
+   "name": "VINO OPUS ONE 2012 750 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "3180",
+   "name": "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "2355",
+   "name": "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+   "qty": 150,
+   "upc": 12,
+   "armado": 150
+  },
+  {
+   "code": "1245",
+   "name": "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "2895",
+   "name": "VINO ANTINORI GUADO AL TASSO 2023 750 ML",
+   "qty": 117,
+   "upc": 6,
+   "armado": 117
+  },
+  {
+   "code": "2849",
+   "name": "VINO OPUS ONE 2022 750 ML",
+   "qty": 480,
+   "upc": 6,
+   "armado": 480
+  },
+  {
+   "code": "1694",
+   "name": "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3279",
+   "name": "VINO CASANOVA DI NERI BRUNELLO DI MONTALCINO 2020 750 ML",
+   "qty": 48,
+   "upc": 6,
+   "armado": 48
+  },
+  {
+   "code": "2334",
+   "name": "VINO CASANOVA DI NERI ROSSO DI MONTALCINO 2023 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "1394",
+   "name": "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2577",
+   "name": "VINO CASA FERREIRINHA VINHA GRANDE BLANCO 2024 750 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "2736",
+   "name": "VINO JOSEPH DROUHIN BOURGOGNE ROUGE 2023 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2850",
+   "name": "VINO OPUS ONE 2022 1500 ML",
+   "qty": 12,
+   "upc": 3,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "1742",
+   "total": 36,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796040091750
+  },
+  {
+   "code": "645",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796040386677
+  },
+  {
+   "code": "406",
+   "total": 36,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796041660811
+  },
+  {
+   "code": "2772",
+   "total": 120,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1796045404177
+  },
+  {
+   "code": "333",
+   "total": 36,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796048212563
+  },
+  {
+   "code": "332",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796060899852
+  },
+  {
+   "code": "2936",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796060917001
+  },
+  {
+   "code": "2527",
+   "total": 12,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796060946082
+  },
+  {
+   "code": "1442",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796060962909
+  },
+  {
+   "code": "22",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796060988975
+  },
+  {
+   "code": "14",
+   "total": 120,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796061024182
+  },
+  {
+   "code": "725",
+   "total": 12,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796061042917
+  },
+  {
+   "code": "2591",
+   "total": 12,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796061084815
+  },
+  {
+   "code": "2590",
+   "total": 42,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796061109732
+  },
+  {
+   "code": "2525",
+   "total": 60,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796061138891
+  },
+  {
+   "code": "2811",
+   "total": 12,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1796061155682
+  },
+  {
+   "code": "2574",
+   "total": 6,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796061169057
+  },
+  {
+   "code": "2897",
+   "total": 240,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796067854432
+  },
+  {
+   "code": "3180",
+   "total": 240,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796068168333
+  },
+  {
+   "code": "2192",
+   "total": 36,
+   "pallet": "P3",
+   "via": "caja",
+   "at": 1796069061114
+  },
+  {
+   "code": "2895",
+   "total": 117,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796124611537
+  },
+  {
+   "code": "3469",
+   "total": 60,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796124918326
+  },
+  {
+   "code": "2570",
+   "total": 30,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796125813114
+  },
+  {
+   "code": "2446",
+   "total": 12,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796125982110
+  },
+  {
+   "code": "2703",
+   "total": 6,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796126081351
+  },
+  {
+   "code": "3164",
+   "total": 36,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796126152146
+  },
+  {
+   "code": "1991",
+   "total": 36,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796126459084
+  },
+  {
+   "code": "3470",
+   "total": 60,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796126537034
+  },
+  {
+   "code": "1694",
+   "total": 12,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796127106568
+  },
+  {
+   "code": "2354",
+   "total": 60,
+   "pallet": "P4",
+   "via": "caja",
+   "at": 1796127256770
+  },
+  {
+   "code": "2849",
+   "total": 480,
+   "pallet": "P5",
+   "via": "caja",
+   "at": 1796128073189
+  },
+  {
+   "code": "2355",
+   "total": 150,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796128773447
+  },
+  {
+   "code": "2974",
+   "total": 240,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796129404593
+  },
+  {
+   "code": "3279",
+   "total": 48,
+   "pallet": "P6",
+   "via": "codigo",
+   "at": 1796131134468
+  },
+  {
+   "code": "2334",
+   "total": 36,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796131270458
+  },
+  {
+   "code": "2850",
+   "total": 12,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796131337378
+  },
+  {
+   "code": "2577",
+   "total": 18,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796131414260
+  },
+  {
+   "code": "1394",
+   "total": 24,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796131632300
+  },
+  {
+   "code": "2736",
+   "total": 36,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1796131789330
+  },
+  {
+   "code": "1245",
+   "total": 120,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796133326793
+  }
+ ],
+ "nuevos": {
+  "5600364999061": "2772",
+  "13260923076184": "2811"
+ },
+ "cajasN": {
+  "1511425760": "1394",
+  "18436006960496": "2525",
+  "5261524005": "2527",
+  "3185370771730": "22",
+  "28437004142621": "333",
+  "1000128273521": "14",
+  "13260923077181": "2574",
+  "14141114182": "332",
+  "237046711441": "2936",
+  "18436006960199": "2527",
+  "3185370821046": "14",
+  "3352371018847": "2591",
+  "3352371000750": "2590",
+  "8001935005414": "3180",
+  "20012086313015": "2192",
+  "50669576019349": "3469",
+  "8423954260610": "1991",
+  "8411509202383": "1694",
+  "8411509222237": "2974",
+  "18025862236366": "2334",
+  "55601012000462": "2577"
+ },
+ "salt": {},
+ "inicio": 1796039063303,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "producto_1742_P1_tw7.jpg",
+  "producto_645_P1_zhn.jpg",
+  "producto_406_P1_5x3.jpg",
+  "producto_2772_P1_s5a.jpg",
+  "producto_333_P1_9kf.jpg",
+  "producto_332_P2_hqa.jpg",
+  "producto_2936_P2_pv1.jpg",
+  "producto_2527_P2_fx1.jpg",
+  "producto_1442_P2_unw.jpg",
+  "producto_22_P2_42h.jpg",
+  "producto_14_P2_ho2.jpg",
+  "producto_725_P2_rt0.jpg",
+  "producto_2591_P2_c7y.jpg",
+  "producto_2590_P2_p5i.jpg",
+  "producto_2525_P2_3v6.jpg",
+  "producto_2811_P2_d53.jpg",
+  "producto_2574_P2_mom.jpg",
+  "producto_2897_P3_ar7.jpg",
+  "producto_3180_P3_ywx.jpg",
+  "producto_2192_P3_8rj.jpg",
+  "producto_2895_P4_ci5.jpg",
+  "producto_3469_P4_25h.jpg",
+  "producto_2570_P4_xeo.jpg",
+  "producto_2446_P4_cc4.jpg",
+  "producto_2703_P4_3o1.jpg",
+  "producto_3164_P4_36e.jpg",
+  "producto_1991_P4_b0p.jpg",
+  "producto_3470_P4_6io.jpg",
+  "producto_1694_P4_60w.jpg",
+  "producto_2354_P4_t45.jpg",
+  "producto_2849_P5_819.jpg",
+  "producto_2355_P6_pfj.jpg",
+  "producto_2974_P6_q3d.jpg",
+  "producto_3279_P6_125.jpg",
+  "producto_2334_P6_lez.jpg",
+  "producto_2850_P6_2sg.jpg",
+  "producto_2577_P6_awi.jpg",
+  "producto_1394_P6_tsi.jpg",
+  "producto_2736_P6_435.jpg",
+  "producto_1245_P6_oqq.jpg"
+ ]
+}

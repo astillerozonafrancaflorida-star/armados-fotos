@@ -1,0 +1,46 @@
+{
+ "nombre": "BRANDARG A5650 15DIC26",
+ "pedido": [
+  "A5650-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "SHOPPING CHINA CHUY (CHUY)",
+ "armo": "Brian",
+ "fecha": "2026-12-15T12:19:21.733Z",
+ "lineas": [
+  {
+   "code": "1014",
+   "name": "CERVEZA BUDWEISER LATA 473 ML",
+   "qty": 3360,
+   "upc": 24,
+   "armado": 3360
+  }
+ ],
+ "ents": [
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797336995311
+  },
+  {
+   "code": "1014",
+   "total": 1680,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797337006527
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797336975539,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P2_cara1.jpg",
+  "producto_1014_P1_ggh.jpg",
+  "producto_1014_P2_k04.jpg"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "nombre": "BRANDARG A5637 10DIC26",
+ "pedido": [
+  "A5637-EF"
+ ],
+ "cliente": "BRANDARG SAS",
+ "entrega": "ANGRA FREE SHOP (CHUY)",
+ "armo": "Joaquin",
+ "fecha": "2026-12-10T15:40:11.925Z",
+ "lineas": [
+  {
+   "code": "90",
+   "name": "LICOR BOTTEGA MELONCINO 500 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "1022",
+   "name": "LICOR BOTTEGA PISTACHO 500 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "34",
+   "name": "LICOR BOTTEGA CARAMEL 500 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "32",
+   "name": "LICOR BOTTEGA RASPBERRY 500 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "578",
+   "name": "LICOR BOTTEGA TIRAMISU 500 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "96",
+   "name": "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "75",
+   "name": "LICOR BOTTEGA LIMONCELLO 500 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "90",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796916034251
+  },
+  {
+   "code": "578",
+   "total": 6,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796916083169
+  },
+  {
+   "code": "1022",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796916223693
+  },
+  {
+   "code": "96",
+   "total": 12,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796916410465
+  },
+  {
+   "code": "32",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796916535002
+  },
+  {
+   "code": "75",
+   "total": 12,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796916593211
+  },
+  {
+   "code": "34",
+   "total": 6,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796916639216
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "8005829258351": "90",
+  "8005829258771": "96",
+  "8005829610715": "90",
+  "8005829245832": "578",
+  "8005829224820": "1022"
+ },
+ "salt": {},
+ "inicio": 1796915315196,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_90_P1_a6s.jpg",
+  "producto_578_P1_5wd.jpg",
+  "producto_1022_P1_65v.jpg",
+  "producto_96_P1_t8k.jpg",
+  "producto_32_P1_mc6.jpg",
+  "producto_75_P1_222.jpg",
+  "producto_34_P1_xil.jpg"
+ ]
+}

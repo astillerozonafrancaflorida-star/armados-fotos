@@ -1,0 +1,109 @@
+{
+ "nombre": "LUMIEN A5627 16DIC26",
+ "pedido": [
+  "A5627-EF"
+ ],
+ "cliente": "LUMIEN LTDA",
+ "entrega": "YURYS FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-16T17:55:18.067Z",
+ "lineas": [
+  {
+   "code": "2840",
+   "name": "VINO ALION 2022 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "2843",
+   "name": "VINO PINTIA 2021 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "2552",
+   "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "2844",
+   "name": "VINO PINTIA 2021 1500 ML",
+   "qty": 56,
+   "upc": 1,
+   "armado": 56
+  }
+ ],
+ "ents": [
+  {
+   "code": "2843",
+   "total": 600,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797435953056
+  },
+  {
+   "code": "2840",
+   "total": 600,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797436007889
+  },
+  {
+   "code": "2552",
+   "total": 600,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1797441730647
+  },
+  {
+   "code": "2844",
+   "total": 19,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797442723580
+  },
+  {
+   "code": "2844",
+   "total": 19,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1797442741391
+  },
+  {
+   "code": "2844",
+   "total": 18,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1797442759435
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797435939844,
+ "lotes": [],
+ "fotos": [
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "producto_2843_P4_lda.jpg",
+  "producto_2840_P5_b4u.jpg",
+  "producto_2552_P6_lqj.jpg",
+  "producto_2844_P4_rhp.jpg",
+  "producto_2844_P5_gxw.jpg",
+  "producto_2844_P6_vbv.jpg"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "nombre": "HIPER A5568 07DIC26",
+ "pedido": [
+  "A5568-EF"
+ ],
+ "cliente": "HIPER T Y N SRL",
+ "entrega": "HIPER FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-07T12:05:08.269Z",
+ "lineas": [
+  {
+   "code": "696",
+   "name": "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2555",
+   "name": "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "2790",
+   "name": "VINO LA RIOJA ALTA ASTER FINCA EL OTERO 2021 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2791",
+   "name": "VINO LA RIOJA ALTA ASTER EL ESPINO 2021 750 ML",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  },
+  {
+   "code": "3104",
+   "name": "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "2789",
+   "name": "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "3487",
+   "name": "VINO PAZO DE SEOANE 2025 750 ML ",
+   "qty": 12,
+   "upc": 6,
+   "armado": 12
+  }
+ ],
+ "ents": [
+  {
+   "code": "3104",
+   "total": 600,
+   "pallet": "P1",
+   "via": "codigo",
+   "at": 1796643524860
+  },
+  {
+   "code": "2555",
+   "total": 300,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796643644574
+  },
+  {
+   "code": "2789",
+   "total": 120,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1796643742042
+  },
+  {
+   "code": "3487",
+   "total": 12,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796643826513
+  },
+  {
+   "code": "696",
+   "total": 24,
+   "pallet": "P2",
+   "via": "codigo",
+   "at": 1796643984725
+  },
+  {
+   "code": "2790",
+   "total": 24,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796644075289
+  },
+  {
+   "code": "2791",
+   "total": 12,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796644143868
+  }
+ ],
+ "nuevos": {
+  "8413529121071": "2555",
+  "8413529761093": "2789",
+  "8413529921053": "3487",
+  "8413529731003": "696",
+  "8413529181204": "2791"
+ },
+ "cajasN": {
+  "29921057": "3487",
+  "28413529121075": "2555",
+  "28413529062002": "2790",
+  "128413529201203": "2791"
+ },
+ "salt": {},
+ "inicio": 1796643488982,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3104_P1_ui8.jpg",
+  "producto_2555_P2_jmp.jpg",
+  "producto_2789_P2_pvr.jpg",
+  "producto_3487_P2_qm1.jpg",
+  "producto_696_P2_vaj.jpg",
+  "producto_2790_P2_bbj.jpg",
+  "producto_2791_P2_0d2.jpg"
+ ]
+}

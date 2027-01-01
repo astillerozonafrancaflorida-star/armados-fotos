@@ -1,0 +1,118 @@
+{
+ "nombre": "LETRA S00555 30DIC26",
+ "pedido": [
+  "S00555"
+ ],
+ "cliente": "LETRA L SRL, LETRA L SRL",
+ "entrega": "LETRA L SRL",
+ "armo": "Denis😄",
+ "fecha": "2026-12-31T11:18:21.062Z",
+ "lineas": [
+  {
+   "code": "2093",
+   "name": "VINO HARLAN ESTATE BOND VECINA 2021 750 ML",
+   "qty": 4,
+   "upc": 3,
+   "armado": 4
+  },
+  {
+   "code": "2092",
+   "name": "VINO HARLAN ESTATE 2021 750 ML",
+   "qty": 4,
+   "upc": 3,
+   "armado": 4
+  },
+  {
+   "code": "714",
+   "name": "VINO M. CHAPOUTIER LE PAVILLON ERMITAGE 2011 750 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "1719",
+   "name": "CHAMPAGNE DOM PERIGNON ROSE 2009 CON ESTUCHE 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "2784",
+   "name": "CHAMPAGNE KRUG GRANDE CUVEE 173 EDITION CON ESTUCHE 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  },
+  {
+   "code": "3567",
+   "name": "CHAMPAGNE KRUG ROSE 29 EDITION 750 ML",
+   "qty": 2,
+   "upc": 6,
+   "armado": 2
+  }
+ ],
+ "ents": [
+  {
+   "code": "3567",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1798650597392
+  },
+  {
+   "code": "1719",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1798652006547
+  },
+  {
+   "code": "2784",
+   "total": 2,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "caja",
+   "at": 1798654372087
+  },
+  {
+   "code": "2093",
+   "total": 4,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1798654437850
+  },
+  {
+   "code": "2092",
+   "total": 4,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1798654453657
+  },
+  {
+   "code": "714",
+   "total": 6,
+   "pallet": "ÁREA DE ARMADO",
+   "via": "lista",
+   "at": 1798654553613
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "3185370759721": "1719"
+ },
+ "salt": {},
+ "inicio": 1798650313486,
+ "lotes": [
+  "1719",
+  "3567"
+ ],
+ "fotos": [
+  "producto_3567_ÁREA DE ARMADO_iqb.jpg",
+  "producto_1719_ÁREA DE ARMADO_knc.jpg",
+  "producto_2784_ÁREA DE ARMADO_wax.jpg",
+  "producto_2093_ÁREA DE ARMADO_ph7.jpg",
+  "producto_2092_ÁREA DE ARMADO_uav.jpg",
+  "producto_714_ÁREA DE ARMADO_gxe.jpg",
+  "lote_1719.jpg",
+  "lote_3567.jpg"
+ ]
+}

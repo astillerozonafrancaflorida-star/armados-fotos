@@ -1,0 +1,55 @@
+{
+ "nombre": "MARIO A5724 24DIC26",
+ "pedido": [
+  "A5724-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-24T13:34:40.707Z",
+ "lineas": [
+  {
+   "code": "622",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  },
+  {
+   "code": "1",
+   "name": "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+   "qty": 126,
+   "upc": 6,
+   "armado": 126
+  }
+ ],
+ "ents": [
+  {
+   "code": "622",
+   "total": 300,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798118103870
+  },
+  {
+   "code": "1",
+   "total": 126,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1798118806080
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1798118091650,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_622_P1_17d.jpg",
+  "producto_1_P1_fxl.jpg"
+ ]
+}

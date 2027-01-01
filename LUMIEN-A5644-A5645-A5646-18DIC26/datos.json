@@ -1,0 +1,257 @@
+{
+ "nombre": "LUMIEN A5644 A5645 A5646 18DIC26",
+ "pedido": [
+  "A5644-EF",
+  "A5645-EF",
+  "A5646-EF"
+ ],
+ "cliente": "LUMIEN LTDA",
+ "entrega": "YURYS FREE SHOP",
+ "armo": "Denis",
+ "fecha": "2026-12-18T15:36:30.517Z",
+ "lineas": [
+  {
+   "code": "2153",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "2152",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3239",
+   "name": "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+   "qty": 240,
+   "upc": 24,
+   "armado": 240
+  },
+  {
+   "code": "3237",
+   "name": "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+   "qty": 240,
+   "upc": 24,
+   "armado": 240
+  },
+  {
+   "code": "3241",
+   "name": "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+   "qty": 240,
+   "upc": 24,
+   "armado": 240
+  },
+  {
+   "code": "2766",
+   "name": "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+   "qty": 72,
+   "upc": 6,
+   "armado": 72
+  },
+  {
+   "code": "3131",
+   "name": "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "2764",
+   "name": "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+   "qty": 90,
+   "upc": 6,
+   "armado": 90
+  },
+  {
+   "code": "2765",
+   "name": "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  },
+  {
+   "code": "2259",
+   "name": "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+   "qty": 24,
+   "upc": 6,
+   "armado": 24
+  },
+  {
+   "code": "2978",
+   "name": "VINO PINTIA 2021 375 ML",
+   "qty": 1092,
+   "upc": 6,
+   "armado": 1092
+  },
+  {
+   "code": "3400",
+   "name": "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+   "qty": 84,
+   "upc": 6,
+   "armado": 84
+  },
+  {
+   "code": "2052",
+   "name": "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "202",
+   "name": "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+   "qty": 180,
+   "upc": 6,
+   "armado": 180
+  }
+ ],
+ "ents": [
+  {
+   "code": "2765",
+   "total": 180,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797601557684
+  },
+  {
+   "code": "3131",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797602011418
+  },
+  {
+   "code": "2764",
+   "total": 90,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797602166442
+  },
+  {
+   "code": "2766",
+   "total": 72,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797602253746
+  },
+  {
+   "code": "202",
+   "total": 180,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1797602647784
+  },
+  {
+   "code": "2052",
+   "total": 60,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797603920735
+  },
+  {
+   "code": "3400",
+   "total": 84,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797604053154
+  },
+  {
+   "code": "2259",
+   "total": 24,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797604136242
+  },
+  {
+   "code": "2978",
+   "total": 372,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1797605390571
+  },
+  {
+   "code": "2978",
+   "total": 720,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1797605835018
+  },
+  {
+   "code": "3241",
+   "total": 240,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797606759540
+  },
+  {
+   "code": "3237",
+   "total": 240,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797606820491
+  },
+  {
+   "code": "3239",
+   "total": 240,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797606928206
+  },
+  {
+   "code": "2152",
+   "total": 36,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797607784996
+  },
+  {
+   "code": "2153",
+   "total": 36,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797607817730
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1797601523972,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_2765_P1_zsz.jpg",
+  "producto_3131_P1_uua.jpg",
+  "producto_2764_P1_3u1.jpg",
+  "producto_2766_P1_10s.jpg",
+  "producto_202_P1_thc.jpg",
+  "producto_2052_P2_4wf.jpg",
+  "producto_3400_P2_8ox.jpg",
+  "producto_2259_P2_7ic.jpg",
+  "producto_2978_P3_ftl.jpg",
+  "producto_2978_P4_iqx.jpg",
+  "producto_3241_P2_fnt.jpg",
+  "producto_3237_P2_j3l.jpg",
+  "producto_3239_P2_opl.jpg",
+  "producto_2152_P2_eyo.jpg",
+  "producto_2153_P2_61t.jpg"
+ ]
+}

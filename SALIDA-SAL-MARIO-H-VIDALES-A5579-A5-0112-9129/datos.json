@@ -1,0 +1,28 @@
+{
+ "salida": "SAL-MARIO-H-VIDALES-A5579-A5-0112-9129",
+ "titulo": "MARIO H VIDALES · A5579 · A5553 · 1 PLT",
+ "nota": "Automática al terminar el armado",
+ "matricula": "OTP4006",
+ "chofer": "De Maria",
+ "op": "Natalia",
+ "cerrada": "2026-12-01T18:37:56.552Z",
+ "motivo": "",
+ "total": 1,
+ "ok": 1,
+ "faltan": [],
+ "pallets": [
+  {
+   "k": "A5579|P1",
+   "grupo": "MARIO FREE SHOP · A5579 · A5553",
+   "p": "P1",
+   "bot": 462,
+   "on": true,
+   "at": 1796149717393,
+   "op": "Natalia",
+   "via": "qr"
+  }
+ ],
+ "fotos": [
+  "camion_1.jpg"
+ ]
+}

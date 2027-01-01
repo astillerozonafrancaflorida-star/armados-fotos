@@ -1,0 +1,270 @@
+{
+ "nombre": "MARIO A5629 A5586 A5590 A5642 A5643 09DIC26",
+ "pedido": [
+  "A5629-EF",
+  "A5586-EF",
+  "A5590-EF",
+  "A5642-EF",
+  "A5643-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Sebastian y Denis Pecora",
+ "fecha": "2026-12-14T23:37:49.778Z",
+ "lineas": [
+  {
+   "code": "2520",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "2152",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+   "qty": 1200,
+   "upc": 6,
+   "armado": 1200
+  },
+  {
+   "code": "2153",
+   "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+   "qty": 360,
+   "upc": 6,
+   "armado": 360
+  },
+  {
+   "code": "3539",
+   "name": "VINO ALMA VIVA 2024 1500 ML",
+   "qty": 12,
+   "upc": 1,
+   "armado": 12
+  },
+  {
+   "code": "3141",
+   "name": "VINO MEMORIAS 2024 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  },
+  {
+   "code": "3532",
+   "name": "VINO ALMA VIVA 2024 750 ML ",
+   "qty": 1800,
+   "upc": 6,
+   "armado": 1800
+  },
+  {
+   "code": "3540",
+   "name": "VINO ALMA VIVA 2024 3000 ML",
+   "qty": 3,
+   "upc": 1,
+   "armado": 3
+  },
+  {
+   "code": "3541",
+   "name": "VINO ALMA VIVA 2024 6000 ML",
+   "qty": 3,
+   "upc": 1,
+   "armado": 3
+  },
+  {
+   "code": "3549",
+   "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+   "qty": 120,
+   "upc": 6,
+   "armado": 120
+  },
+  {
+   "code": "2844",
+   "name": "VINO PINTIA 2021 1500 ML",
+   "qty": 60,
+   "upc": 1,
+   "armado": 60
+  },
+  {
+   "code": "2965",
+   "name": "VINO MACAN 2021 750 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "2834",
+   "name": "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+   "qty": 300,
+   "upc": 6,
+   "armado": 300
+  }
+ ],
+ "ents": [
+  {
+   "code": "2834",
+   "total": 300,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796841827316
+  },
+  {
+   "code": "2844",
+   "total": 60,
+   "pallet": "P1",
+   "via": "lista",
+   "at": 1796842071698
+  },
+  {
+   "code": "2965",
+   "total": 240,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796844203065
+  },
+  {
+   "code": "3532",
+   "total": 540,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796853439377
+  },
+  {
+   "code": "3532",
+   "total": 504,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796853904298
+  },
+  {
+   "code": "3532",
+   "total": 504,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796854335239
+  },
+  {
+   "code": "3532",
+   "total": 252,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796857303969
+  },
+  {
+   "code": "3549",
+   "total": 120,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796857481011
+  },
+  {
+   "code": "3541",
+   "total": 3,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796857930919
+  },
+  {
+   "code": "3540",
+   "total": 3,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796858193683
+  },
+  {
+   "code": "3539",
+   "total": 12,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796858339869
+  },
+  {
+   "code": "3141",
+   "total": 600,
+   "pallet": "P7",
+   "via": "lista",
+   "at": 1796859255769
+  },
+  {
+   "code": "2520",
+   "total": 60,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1796859879112
+  },
+  {
+   "code": "2152",
+   "total": 630,
+   "pallet": "P8",
+   "via": "lista",
+   "at": 1796962089919
+  },
+  {
+   "code": "2152",
+   "total": 570,
+   "pallet": "P9",
+   "via": "lista",
+   "at": 1796962533522
+  },
+  {
+   "code": "2153",
+   "total": 360,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1797290211766
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {},
+ "salt": {},
+ "inicio": 1796841731553,
+ "lotes": [],
+ "fotos": [
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "P7_cara1.jpg",
+  "P7_cara2.jpg",
+  "P7_cara3.jpg",
+  "P7_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "P8_cara1.jpg",
+  "P8_cara2.jpg",
+  "P8_cara3.jpg",
+  "P8_cara4.jpg",
+  "P9_cara1.jpg",
+  "P9_cara2.jpg",
+  "P9_cara3.jpg",
+  "P9_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "producto_3532_P3_8mu.jpg",
+  "producto_3532_P4_81s.jpg",
+  "producto_3532_P5_jm1.jpg",
+  "producto_3532_P6_k8r.jpg",
+  "producto_3549_P6_nag.jpg",
+  "producto_3541_P6_kdv.jpg",
+  "producto_3540_P6_op6.jpg",
+  "producto_3539_P6_t9x.jpg",
+  "producto_3141_P7_dbp.jpg",
+  "producto_2520_P6_zt9.jpg",
+  "producto_2152_P8_8rp.jpg",
+  "producto_2152_P9_30q.jpg",
+  "producto_2153_P2_s3i.jpg"
+ ]
+}

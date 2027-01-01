@@ -1,0 +1,219 @@
+{
+ "nombre": "PROMEDICO A5565 A5599 A5605 03DIC26",
+ "pedido": [
+  "A5565-EF",
+  "A5599-EF",
+  "A5605-EF"
+ ],
+ "cliente": "PROMEDICO S.A.",
+ "entrega": "BARAO FREE SHOP",
+ "armo": "Brian",
+ "fecha": "2026-12-03T19:05:31.373Z",
+ "lineas": [
+  {
+   "code": "721",
+   "name": "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+   "qty": 1800,
+   "upc": 6,
+   "armado": 1800
+  },
+  {
+   "code": "3475",
+   "name": "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3186",
+   "name": "VINO QUINTARELLI VALPOLICELLA CLASSICO SUPERIORE 2018 750 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1273",
+   "name": "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+   "qty": 60,
+   "upc": 12,
+   "armado": 60
+  },
+  {
+   "code": "3477",
+   "name": "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+   "qty": 42,
+   "upc": 6,
+   "armado": 42
+  },
+  {
+   "code": "3479",
+   "name": "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+   "qty": 12,
+   "upc": 12,
+   "armado": 12
+  },
+  {
+   "code": "3262",
+   "name": "VINO CASTELLO DI AMA IGT HAIKU 2021 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  },
+  {
+   "code": "3474",
+   "name": "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+   "qty": 120,
+   "upc": 12,
+   "armado": 120
+  },
+  {
+   "code": "1245",
+   "name": "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+   "qty": 30,
+   "upc": 12,
+   "armado": 30
+  },
+  {
+   "code": "3261",
+   "name": "VINO CASTELLO DI AMA SAN LORENZO 2020 750 ML",
+   "qty": 36,
+   "upc": 6,
+   "armado": 36
+  }
+ ],
+ "ents": [
+  {
+   "code": "721",
+   "total": 480,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796311275045
+  },
+  {
+   "code": "721",
+   "total": 480,
+   "pallet": "P2",
+   "via": "lista",
+   "at": 1796311668401
+  },
+  {
+   "code": "721",
+   "total": 480,
+   "pallet": "P3",
+   "via": "lista",
+   "at": 1796311871738
+  },
+  {
+   "code": "721",
+   "total": 360,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796312385758
+  },
+  {
+   "code": "1245",
+   "total": 30,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796322287008
+  },
+  {
+   "code": "3262",
+   "total": 36,
+   "pallet": "P4",
+   "via": "lista",
+   "at": 1796323070312
+  },
+  {
+   "code": "3261",
+   "total": 36,
+   "pallet": "P4",
+   "via": "codigo",
+   "at": 1796323224405
+  },
+  {
+   "code": "3474",
+   "total": 120,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796323557777
+  },
+  {
+   "code": "3475",
+   "total": 60,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796323768064
+  },
+  {
+   "code": "3477",
+   "total": 42,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796323804203
+  },
+  {
+   "code": "3479",
+   "total": 12,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796323917551
+  },
+  {
+   "code": "1273",
+   "total": 60,
+   "pallet": "P5",
+   "via": "codigo",
+   "at": 1796323972058
+  },
+  {
+   "code": "3186",
+   "total": 60,
+   "pallet": "P5",
+   "via": "lista",
+   "at": 1796324022768
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "3352370023880": "721"
+ },
+ "salt": {},
+ "inicio": 1796311215178,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "P3_cara1.jpg",
+  "P3_cara2.jpg",
+  "P3_cara3.jpg",
+  "P3_cara4.jpg",
+  "P4_cara1.jpg",
+  "P4_cara2.jpg",
+  "P4_cara3.jpg",
+  "P4_cara4.jpg",
+  "P5_cara1.jpg",
+  "P5_cara2.jpg",
+  "P5_cara3.jpg",
+  "P5_cara4.jpg",
+  "producto_721_P1_yqt.jpg",
+  "producto_721_P2_u6o.jpg",
+  "producto_721_P3_cp1.jpg",
+  "producto_721_P4_gx9.jpg",
+  "producto_1245_P4_eu5.jpg",
+  "producto_3262_P4_zbt.jpg",
+  "producto_3261_P4_7vi.jpg",
+  "producto_3474_P5_zo7.jpg",
+  "producto_3475_P5_zc8.jpg",
+  "producto_3477_P5_n5u.jpg",
+  "producto_3479_P5_2bf.jpg",
+  "producto_1273_P5_o6e.jpg",
+  "producto_3186_P5_asf.jpg"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "nombre": "MARIO A5607 03DIC26",
+ "pedido": [
+  "A5607-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Sebastian",
+ "fecha": "2026-12-03T11:48:32.306Z",
+ "lineas": [
+  {
+   "code": "2389",
+   "name": "VINO HARAS DE PIRQUE HUSSONET CABERNET SAUVIGNON 2021 750 ML",
+   "qty": 300,
+   "upc": 12,
+   "armado": 300
+  },
+  {
+   "code": "3189",
+   "name": "VINO ANTINORI TIGNANELLO 2023 750 ML",
+   "qty": 600,
+   "upc": 6,
+   "armado": 600
+  }
+ ],
+ "ents": [
+  {
+   "code": "3189",
+   "total": 600,
+   "pallet": "P1",
+   "via": "caja",
+   "at": 1796296592082
+  },
+  {
+   "code": "2389",
+   "total": 300,
+   "pallet": "P2",
+   "via": "caja",
+   "at": 1796298268034
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "8001935124528": "3189",
+  "17804653740111": "2389"
+ },
+ "salt": {},
+ "inicio": 1796296556246,
+ "lotes": [],
+ "fotos": [
+  "P1_cara1.jpg",
+  "P1_cara2.jpg",
+  "P1_cara3.jpg",
+  "P1_cara4.jpg",
+  "P2_cara1.jpg",
+  "P2_cara2.jpg",
+  "P2_cara3.jpg",
+  "P2_cara4.jpg",
+  "producto_3189_P1_1ie.jpg",
+  "producto_2389_P2_0dj.jpg"
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "nombre": "MARIO A5735 30DIC26",
+ "pedido": [
+  "A5735-EF"
+ ],
+ "cliente": "MARIO H VIDALES Y CIA SC",
+ "entrega": "MARIO FREE SHOP",
+ "armo": "Marcos y Brian",
+ "fecha": "2026-12-30T15:02:47.895Z",
+ "lineas": [
+  {
+   "code": "595",
+   "name": "LICOR BOTTEGA NEGRONI  700 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "1029",
+   "name": "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "96",
+   "name": "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "49",
+   "name": "LICOR BOTTEGA CANNELLA 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "1581",
+   "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+   "qty": 6,
+   "upc": 6,
+   "armado": 6
+  },
+  {
+   "code": "393",
+   "name": "LICOR BOTTEGA SAMBUCA 700 ML",
+   "qty": 18,
+   "upc": 6,
+   "armado": 18
+  },
+  {
+   "code": "32",
+   "name": "LICOR BOTTEGA RASPBERRY 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "75",
+   "name": "LICOR BOTTEGA LIMONCELLO 500 ML",
+   "qty": 240,
+   "upc": 6,
+   "armado": 240
+  },
+  {
+   "code": "394",
+   "name": "LICOR BOTTEGA PANNA COTTA 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1533",
+   "name": "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+   "qty": 30,
+   "upc": 6,
+   "armado": 30
+  },
+  {
+   "code": "578",
+   "name": "LICOR BOTTEGA TIRAMISU 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "1022",
+   "name": "LICOR BOTTEGA PISTACHO 500 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  },
+  {
+   "code": "3614",
+   "name": "LICOR COINTREAU SPICY 700 ML",
+   "qty": 60,
+   "upc": 6,
+   "armado": 60
+  }
+ ],
+ "ents": [
+  {
+   "code": "75",
+   "total": 240,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798641856293
+  },
+  {
+   "code": "32",
+   "total": 60,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798641875712
+  },
+  {
+   "code": "96",
+   "total": 30,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798641892334
+  },
+  {
+   "code": "1533",
+   "total": 30,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798641924939
+  },
+  {
+   "code": "1022",
+   "total": 60,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798641936266
+  },
+  {
+   "code": "578",
+   "total": 60,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798642269346
+  },
+  {
+   "code": "1029",
+   "total": 30,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798642288138
+  },
+  {
+   "code": "394",
+   "total": 60,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798642306483
+  },
+  {
+   "code": "49",
+   "total": 30,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798642325244
+  },
+  {
+   "code": "1581",
+   "total": 6,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798642500190
+  },
+  {
+   "code": "393",
+   "total": 18,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1798642564588
+  },
+  {
+   "code": "595",
+   "total": 30,
+   "pallet": "P6",
+   "via": "lista",
+   "at": 1798642592739
+  },
+  {
+   "code": "3614",
+   "total": 60,
+   "pallet": "P6",
+   "via": "caja",
+   "at": 1798642619922
+  }
+ ],
+ "nuevos": {},
+ "cajasN": {
+  "8005829258788": "1533",
+  "3035549018992": "3614"
+ },
+ "salt": {},
+ "inicio": 1798641833399,
+ "lotes": [],
+ "fotos": [
+  "P6_cara1.jpg",
+  "P6_cara2.jpg",
+  "P6_cara3.jpg",
+  "P6_cara4.jpg",
+  "producto_75_P6_fcq.jpg",
+  "producto_32_P6_ma4.jpg",
+  "producto_96_P6_ngt.jpg",
+  "producto_1533_P6_zog.jpg",
+  "producto_1022_P6_qer.jpg",
+  "producto_578_P6_ip8.jpg",
+  "producto_1029_P6_7sn.jpg",
+  "producto_394_P6_uix.jpg",
+  "producto_49_P6_c3y.jpg",
+  "producto_1581_P6_iu1.jpg",
+  "producto_393_P6_o15.jpg",
+  "producto_595_P6_gj8.jpg",
+  "producto_3614_P6_x4l.jpg"
+ ]
+}
